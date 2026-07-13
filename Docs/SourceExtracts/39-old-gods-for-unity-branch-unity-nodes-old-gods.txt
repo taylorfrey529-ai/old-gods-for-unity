@@ -1,0 +1,341 @@
+SOURCE: Old Gods for Unity - Branch · Unity Nodes Old Gods.pdf
+DRIVE_FILE_ID: 1E1Nxure4ORY8gE2BJ1Af-AcoEXzRfwMm
+DRIVE_URL: https://drive.google.com/file/d/1E1Nxure4ORY8gE2BJ1Af-AcoEXzRfwMm/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+ChatGPT Free offer♦════════════♦
+OLD GODS GRAPHVIEW EDITOR FRAMEWORK
+♦════════════♦
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.Experimental.GraphView;
+using UnityEngine.UIElements;
+using OldGods.Nodes;
+namespace OldGods.Editor
+{
+ public class OldGodGraphView : GraphView
+ {
+ public OldGodGraphView()
+ {
+ style.flexGrow = 1;
+ SetupZoom(
+ ContentZoomer.DefaultMinScale,
+ ContentZoomer.DefaultMaxScale);
+ this.AddManipulator(
+ new ContentDragger());
+C# this.AddManipulator(
+ new SelectionDragger());
+ this.AddManipulator(
+ new RectangleSelector());
+ Insert(0,
+ new GridBackground());
+ StretchToParentSize();
+ }
+ public void CreateNode(OldGodNode data)
+ {
+ var node = new OldGodVisualNode(data);
+ AddElement(node);
+ }
+ }
+ public class OldGodVisualNode : Node
+ {
+ public OldGodNode Data;
+ public OldGodVisualNode(
+ OldGodNode data)
+ {
+ Data = data;
+ title = data.entityName;
+ var input =
+ Port.Create<Edge>(
+ Orientation.Horizontal,
+ Direction.Input,
+ Port.Capacity.Multi,
+ typeof(float));
+ input.portName = "Influence";
+ var output =
+ Port.Create<Edge>(
+ Orientation.Horizontal,
+ Direction.Output,
+ Port.Capacity.Multi,
+ typeof(float));
+ output.portName = "Manifest";⛧━━━━━━━━━━━━⛧
+EDITOR WINDOW
+⛧━━━━━━━━━━━━⛧
+ inputContainer.Add(input);
+ outputContainer.Add(output);
+ RefreshPorts();
+ RefreshExpandedState();
+ SetPosition(
+ new Rect(
+ Random.Range(100, 500),
+ Random.Range(100, 500),
+ 260,
+ 180));
+ }
+ }
+}
+using UnityEditor;
+using UnityEngine.UIElements;
+namespace OldGods.Editor
+{
+ public class OldGodEditorWindow : EditorWindow
+ {
+ private OldGodGraphView graph;
+ [MenuItem(
+ "Old Gods/Graph Editor")]
+ public static void Open()
+ {
+ var window =
+ GetWindow<OldGodEditorWindow>();
+ window.titleContent =
+ new UnityEngine.GUIContent(
+ "Old Gods");
+ window.Show();
+ }
+C#⛧━━━━━━━━━━━━⛧
+RELIC SYSTEM
+⛧━━━━━━━━━━━━⛧
+ private void CreateGUI()
+ {
+ graph = new OldGodGraphView();
+ rootVisualElement.Add(graph);
+ }
+ }
+}
+using UnityEngine;
+using OldGods.Nodes;
+namespace OldGods.Relics
+{
+ public enum RelicType
+ {
+ Tome,
+ Idol,
+ Artifact,
+ Key,
+ Sigil
+ }
+ [CreateAssetMenu(
+ fileName = "Relic",
+ menuName = "Old Gods/Relic")]
+ public class Relic : ScriptableObject
+ {
+ public string RelicName;
+ public RelicType Type;
+ [TextArea]
+ public string Description;
+ public float Madness;
+ public float Knowledge;
+ public float Corruption;
+ public OldGodNode AssociatedEntity;
+C#⛧━━━━━━━━━━━━⛧
+TOME SYSTEM
+⛧━━━━━━━━━━━━⛧
+⛧━━━━━━━━━━━━⛧
+MYTHOS EVENT SYSTEM
+⛧━━━━━━━━━━━━⛧
+ }
+}
+using UnityEngine;
+namespace OldGods.Relics
+{
+ [CreateAssetMenu(
+ fileName = "MythosTome",
+ menuName = "Old Gods/Tome")]
+ public class MythosTome : Relic
+ {
+ public int Pages;
+ public string Author;
+ [TextArea(8,20)]
+ public string Excerpt;
+ }
+}
+using UnityEngine;
+namespace OldGods.Events
+{
+ [CreateAssetMenu(
+ fileName = "MythosEvent",
+ menuName = "Old Gods/Event")]
+ public class MythosEvent : ScriptableObject
+ {
+C#
+C#⛧━━━━━━━━━━━━⛧
+PROCEDURAL RITUAL SYSTEM
+⛧━━━━━━━━━━━━⛧
+ public string EventName;
+ [TextArea]
+ public string Description;
+ public float RequiredMadness;
+ public float RequiredCorruption;
+ public bool OneTimeOnly;
+ public void Trigger()
+ {
+ Debug.Log(
+ $"Mythos Event: {EventName}");
+ }
+ }
+}
+using UnityEngine;
+using System.Collections.Generic;
+using OldGods.Relics;
+namespace OldGods.Rituals
+{
+ [CreateAssetMenu(
+ fileName = "Ritual",
+ menuName = "Old Gods/Ritual")]
+ public class Ritual : ScriptableObject
+ {
+ public string RitualName;
+ public List<Relic> RequiredRelics =
+ new List<Relic>();
+ public float MadnessCost;
+ public float CorruptionCost;
+ public float SuccessRate;
+C# }
+}
+using UnityEngine;
+namespace OldGods.Rituals
+{
+ public class RitualGenerator
+ {
+ static readonly string[] Prefix =
+ {
+ "Black",
+ "Nameless",
+ "Forbidden",
+ "Silent",
+ "Abyssal",
+ "Eldritch"
+ };
+ static readonly string[] Suffix =
+ {
+ "Conjunction",
+ "Invocation",
+ "Ascension",
+ "Manifestation",
+ "Opening",
+ "Communion"
+ };
+ public static string Generate()
+ {
+ return
+ Prefix[
+ Random.Range(0,
+ Prefix.Length)]
+ + " "
+ +
+ Suffix[
+ Random.Range(0,
+ Suffix.Length)];
+ }
+ }
+}
+C#⛧━━━━━━━━━━━━⛧
+ARCHIVE SAVE SYSTEM
+⛧━━━━━━━━━━━━⛧
+using System;
+using System.IO;
+using UnityEngine;
+namespace OldGods.Persistence
+{
+ [Serializable]
+ public class ArchiveData
+ {
+ public float Madness;
+ public float Corruption;
+ public float Knowledge;
+ public bool Apocalypse;
+ }
+ public static class ArchiveSystem
+ {
+ private static string SavePath =>
+ Application.persistentDataPath +
+ "/archive.json";
+ public static void Save(
+ ArchiveData data)
+ {
+ string json =
+ JsonUtility.ToJson(
+ data,
+ true);
+ File.WriteAllText(
+ SavePath,
+ json);
+ }
+ public static ArchiveData Load()
+ {
+ if (!File.Exists(
+ SavePath))
+C#⛧━━━━━━━━━━━━⛧
+COSMIC EXPANSION TREE
+⛧━━━━━━━━━━━━⛧
+ {
+ return new ArchiveData();
+ }
+ return JsonUtility.FromJson
+ <ArchiveData>(
+ File.ReadAllText(
+ SavePath));
+ }
+ }
+}
+NYALOTHA
+│
+├── OUTER GODS
+│ ├── Azathoth
+│ ├── Yog-Sothoth
+│ ├── Nyarlathotep
+│ ├── Shub-Niggurath
+│ ├── Abhoth
+│ ├── Daoloth
+│ ├── Ghroth
+│ ├── Ubbo-Sathla
+│ └── Tru'nembra
+│
+├── GREAT OLD ONES
+│ ├── Cthulhu
+│ ├── Hastur
+│ ├── Dagon
+│ ├── Hydra
+│ ├── Yig
+│ ├── Tsathoggua
+│ ├── Atlach-Nacha
+│ ├── Rhan-Tegoth
+│ ├── Chaugnar Faugn
+│ ├── Zhar
+│ └── Lloigor
+│
+├── ELDER POWERS
+│ ├── Nodens
+│ ├── Hypnos♦════════════♦
+PHASE IV READY: QUESTS • NPC CULTISTS • INVESTIGATION SYSTEM •
+SANITY MECHANICS • DREAMLANDS EXPLORATION • PROCEDURAL
+MYTHOS CAMPAIGN GENERATION
+♦════════════♦
+│ ├── Kthanid
+│ ├── Yad-Thaddag
+│ ├── N'tse-Kaambl
+│ └── Paighon
+│
+├── CULTS
+│ ├── Esoteric Order
+│ ├── Starry Wisdom
+│ ├── Dagon Cult
+│ ├── Yellow Sign
+│ └── Dream Priests
+│
+├── RELICS
+│ ├── Necronomicon
+│ ├── Pnakotic Manuscripts
+│ ├── Book of Eibon
+│ ├── Celaeno Fragments
+│ └── Silver Key
+│
+└── APOCALYPSE ENGINE
+ ├── Ritual Networks
+ ├── Dimensional Breaches
+ ├── Dream Convergence
+ ├── Cult Ascension
+ ├── World Collapse
+ ├── Cosmic Alignment
+ └── Final Manifestation
+

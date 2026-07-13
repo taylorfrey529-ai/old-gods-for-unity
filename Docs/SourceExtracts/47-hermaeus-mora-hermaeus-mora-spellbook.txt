@@ -1,0 +1,245 @@
+SOURCE: Hermaeus Mora - Hermaeus Mora Spellbook.pdf
+DRIVE_FILE_ID: 1pndcpPvcLh1Pk8AnXj01TauE4k5sceba
+DRIVE_URL: https://drive.google.com/file/d/1pndcpPvcLh1Pk8AnXj01TauE4k5sceba/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+[Hermaeus Mora Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+[Hermaeus Mora Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+ // =========================================================
+ // HERMAEUS MORA SPELLBOOK :: RANK I
+ // The First Archives of Forbidden Observation
+ // =========================================================
+ public enum SpellNature
+ {
+ Fire,
+ Frost,
+ Arcane,
+ Holy, Void,
+ Nature,
+ Blood,
+ Storm,
+ Shadow,
+ Celestial,
+ Temporal,
+ Necrotic
+ }
+ public enum TargetType
+ {
+ Self,
+ Ally,
+ Enemy,
+ Area,
+ Global,
+ CosmicEntity
+ }
+ public enum SpellRank
+ {
+ Common,
+ Rare,
+ Epic,
+ Legendary,
+ Divine,
+ Forbidden
+ }
+ // =========================================================
+ // BASE SPELL TEMPLATE
+ // =========================================================
+ public abstract class Spell
+ {
+ public string Name { get; protected set; }
+ public SpellNature Nature { get; protected set; }
+ public SpellRank Rank { get; protected set; }
+ public TargetType Target { get; protected set; }
+ public int ManaCost { get; protected set; }
+ public float Cooldown { get; protected set; }
+ public string Description { get; protected set; } public virtual void Cast(string caster, string target)
+ {
+ Console.WriteLine($"[{Name}] cast by {caster} on {target}");
+ }
+ public virtual void DisplayInfo()
+ {
+ Console.WriteLine("==================================");
+ Console.WriteLine($"Spell: {Name}");
+ Console.WriteLine($"Nature: {Nature}");
+ Console.WriteLine($"Rank: {Rank}");
+ Console.WriteLine($"Target Type: {Target}");
+ Console.WriteLine($"Mana Cost: {ManaCost}");
+ Console.WriteLine($"Cooldown: {Cooldown}s");
+ Console.WriteLine($"Description: {Description}");
+ }
+ }
+ // =========================================================
+ // SPELL I :: TENDRILS OF APRYPHA
+ // =========================================================
+ public class TendrilsOfApocrypha : Spell
+ {
+ public TendrilsOfApocrypha()
+ {
+ Name = "Tendrils of Apocrypha";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Rare;
+ Target = TargetType.Enemy;
+ ManaCost = 35;
+ Cooldown = 5f;
+ Description =
+ "Summons writhing abyssal tendrils that restrain and drain cognition.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} releases black tendrils toward {target}.");
+ Console.WriteLine("Whispers echo between impossible pages.");
+ }
+ }
+ // =========================================================
+ // SPELL II :: ARCHIVE GAZE
+ // =========================================================
+ public class ArchiveGaze : Spell {
+ public ArchiveGaze()
+ {
+ Name = "Archive Gaze";
+ Nature = SpellNature.Arcane;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Enemy;
+ ManaCost = 50;
+ Cooldown = 9f;
+ Description =
+ "Reveals hidden truths and fractures unstable minds through forbidden observ
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} opens an all-seeing ocular rift above {target}.");
+ Console.WriteLine("Ancient knowledge floods the surrounding reality.");
+ }
+ }
+ // =========================================================
+ // SPELL III :: INKFLOOD MANIFESTATION
+ // =========================================================
+ public class InkfloodManifestation : Spell
+ {
+ public InkfloodManifestation()
+ {
+ Name = "Inkflood Manifestation";
+ Nature = SpellNature.Shadow;
+ Rank = SpellRank.Legendary;
+ Target = TargetType.Area;
+ ManaCost = 80;
+ Cooldown = 16f;
+ Description =
+ "Drowns the battlefield beneath sentient abyssal ink.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} tears open the black tides beneath {target}.");
+ Console.WriteLine("Living ink consumes terrain and memory alike.");
+ }
+ }
+ // =========================================================
+ // SPELL IV :: LEXICON OF ETERNAL EYES
+ // ========================================================= public class LexiconOfEternalEyes : Spell
+ {
+ public LexiconOfEternalEyes()
+ {
+ Name = "Lexicon of Eternal Eyes";
+ Nature = SpellNature.Celestial;
+ Rank = SpellRank.Divine;
+ Target = TargetType.Self;
+ ManaCost = 120;
+ Cooldown = 40f;
+ Description =
+ "Temporarily expands perception beyond linear dimensional comprehension.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} reads from the forbidden lexicon.");
+ Console.WriteLine("Countless spectral eyes awaken across the void.");
+ }
+ }
+ // =========================================================
+ // SPELL V :: ABYSSAL INDEX
+ // =========================================================
+ public class AbyssalIndex : Spell
+ {
+ public AbyssalIndex()
+ {
+ Name = "Abyssal Index";
+ Nature = SpellNature.Temporal;
+ Rank = SpellRank.Forbidden;
+ Target = TargetType.Global;
+ ManaCost = 220;
+ Cooldown = 90f;
+ Description =
+ "Indexes fragmented timelines and collapses unstable futures.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} invokes the Abyssal Index upon {target}.");
+ Console.WriteLine("Future histories are rewritten in silence.");
+ }
+ }
+ // =========================================================
+ // SPELLBOOK SYSTEM
+ // ========================================================= public class Spellbook
+ {
+ private readonly List<Spell> _spells = new();
+ public void AddSpell(Spell spell)
+ {
+ _spells.Add(spell);
+ Console.WriteLine($"Spell Added: {spell.Name}");
+ }
+ public void DisplaySpellbook()
+ {
+ foreach (var spell in _spells)
+ {
+ spell.DisplayInfo();
+ }
+ }
+ public void CastAll(string caster, string target)
+ {
+ foreach (var spell in _spells)
+ {
+ spell.Cast(caster, target);
+ Console.WriteLine("----------------------------------");
+ }
+ }
+ }
+ // =========================================================
+ // DEMONSTRATION
+ // =========================================================
+ class Program
+ {
+ static void Main()
+ {
+ Spellbook spellbook = new();
+ spellbook.AddSpell(new TendrilsOfApocrypha());
+ spellbook.AddSpell(new ArchiveGaze());
+ spellbook.AddSpell(new InkfloodManifestation());
+ spellbook.AddSpell(new LexiconOfEternalEyes());
+ spellbook.AddSpell(new AbyssalIndex());
+ spellbook.DisplaySpellbook(); Console.WriteLine("\n♦️ HERMAEUS MORA SPELL EXECUTION BEGIN ♦️\n");
+ spellbook.CastAll(
+ caster: "Hermaeus Mora",
+ target: "The Forbidden Archive"
+ );
+ }
+ }
+}
+

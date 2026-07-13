@@ -1,0 +1,286 @@
+SOURCE: N'zoth Restoration Program - Development Summary So Far.pdf
+DRIVE_FILE_ID: 1wjxVhO5ATxBMstJJws38bbL_HJZGxY50
+DRIVE_URL: https://drive.google.com/file/d/1wjxVhO5ATxBMstJJws38bbL_HJZGxY50/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+⛧【♦️Summarize Development So Far】⛧
+___
+A-SERIES — LEGAL FOUNDATION
+A0 Intellectual Property
+A1 Governance Architecture
+A2 Licensing Architecture
+A3 Contributor Framework
+A4 Asset Ownership
+A5 Distribution Rights
+♦══════════════════♦
+B-SERIES — CORE ENGINE
+⛧【♦️Summarize Development So Far】⛧
+___
+A-SERIES — LEGAL FOUNDATION
+A0 Intellectual Property
+A1 Governance Architecture
+A2 Licensing Architecture
+A3 Contributor Framework
+A4 Asset Ownership
+A5 Distribution Rights
+♦══════════════════♦
+B-SERIES — CORE ENGINE
+⛧【♦️Development Summary So Far♦️】⛧
+The project has evolved into a multi-layer architecture spanning legal
+governance, engine infrastructure, simulation systems, perception-driven
+MMO design, first-person Warcraft gameplay, AI orchestration, adaptive
+audio, and modular runtime frameworks.
+♦══════════════════♦
+A-SERIES — LEGAL FOUNDATION
+A0 — Intellectual Property
+Project ownership model defined. ChatGPT Free offerOriginal framework separation from third-party IP.
+Distinction between inspiration, implementation, and derivative assets.
+A1 — Governance Architecture
+Multi-contributor project governance.
+Authority hierarchies and decision structures.
+Long-term stewardship planning.
+A2 — Licensing Architecture
+Open vs proprietary module separation.
+Runtime, tools, content, and plugin licensing considerations.
+A3 — Contributor Framework
+Contributor onboarding structure.
+Module ownership conventions.
+Submission and review workflow concepts.
+A4 — Asset Ownership
+Ownership tracking for:
+Code
+Art
+Audio
+Narrative
+Design documents
+A5 — Distribution Rights
+Publishing strategy.
+Platform deployment concepts.
+Future marketplace and engine-pack distribution models.
+♦══════════════════♦B-SERIES — CORE ENGINE
+B0 — Core Engine Architecture
+Primary runtime direction:
+Client
+↓
+Gateway Layer
+↓
+Simulation Layer
+↓
+Persistence Layer
+Core philosophy:
+Perception Authority
+The simulation prioritizes:
+Presence
+Continuity
+Emotional coherence
+Social believability
+rather than exhaustive world simulation.
+Key subsystems include:
+Observer Priority Scheduler
+Narrative Persistence Grid
+Emotional State CompressionSocial Density Reconstruction
+Shared Bubble Synchronization
+Ambient Civilian Illusion System
+Dynamic Attention Streaming
+Derived MMO architecture:
+Client Layer
+→ Unity
+Gateway Layer
+→ Authentication
+→ Session Control
+→ Telemetry
+Core Engine
+→ Simulation Authority
+→ World State
+→ AI Runtime
+Persistence
+→ PostgreSQL
+→ Event Memory
+→ Ledger Storage
+Referenced in the Perception MMO architecture documents.
+♦══════════════════♦
+C-SERIES — N'ZOTH ENGINE
+Unity audio training programPrototype Unity orchestration runtime established.
+Recovered engine components include:
+Observer Engine
+Prediction Engine
+Recursive Pressure Analyzer
+Containment Coordinator
+Runtime State Management
+Threat model includes:
+Warning
+Critical
+Terminal
+Runtime states include:
+Dormant
+Observing
+Adapting
+Stabilizing
+Escalating
+Contained
+The framework centers on monitoring entity behavior and simulation
+stability.
+♦══════════════════♦
+D-SERIES — NYALOTHAN RUNTIME
+Conceptual AI-runtime architecture assembled.
+Nzoth runtime engine codeMajor domains:
+Covenant
+Voidsight
+Parser
+Runtime
+Kernel
+Prediction
+Echoes
+Reflection
+Continuity
+Weave
+Glyphs
+Core loop:
+OBSERVE
+→ VALIDATE
+→ PRESERVE
+→ ADAPT
+→ STABILIZE
+Recovered operational structure shows a modular orchestration framework
+emphasizing continuity and adaptive routing.
+♦══════════════════♦
+E-SERIES — OLD GOD FRAMEWORK
+Expanded Old God Registry created.
+Major domains:Threshold
+Trenches
+Eye
+Flesh
+Spiral
+Cathedral
+Chorus
+Notable entities:
+N'Zoth
+C'Thun
+Yogg-Saron
+Y'Shaarj
+Xal'atath
+Azathoth
+Yog-Sothoth
+Cthulhu
+Shub-Niggurath
+Each represented as modular runtime partitions and symbolic subsystems.
+♦══════════════════♦
+F-SERIES — FIRST PERSON WARCRAFT
+Vision established:
+World:
+Warcraft
+Eldritch project structurePerspective:
+First Person
+Exploration:
+Elder Scrolls
+Combat:
+Devil May Cry
+Engine:
+Unity
+Target:
+Seamless Open World RPG
+Combat pillars:
+Mobility
+Combo Construction
+Resource Management
+Class Expression
+Style Ranking
+Style ranks:
+D
+C
+B
+A
+S
+SS
+SSS
+Warcraft FPS roadmap v13
+First person Warcraft DMC combatCurrent phase roadmap reaches:
+P0 Foundation
+P1 Combat Core
+P2 Movement
+P3 Classes
+P4 Enemies
+P5 World
+P6 Audio Architecture
+♦══════════════════♦
+G-SERIES — CLASS REGISTRY
+Version 1.3 Registry finalized.
+Classes:
+M — Druid
+N — Priest
+O — Rogue
+P — Paladin
+Q — Mage
+R — Warlock
+S — Shaman
+T — Evoker
+U — Monk
+V — Warrior
+W — Hunter
+X — Death Knight
+Y — Demon Hunter
+Warcraft FPS roadmap v13Z reserved.
+Class indexing:
+00–19 Core
+20–39 Utility
+40–59 Mobility
+60–79 Advanced Combos
+80–94 Ultimate
+95–99 Mastery
+♦══════════════════♦
+H-SERIES — ANATOMICAL SCALE FRAMEWORK
+Canonical human reference:
+Height: 1.80m
+Camera: ~1.70m
+Unity: 1 Unit = 1 Meter
+Used as the source of truth for:
+Weapons
+Animations
+Reach
+Mounts
+Doors
+NPC scale
+Race scaling
+Integrated into Phase 0 validation.
+Version 13 Class Registry
+Warcraft FPS roadmap v13
+Life size skeleton framework♦══════════════════♦
+K-SERIES — ADAPTIVE AUDIO ARCHITECTURE
+Audio philosophy:
+Sound reinforces:
+Presence
+Narrative memory
+Social density
+Emotional pacing
+Combat tension
+Audio categories:
+K0 Audio Identity
+K1 Layered Ambience
+K2 Acoustic Zones
+K3 Emotional Intensity
+K4 Dynamic Music
+K5 Narrative Persistence
+K6 Social Acoustics
+K7 First-Person Presence
+K8 Combat Readability
+K9 Optimization
+Core principle:
+Emotion drives mixing.
+Not combat flags alone.
+Unity audio training program
+Unity audio training program♦══════════════════♦
+CURRENT OVERALL STATUS
+Overall project maturity: Conceptual Architecture Complete, Prototype
+Architecture Established, Production Implementation Beginning.
+A-SERIES ██████████ 100%
+B-SERIES ███░░░░░░░ 30%
+C-SERIES ███░░░░░░░ 30%
+D-SERIES ██░░░░░░░░ 20%
+E-SERIES ████░░░░░░ 40%
+F-SERIES ███░░░░░░░ 30%
+G-SERIES ██████████ 100%
+H-SERIES ██████░░░░ 60%
+K-SERIES ███░░░░░░░ 30%
+Sources
+

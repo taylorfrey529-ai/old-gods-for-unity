@@ -1,0 +1,27 @@
+Old Gods for Unity — Developer Preview 1.0.0
+Static repository validation
+Date: 2026-07-13
+
+[PASS] root repository policy files
+[PASS] project package manifest JSON
+[PASS] com.oldgods.core package metadata
+[PASS] com.oldgods.anthology package metadata
+[PASS] embedded package references
+[PASS] anthology dependency on core 1.0.0
+[PASS] 4 assembly definition files parsed
+[PASS] 27 C# source files present
+[PASS] C# delimiters balanced after comments and literals removed
+[PASS] runtime source contains no UnityEditor references
+[PASS] shipping namespaces restricted to OldGods.Core and OldGods.Anthology
+[PASS] legacy third-party identifiers absent from shipping C#
+[PASS] 58-document Google Drive source manifest
+[PASS] 58 unique Drive file IDs
+[PASS] 58 local source extracts present
+
+Validation command:
+node Tools/validate-repository.mjs
+
+Boundary:
+Static validation is not Unity compilation. Import, assembly compilation, Edit Mode tests,
+Play Mode behavior, rendering, sample assets, and platform builds remain pending in Unity.
+

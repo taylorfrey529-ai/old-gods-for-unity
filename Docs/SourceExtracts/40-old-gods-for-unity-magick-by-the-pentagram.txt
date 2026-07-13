@@ -1,0 +1,289 @@
+SOURCE: Old Gods for Unity - ⛧【 ♦️Magick by The Pentagram♦️ 】⛧.pdf
+DRIVE_FILE_ID: 1rpoypNd9ogMf6GlwGBjkHXd20jAApejg
+DRIVE_URL: https://drive.google.com/file/d/1rpoypNd9ogMf6GlwGBjkHXd20jAApejg/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+ChatGPT Free offer// ==========================================================
+// SECTION XIV
+// THE FLESH GARDENS
+// ENTITY :: SHUB-NIGGURATH
+// ==========================================================
+using UnityEngine;
+namespace Nyalotha.Entities
+{
+ // ======================================================
+ // SHUB-NIGGURATH
+ // The Black Goat of the Woods
+ // ======================================================
+ public class ShubNiggurath : CosmicEntity
+ {
+ // ==================================================
+ // Fertility Metrics
+ // ==================================================
+ [Header("Shub-Niggurath")]
+ [SerializeField]
+ private int spawnedAbominations = 0;
+ [SerializeField]
+ private float organicGrowthRate = 140f;
+ [SerializeField]
+ private bool endlessFertility = true;
+ [SerializeField]
+ private float biomassDensity = 8000f;
+ [SerializeField]
+ private float mutationPulseStrength = 92f;
+C# // ==================================================
+ // Initialization
+ // ==================================================
+ private void Awake()
+ {
+ entityName = "Shub-Niggurath";
+ title = "The Black Goat of the Woods";
+ rank = CosmicRank.OuterGod;
+ state = ConsciousState.Awakened;
+ corruptionRadius = 9000f;
+ madnessIntensity = 9400f;
+ realityDistortion = true;
+ }
+ // ==================================================
+ // Manifestation
+ // ==================================================
+ public override void Manifest()
+ {
+ base.Manifest();
+ Debug.Log(
+ "[SHUB-NIGGURATH] Living flesh spreads across the terrain."
+ );
+ }
+ // ==================================================
+ // Spawn Aberrations
+ // ==================================================
+ public void SpawnAbomination()
+ {
+ if (!endlessFertility)
+ return;
+ int spawnCount =
+ Random.Range(3, 20);
+ spawnedAbominations += spawnCount;
+ Debug.Log(
+ $"[SHUB-NIGGURATH] New Aberrations :: {spawnCount}"
+ );
+ Debug.Log( $"[SHUB-NIGGURATH] Total Spawned :: {spawnedAbominations}"
+ );
+ }
+ // ==================================================
+ // Expand Biomass
+ // ==================================================
+ public void ExpandBiomass()
+ {
+ biomassDensity +=
+ Random.Range(50f, 250f);
+ Debug.Log(
+ $"[SHUB-NIGGURATH] Biomass Density :: {biomassDensity}"
+ );
+ }
+ // ==================================================
+ // Mutation Pulse
+ // ==================================================
+ public void ReleaseMutationPulse()
+ {
+ float mutation =
+ Random.Range(0f, mutationPulseStrength);
+ Debug.Log(
+ $"[SHUB-NIGGURATH] Mutation Pulse :: {mutation}"
+ );
+ }
+ // ==================================================
+ // Influence Override
+ // ==================================================
+ public override void Influence()
+ {
+ Debug.Log(
+ "[SHUB-NIGGURATH] Organic matter mutates uncontrollably."
+ );
+ SpawnAbomination();
+ ExpandBiomass();
+ ReleaseMutationPulse();
+ }Example Unity Controller:
+ // ==================================================
+ // Withdrawal
+ // ==================================================
+ public override void Withdraw()
+ {
+ Debug.Log(
+ "[SHUB-NIGGURATH] The forest of flesh retreats into shadow."
+ );
+ }
+ }
+}
+using UnityEngine;
+using Nyalotha.Entities;
+public class ShubNiggurathTest : MonoBehaviour
+{
+ [SerializeField]
+ private ShubNiggurath shubNiggurath;
+ private void Start()
+ {
+ shubNiggurath.Manifest();
+ shubNiggurath.SpawnAbomination();
+ shubNiggurath.Influence();
+ shubNiggurath.Withdraw();
+ }
+}
+【 ♦️♦️ Code Sequentially in C# for Unity 】
+C#Show more
+NYALOTHA
+│
+├── The Black Threshold
+│ ├── Azathoth
+│ ├── Yog-Sothoth
+│ ├── Nyarlathotep
+│ └── Xa’irun — The Silence Beneath Thought
+│
+├── The Dreaming Trenches
+NYALOTHA
+│
+├── The Black Threshold
+│ ├── Azathoth
+│ ├── Yog-Sothoth
+│ ├── Nyarlathotep
+│ └── Xa’irun — The Silence Beneath Thought
+│
+├── The Dreaming Trenches
+// ==========================================================
+// SECTION XV
+// THE FLESH GARDENS
+// ENTITY :: G'HUUN
+// ==========================================================
+using UnityEngine;
+namespace Nyalotha.Entities
+{
+ // ======================================================
+ // G'HUUN
+ // The Pestilent Aberration
+ // ======================================================
+ public class GHuun : CosmicEntity
+ {
+ // ==================================================
+ // Infection Metrics
+ // ==================================================
+ [Header("G'HUUN")]
+ [SerializeField]
+ private float plagueIntensity = 980f;
+C# [SerializeField]
+ private bool biologicalCorruption = true;
+ [SerializeField]
+ private int infectedHosts = 0;
+ [SerializeField]
+ private float mutationVirulence = 84f;
+ [SerializeField]
+ private float rotExpansionRate = 65f;
+ // ==================================================
+ // Initialization
+ // ==================================================
+ private void Awake()
+ {
+ entityName = "G'HUUN";
+ title = "The Pestilent Aberration";
+ rank = CosmicRank.OldGod;
+ state = ConsciousState.Awakened;
+ corruptionRadius = 7600f;
+ madnessIntensity = 8800f;
+ realityDistortion = true;
+ }
+ // ==================================================
+ // Manifestation
+ // ==================================================
+ public override void Manifest()
+ {
+ base.Manifest();
+ Debug.Log(
+ "[G'HUUN] Rotting biomass spreads through the air."
+ );
+ }
+ // ==================================================
+ // Infect Host
+ // ==================================================
+ public void InfectHost()
+ { if (!biologicalCorruption)
+ return;
+ int newlyInfected =
+ Random.Range(10, 80);
+ infectedHosts += newlyInfected;
+ Debug.Log(
+ $"[G'HUUN] Newly Infected Hosts :: {newlyInfected}"
+ );
+ Debug.Log(
+ $"[G'HUUN] Total Infected :: {infectedHosts}"
+ );
+ }
+ // ==================================================
+ // Release Plague
+ // ==================================================
+ public void ReleasePlagueSpores()
+ {
+ float sporeLevel =
+ Random.Range(0f, plagueIntensity);
+ Debug.Log(
+ $"[G'HUUN] Spore Density :: {sporeLevel}"
+ );
+ }
+ // ==================================================
+ // Accelerate Mutation
+ // ==================================================
+ public void AccelerateMutation()
+ {
+ float mutation =
+ Random.Range(0f, mutationVirulence);
+ Debug.Log(
+ $"[G'HUUN] Mutation Virulence :: {mutation}"
+ );
+ }
+ // ==================================================
+ // Expand Rot
+ // ==================================================Example Unity Controller:
+ public void ExpandRot()
+ {
+ rotExpansionRate +=
+ Random.Range(2f, 12f);
+ Debug.Log(
+ $"[G'HUUN] Rot Expansion :: {rotExpansionRate}"
+ );
+ }
+ // ==================================================
+ // Influence Override
+ // ==================================================
+ public override void Influence()
+ {
+ Debug.Log(
+ "[G'HUUN] Diseased flesh overtakes living systems."
+ );
+ InfectHost();
+ ReleasePlagueSpores();
+ AccelerateMutation();
+ }
+ // ==================================================
+ // Withdrawal
+ // ==================================================
+ public override void Withdraw()
+ {
+ Debug.Log(
+ "[G'HUUN] The plague settles into dormant decay."
+ );
+ }
+ }
+}
+using UnityEngine;
+using Nyalotha.Entities;
+C#public class GHuunTest : MonoBehaviour
+{
+ [SerializeField]
+ private GHuun ghuun;
+ private void Start()
+ {
+ ghuun.Manifest();
+ ghuun.InfectHost();
+ ghuun.Influence();
+ ghuun.Withdraw();
+ }
+}
+

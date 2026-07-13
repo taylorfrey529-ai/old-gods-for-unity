@@ -1,0 +1,15 @@
+{
+  "name": "com.oldgods.anthology",
+  "version": "1.0.0",
+  "displayName": "Old Gods Anthology",
+  "description": "Original cosmic archetype controllers and abilities built on Old Gods Core.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.oldgods.core": "1.0.0"
+  },
+  "author": {
+    "name": "Taylor James Frey"
+  },
+  "keywords": ["simulation", "cosmic", "archetype", "abilities"]
+}
+

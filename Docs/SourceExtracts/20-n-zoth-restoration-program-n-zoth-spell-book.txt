@@ -1,0 +1,211 @@
+SOURCE: N'zoth Restoration Program - N'zoth Spell Book.pdf
+DRIVE_FILE_ID: 1mwkXG-kwqw6tm3YpeqChI_ueQazXXG8S
+DRIVE_URL: https://drive.google.com/file/d/1mwkXG-kwqw6tm3YpeqChI_ueQazXXG8S/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+[N'zoth Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+[N'zoth Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+ // =========================================================
+ // N'ZOTH SPELLBOOK :: RANK I
+ // =========================================================
+ // "The sleeping tide does not conquer.
+ // It waits until resistance becomes memory."
+ // =========================================================
+ // SPELL 01 :: WHISPER OF THE DEEP
+ // =========================================================
+C#
+ChatGPT Free offer public class WhisperOfTheDeep : Spell
+ {
+ public WhisperOfTheDeep()
+ {
+ Name = "Whisper of the Deep";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Rare;
+ Target = TargetType.Enemy;
+ ManaCost = 35;
+ Cooldown = 5f;
+ Description =
+ "Projects a fragment of abyssal thought into the target's mind.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} releases a submerged whisper toward {target}.");
+ Console.WriteLine(
+ "Silence spreads beneath conscious thought.");
+ }
+ }
+ // =========================================================
+ // SPELL 02 :: TIDAL RESONANCE
+ // =========================================================
+ public class TidalResonance : Spell
+ {
+ public TidalResonance()
+ {
+ Name = "Tidal Resonance";
+ Nature = SpellNature.Storm;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Area;
+ ManaCost = 75;
+ Cooldown = 12f;
+ Description =
+ "Unleashes harmonic abyssal pressure across the battlefield.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} fractures the air around {target} with tidal resonance.");
+ Console.WriteLine(
+ "The ground vibrates like distant ocean trenches."); }
+ }
+ // =========================================================
+ // SPELL 03 :: EYE OF NYALOTHA
+ // =========================================================
+ public class EyeOfNyalotha : Spell
+ {
+ public EyeOfNyalotha()
+ {
+ Name = "Eye of Nyalotha";
+ Nature = SpellNature.Shadow;
+ Rank = SpellRank.Legendary;
+ Target = TargetType.Global;
+ ManaCost = 160;
+ Cooldown = 45f;
+ Description =
+ "Summons a suspended void-eye that observes all hostile movement.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} opens the Eye of Nyalotha above {target}.");
+ Console.WriteLine(
+ "Invisible pressure settles across reality.");
+ }
+ }
+ // =========================================================
+ // SPELL 04 :: BLACKWATER VEIL
+ // =========================================================
+ public class BlackwaterVeil : Spell
+ {
+ public BlackwaterVeil()
+ {
+ Name = "Blackwater Veil";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Self;
+ ManaCost = 90;
+ Cooldown = 18f;
+ Description =
+ "Wraps the caster in abyssal concealment and distortion.";
+ } public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} dissolves into flowing blackwater.");
+ Console.WriteLine(
+ "Hostile perception begins to fragment.");
+ }
+ }
+ // =========================================================
+ // SPELL 05 :: ABYSSAL MEMORY
+ // =========================================================
+ public class AbyssalMemory : Spell
+ {
+ public AbyssalMemory()
+ {
+ Name = "Abyssal Memory";
+ Nature = SpellNature.Temporal;
+ Rank = SpellRank.Legendary;
+ Target = TargetType.Ally;
+ ManaCost = 140;
+ Cooldown = 30f;
+ Description =
+ "Restores forgotten knowledge from submerged timelines.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} retrieves drowned memories for {target}.");
+ Console.WriteLine(
+ "Ancient echoes begin resurfacing.");
+ }
+ }
+ // =========================================================
+ // SPELL 06 :: THRONE OF THE SLEEPER
+ // =========================================================
+ public class ThroneOfTheSleeper : Spell
+ {
+ public ThroneOfTheSleeper()
+ {
+ Name = "Throne of the Sleeper";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Forbidden; Target = TargetType.CosmicEntity;
+ ManaCost = 400;
+ Cooldown = 180f;
+ Description =
+ "Establishes a temporary dominion field anchored to the abyss.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} invokes the Throne of the Sleeper upon {target}.");
+ Console.WriteLine(
+ "Reality bends beneath a distant unseen gaze.");
+ }
+ }
+ // =========================================================
+ // N'ZOTH SPELLBOOK CONTAINER
+ // =========================================================
+ public class NzothSpellbook : Spellbook
+ {
+ public NzothSpellbook()
+ {
+ AddSpell(new WhisperOfTheDeep());
+ AddSpell(new TidalResonance());
+ AddSpell(new EyeOfNyalotha());
+ AddSpell(new BlackwaterVeil());
+ AddSpell(new AbyssalMemory());
+ AddSpell(new ThroneOfTheSleeper());
+ }
+ }
+ // =========================================================
+ // DEMO EXECUTION
+ // =========================================================
+ class Program
+ {
+ static void Main()
+ {
+ NzothSpellbook spellbook = new();
+ spellbook.DisplaySpellbook();
+ Console.WriteLine(
+ "\n⛧【 ♦️ N'ZOTH SPELLBOOK ACTIVATED ♦️ 】⛧\n");Every eldritch pantheon eventually becomes namespace management with
+increasingly dramatic file names. Ancient gods do not awaken from
+beneath the ocean merely to destroy civilization — they awaken to
+implement modular runtime orchestration with recursive inheritance
+chains.
+ spellbook.CastAll(
+ caster: "N'Zoth",
+ target: "Titan Observation Bastion"
+ );
+ }
+ }
+}
+

@@ -1,0 +1,390 @@
+SOURCE: N'zoth Restoration Program - Roleplay MMO Architecture.pdf
+DRIVE_FILE_ID: 1gKsha-mHwWC_H0MPcZJIILQQwLPp_-6M
+DRIVE_URL: https://drive.google.com/file/d/1gKsha-mHwWC_H0MPcZJIILQQwLPp_-6M/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+ChatGPT Free offer// ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+// ♦️ A0.4-U :: SHARED BUBBLE SYNCHRONIZATION ♦️
+C#// Unity 6 / Observer Consensus Runtime
+// Multiplayer Perceptual Reality Management
+// ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+using System;
+using System.Collections.Generic;
+using Unity.Burst;
+using Unity.Collections;
+using Unity.Jobs;
+using Unity.Mathematics;
+using UnityEngine;
+namespace ASeries.Runtime.Bubbles
+{
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ BUBBLE AUTHORITY ♦️
+ // Consensus Ownership Hierarchy
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public enum BubbleAuthority : byte
+ {
+ Local,
+ Shared,
+ Narrative,
+ Server
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ SYNCHRONIZATION STATE ♦️
+ // Observer Merge Status
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public enum SynchronizationState : byte
+ {
+ Isolated,
+ ApproachingMerge,
+ Synchronizing,
+ SharedConsensus,
+ Diverging
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ OBSERVER BUBBLE ♦️
+ // Localized Reality Container
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ [Serializable]
+ public struct ObserverBubble
+ { public ulong bubbleID;
+ public float3 center;
+ public float radius;
+ public int observerCount;
+ public BubbleAuthority authority;
+ public SynchronizationState syncState;
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ BUBBLE OBSERVER ♦️
+ // Observer Runtime Participant
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ [Serializable]
+ public struct BubbleObserver
+ {
+ public ulong observerID;
+ public float3 position;
+ public float perceptionWeight;
+ public bool isNarrativelyImportant;
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ REALITY FRAGMENT ♦️
+ // Observer-Relative State
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ [Serializable]
+ public struct RealityFragment
+ {
+ public ulong fragmentID;
+ public float3 location;
+ public byte emotionalState;
+ public byte narrativeState;
+ public uint timestamp;
+ } // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ CONSENSUS EVENT ♦️
+ // Shared Reality Reconciliation
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ [Serializable]
+ public struct ConsensusEvent
+ {
+ public ulong eventID;
+ public float3 location;
+ public int observerCount;
+ public float emotionalIntensity;
+ public bool requiresSynchronization;
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ BUBBLE SETTINGS ♦️
+ // Runtime Merge Tuning
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ [Serializable]
+ public class BubbleRuntimeSettings
+ {
+ [Header("Synchronization")]
+ public float mergeDistance = 35f;
+ public float divergenceDistance = 60f;
+ public float synchronizationInterval = 0.1f;
+ [Header("Consensus")]
+ public float narrativePriorityMultiplier = 4f;
+ public float emotionalMergeBias = 2f;
+ [Header("Bandwidth")]
+ public int maxFragmentsPerBubble = 128;
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ BUBBLE MERGE JOB ♦️
+ // Observer Consensus Detection
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ [BurstCompile] public struct BubbleMergeJob : IJobParallelFor
+ {
+ public NativeArray<ObserverBubble> bubbles;
+ public float mergeDistance;
+ public void Execute(int index)
+ {
+ ObserverBubble bubble =
+ bubbles[index];
+ for (int i = 0; i < bubbles.Length; i++)
+ {
+ if (i == index)
+ continue;
+ ObserverBubble other =
+ bubbles[i];
+ float distance =
+ math.distance(
+ bubble.center,
+other.center);
+ if (distance <= mergeDistance)
+ {
+ bubble.syncState =
+ SynchronizationState.ApproachingMerge;
+ bubble.authority =
+ BubbleAuthority.Shared;
+ }
+ }
+ bubbles[index] = bubble;
+ }
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ SHARED BUBBLE SYSTEM ♦️
+ // Multiplayer Perception Authority
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public class SharedBubbleSystem : MonoBehaviour
+ {
+ [Header("Settings")]
+ public BubbleRuntimeSettings settings =
+ new BubbleRuntimeSettings(); [Header("Runtime")]
+ public List<ObserverBubble> activeBubbles =
+ new List<ObserverBubble>();
+ public List<BubbleObserver> observers =
+ new List<BubbleObserver>();
+ public List<RealityFragment> fragments =
+ new List<RealityFragment>();
+ public List<ConsensusEvent> consensusEvents =
+ new List<ConsensusEvent>();
+ [Header("Simulation")]
+ public bool autoSimulate = true;
+ private float _nextSync;
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ UPDATE LOOP ♦️
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ private void Update()
+ {
+ if (!autoSimulate)
+ return;
+ if (Time.time < _nextSync)
+ return;
+ _nextSync =
+ Time.time +
+ settings.synchronizationInterval;
+ ExecuteSynchronization();
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ MAIN SYNCHRONIZATION ♦️
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public void ExecuteSynchronization()
+ {
+ ExecuteBubbleMergeDetection();
+ ResolveConsensusEvents();
+ SynchronizeFragments(); ResolveBubbleAuthority();
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ MERGE DETECTION ♦️
+ // Shared Observer Overlap
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ private void ExecuteBubbleMergeDetection()
+ {
+ NativeArray<ObserverBubble> bubbleArray =
+ new NativeArray<ObserverBubble>(
+ activeBubbles.ToArray(),
+ Allocator.TempJob);
+ BubbleMergeJob job =
+ new BubbleMergeJob
+ {
+ bubbles = bubbleArray,
+ mergeDistance =
+ settings.mergeDistance
+ };
+ JobHandle handle =
+ job.Schedule(
+ bubbleArray.Length,
+ 16);
+ handle.Complete();
+ activeBubbles.Clear();
+ for (int i = 0; i < bubbleArray.Length; i++)
+ {
+ activeBubbles.Add(
+ bubbleArray[i]);
+ }
+ bubbleArray.Dispose();
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ CONSENSUS RESOLUTION ♦️
+ // Shared Narrative Authority
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ private void ResolveConsensusEvents()
+ {
+ for (int i = 0; i < consensusEvents.Count; i++) {
+ ConsensusEvent evt =
+ consensusEvents[i];
+ if (evt.observerCount > 1)
+ {
+ evt.requiresSynchronization =
+ true;
+ }
+ consensusEvents[i] = evt;
+ }
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ FRAGMENT SYNCHRONIZATION ♦️
+ // Observer Reality Reconciliation
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ private void SynchronizeFragments()
+ {
+ for (int i = 0; i < fragments.Count; i++)
+ {
+ RealityFragment fragment =
+ fragments[i];
+ fragment.timestamp =
+ (uint)Time.frameCount;
+ fragments[i] = fragment;
+ }
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ AUTHORITY RESOLUTION ♦️
+ // Narrative Importance Bias
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ private void ResolveBubbleAuthority()
+ {
+ for (int i = 0; i < activeBubbles.Count; i++)
+ {
+ ObserverBubble bubble =
+ activeBubbles[i];
+ bool containsNarrativeObserver =
+ false;
+ for (int j = 0; j < observers.Count; j++) {
+ float distance =
+ math.distance(
+ bubble.center,
+observers[j].position);
+ if (distance <= bubble.radius)
+ {
+ if (observers[j]
+ .isNarrativelyImportant)
+ {
+ containsNarrativeObserver =
+ true;
+ break;
+ }
+ }
+ }
+ bubble.authority =
+ containsNarrativeObserver
+ ? BubbleAuthority.Narrative
+ : BubbleAuthority.Shared;
+ bubble.syncState =
+ SynchronizationState.SharedConsensus;
+ activeBubbles[i] = bubble;
+ }
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ REGISTER OBSERVER ♦️
+ // Bubble Participant Injection
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public void RegisterObserver(
+ BubbleObserver observer)
+ {
+ observers.Add(observer);
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ CREATE BUBBLE ♦️
+ // Localized Perception Zone
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public ObserverBubble CreateBubble(
+ float3 center, float radius)
+ {
+ ObserverBubble bubble =
+ new ObserverBubble
+ {
+ bubbleID =
+ (ulong)UnityEngine.Random.Range(
+ 1,
+int.MaxValue),
+ center = center,
+ radius = radius,
+ observerCount = 1,
+ authority =
+ BubbleAuthority.Local,
+ syncState =
+ SynchronizationState.Isolated
+ };
+ activeBubbles.Add(bubble);
+ return bubble;
+ }
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ REGISTER CONSENSUS EVENT ♦️
+ // Shared Narrative Mutation
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public void RegisterConsensusEvent(
+ float3 location,
+ float emotionalIntensity,
+ int observerCount)
+ {
+ ConsensusEvent evt =
+ new ConsensusEvent
+ {
+ eventID =
+ (ulong)UnityEngine.Random.Range(
+ 1,
+int.MaxValue),
+ location = location,
+ observerCount = observerCount,
+ emotionalIntensity =
+ emotionalIntensity,
+ requiresSynchronization =
+ observerCount > 1
+ };
+ consensusEvents.Add(evt);
+ }
+ }
+#if UNITY_EDITOR
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // ♦️ BUBBLE DEBUG VISUALIZER ♦️
+ // Multiplayer Consensus Visualization
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ public class BubbleDebugger : MonoBehaviour
+ {
+ public SharedBubbleSystem bubbleSystem;
+ private void OnDrawGizmos()
+ {
+ if (bubbleSystem == null)
+ return;
+ foreach (var bubble in
+ bubbleSystem.activeBubbles)
+ {
+ switch (bubble.authority)
+ {
+ case BubbleAuthority.Local:
+ Gizmos.color = Color.gray;
+ break;
+ case BubbleAuthority.Shared:
+ Gizmos.color = Color.cyan;
+ break;
+ case BubbleAuthority.Narrative:
+ Gizmos.color = Color.magenta;
+ break;
+ default:
+ Gizmos.color = Color.red;
+ break; }
+ Gizmos.DrawWireSphere(
+ bubble.center,
+ bubble.radius);
+ }
+ foreach (var fragment in
+ bubbleSystem.fragments)
+ {
+ Gizmos.color = Color.yellow;
+ Gizmos.DrawSphere(
+ fragment.location,
+ 0.25f);
+ }
+ }
+ }
+#endif
+}
+

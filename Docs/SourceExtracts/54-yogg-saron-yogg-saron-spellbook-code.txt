@@ -1,0 +1,193 @@
+SOURCE: Yogg'Saron - Yogg'Saron Spellbook Code.pdf
+DRIVE_FILE_ID: 1KlslTTVifs8ou2kEzR1sBdCdJ37d9lcG
+DRIVE_URL: https://drive.google.com/file/d/1KlslTTVifs8ou2kEzR1sBdCdJ37d9lcG/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+[Yogg'Saron Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+[Yogg'Saron Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+ // ⛧━━━━━━━━━━━━⛧
+ // YOGG'SARON SPELLBOOK :: RANK I
+ // "The first whisper is never the loudest."
+ // ⛧━━━━━━━━━━━━⛧
+ // =========================================================
+ // SPELL I :: WHISPER OF THE DEEP
+ // =========================================================
+ public class WhisperOfTheDeep : Spell
+ { public WhisperOfTheDeep()
+ {
+ Name = "Whisper of the Deep";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Common;
+ Target = TargetType.Enemy;
+ ManaCost = 18;
+ Cooldown = 4f;
+ Description =
+ "Projects forbidden murmurs into the target's mind, " +
+ "causing hesitation and unstable perception.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} releases submerged whispers toward {target}.");
+ Console.WriteLine("The air vibrates with impossible voices.");
+ }
+ }
+ // =========================================================
+ // SPELL II :: EYE OF OBSIDIAN SLEEP
+ // =========================================================
+ public class EyeOfObsidianSleep : Spell
+ {
+ public EyeOfObsidianSleep()
+ {
+ Name = "Eye of Obsidian Sleep";
+ Nature = SpellNature.Shadow;
+ Rank = SpellRank.Rare;
+ Target = TargetType.Area;
+ ManaCost = 45;
+ Cooldown = 10f;
+ Description =
+ "Summons an observing void-eye that weakens enemy focus " +
+ "and clouds directional awareness.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} opens a blackened eye above {target}.");
+ Console.WriteLine("Shadows begin watching from impossible angles.");
+ }
+ }
+ // ========================================================= // SPELL III :: TENDRILS OF THE ABYSS
+ // =========================================================
+ public class TendrilsOfTheAbyss : Spell
+ {
+ public TendrilsOfTheAbyss()
+ {
+ Name = "Tendrils of the Abyss";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Area;
+ ManaCost = 72;
+ Cooldown = 16f;
+ Description =
+ "Void-tendrils emerge from fractured ground and restrain " +
+ "everything caught within their radius.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} fractures reality beneath {target}.");
+ Console.WriteLine("Abyssal tendrils coil upward from the darkness.");
+ }
+ }
+ // =========================================================
+ // SPELL IV :: SANITY FRACTURE
+ // =========================================================
+ public class SanityFracture : Spell
+ {
+ public SanityFracture()
+ {
+ Name = "Sanity Fracture";
+ Nature = SpellNature.Necrotic;
+ Rank = SpellRank.Legendary;
+ Target = TargetType.Enemy;
+ ManaCost = 110;
+ Cooldown = 28f;
+ Description =
+ "Shatters coherent thought patterns and induces unstable hallucinations.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} fractures the mental defenses of {target}.");
+ Console.WriteLine("Reality briefly loses structural consistency."); }
+ }
+ // =========================================================
+ // SPELL V :: THRONE OF THE SLEEPING VOID
+ // =========================================================
+ public class ThroneOfTheSleepingVoid : Spell
+ {
+ public ThroneOfTheSleepingVoid()
+ {
+ Name = "Throne of the Sleeping Void";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Forbidden;
+ Target = TargetType.Global;
+ ManaCost = 240;
+ Cooldown = 180f;
+ Description =
+ "Manifestation ritual that blankets the battlefield in " +
+ "silent cosmic pressure.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} invokes the Throne above {target}.");
+ Console.WriteLine("The sky dims as distant stars cease responding.");
+ }
+ }
+ // =========================================================
+ // YOGG'SARON RANK I SPELLBOOK
+ // =========================================================
+ public class YoggSaronSpellbookRank1
+ {
+ private readonly List<Spell> _spells = new();
+ public YoggSaronSpellbookRank1()
+ {
+ _spells.Add(new WhisperOfTheDeep());
+ _spells.Add(new EyeOfObsidianSleep());
+ _spells.Add(new TendrilsOfTheAbyss());
+ _spells.Add(new SanityFracture());
+ _spells.Add(new ThroneOfTheSleepingVoid());
+ }
+ public void DisplayAll()
+ { Console.WriteLine("\n⛧ YOGG'SARON SPELLBOOK :: RANK I ⛧\n");
+ foreach (var spell in _spells)
+ {
+ spell.DisplayInfo();
+ Console.WriteLine("─── ✦ ───");
+ }
+ }
+ public void CastAll(string caster, string target)
+ {
+ Console.WriteLine("\n♦════════════♦");
+ Console.WriteLine("VOID EXECUTION SEQUENCE INITIATED");
+ Console.WriteLine("♦════════════♦\n");
+ foreach (var spell in _spells)
+ {
+ spell.Cast(caster, target);
+ Console.WriteLine("----------------------------------");
+ }
+ }
+ }
+ // =========================================================
+ // DEMO EXECUTION
+ // =========================================================
+ class Program
+ {
+ static void Main()
+ {
+ YoggSaronSpellbookRank1 spellbook =
+ new YoggSaronSpellbookRank1();
+ spellbook.DisplayAll();
+ spellbook.CastAll(
+ caster: "Yogg'Saron",
+ target: "Ulduar Depths"
+ );
+ }
+ }
+}ChatGPT Free offer
+

@@ -1,0 +1,347 @@
+SOURCE: Old Gods for Unity - B-Series Roadmap Refinement.pdf
+DRIVE_FILE_ID: 1L5y_hMMOwThNfCCJLFolIgxLmMsk3IGU
+DRIVE_URL: https://drive.google.com/file/d/1L5y_hMMOwThNfCCJLFolIgxLmMsk3IGU/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+# ⛧ OLD GODS FOR UNITY ⛧
+# B-SERIES ROADMAP
+## Runtime Services, Multiplayer & Production
+Platform
+### "Connect Every World."
+The **A-Series** established the deterministic
+simulation kernel, civilization runtime, planetary
+# ⛧ OLD GODS FOR UNITY ⛧
+# B-SERIES ROADMAP
+## Runtime Services, Multiplayer & Production
+Platform
+### "Connect Every World."
+The **A-Series** established the deterministic
+simulation kernel, civilization runtime, planetary
+The B-Series is logically structured and provides a good transition from an
+engine-focused roadmap to a production platform. It also aligns well with
+the project's existing direction of a graph-driven simulation centered on the
+Resonance Engine and visual authoring architecture.
+To strengthen the roadmap before beginning implementation, I would
+insert an additional layer beneath the existing B-series. The current
+roadmap covers services, but it leaves the internal runtime architecture of
+those services largely implicit. Establishing those foundational runtime
+systems first will make later modules more cohesive.
+A refined roadmap would look like this:
+Resonance driven cosmic simulat…These become the substrate on which every other B-series subsystem
+depends.
+I would also expand the multiplayer layer into multiple implementation
+milestones rather than treating it as a single feature.
+Because the project's simulation revolves around Resonance propagation,
+networking should synchronize graph state instead of arbitrary
+GameObjects.
+Likewise, persistence should evolve beyond save files into an eventsourced simulation history.
+B.0 Platform Foundation
+│
+├── B.0.1 Runtime Bootstrap
+├── B.0.2 Service Registry
+├── B.0.3 Dependency Injection
+├── B.0.4 Configuration System
+├── B.0.5 Event Bus
+├── B.0.6 Scheduler
+├── B.0.7 Runtime Lifecycle
+├── B.0.8 Diagnostics
+└── B.0.9 Plugin Loader
+B.1 Multiplayer Networking
+B.1.1 Transport Layer
+B.1.2 Session Management
+B.1.3 Tick Synchronization
+B.1.4 State Replication
+B.1.5 Interest Management
+B.1.6 Rollback
+B.1.7 Prediction
+B.1.8 Bandwidth Optimization
+B.1.9 Replay Capture
+B.3 Persistent World ServicesRather than storing only object state, major simulation events become
+replayable. This naturally supports debugging, rollback, analytics, and
+deterministic multiplayer.
+The existing Resonance architecture also suggests introducing a
+dedicated runtime service.
+Snapshots
+↓
+Event Journal
+↓
+Replay
+↓
+Migration
+↓
+Archive
+B.3.5 Resonance Persistence
+Entity Resonance
+↓
+Regional Resonance
+↓
+World Resonance
+↓
+Historical Resonance
+↓
+ReplayThis complements the project's core identity as a resonance-driven
+simulation.
+For distributed hosting, a world-partition architecture would scale better
+than simple regional clustering.
+This permits simulation to scale from a single machine to a distributed
+cluster without changing gameplay logic.
+The Modding SDK can also be expanded. Given the existing plans for
+specialized nodes and graph authoring, it should expose nearly every
+simulation primitive rather than only content packs.
+Resonance driven cosmic simulat…
+Global Coordinator
+ │
+────────┼────────
+ │
+ Realm Cluster
+ │
+────────┼────────
+ │
+Region Services
+ │
+────────┼────────
+ │
+Simulation Cells
+ │
+────────┼────────
+ │
+Graph Nodes
+Unity Old God Nodes
+SDK
+Nodes
+Graphs
+Resonance Channels
+Cult BehaviorsAnother addition that fits naturally between Live Operations and Analytics
+is a dedicated observability platform.
+This separates operational health from gameplay analytics.
+The AI Director can also be expanded into a hierarchy.
+AI Directors
+World Events
+Civilizations
+UI
+Editor Extensions
+Services
+B.7.5 Observability
+Logging
+↓
+Metrics
+↓
+Tracing
+↓
+Alerts
+↓
+Incident Reports
+Global Director
+↓Each layer makes decisions appropriate to its scope while preserving
+deterministic simulation.
+For deployment, consider broadening targets to include edge and selfhosted environments.
+Finally, the transition into the Ω-Series would benefit from one intermediate
+milestone that unifies all platform services before introducing large-scale
+orchestration.
+Realm Director
+↓
+Regional Director
+↓
+Settlement Director
+↓
+Encounter Director
+Windows
+Linux
+macOS
+Docker
+Kubernetes
+Edge Servers
+Cloud
+Self-HostedOverall, the revised roadmap would contain approximately:
+B.0–B.20 major milestones.
+Around 120–150 implementation modules.
+A clear dependency chain from runtime infrastructure to multiplayer,
+persistence, cloud deployment, tooling, and production release.
+That structure also aligns with the project's commercial direction: a Core
+Framework providing the runtime, resonance engine, graph architecture,
+and services, with premium expansion packs layered on top as content
+modules rather than engine modifications.
+B.20 Unified Runtime Platform
+Networking
+ │
+Persistence
+ │
+Assets
+ │
+Analytics
+ │
+AI Director
+ │
+Marketplace
+ │
+SDK
+ │
+Operations
+ ▼
+Unified Platform Runtime
+ ▼
+Ω-Series
+Old Gods influencer project
+Sources
+【 ♦️ Code Sequentially (C# for Unity) ♦️ 】Proceeding sequentially, the first implementation should be B.0.1 —
+Runtime Bootstrap. This establishes the application's lifecycle and
+provides the entry point for every subsequent B-Series service.
+A suggested folder structure:
+Assembly:
+Namespace:
+IRuntimeService.cs
+OldGods
+├── Core
+│ ├── Bootstrap
+│ ├── Configuration
+│ ├── Runtime
+│ ├── Services
+│ └── Utilities
+├── Networking
+├── Persistence
+├── Authentication
+├── Editor
+└── Tests
+OldGods.Core
+namespace OldGods.Core
+{
+}
+C#RuntimeService.cs
+namespace OldGods.Core
+{
+ /// <summary>
+ /// Base interface implemented by every runtime service.
+ /// </summary>
+ public interface IRuntimeService
+ {
+ string Name { get; }
+ bool Initialized { get; }
+ void Initialize();
+ void Shutdown();
+ }
+}
+namespace OldGods.Core
+{
+ /// <summary>
+ /// Base class for all platform services.
+ /// </summary>
+ public abstract class RuntimeService : IRuntimeService
+ {
+ public abstract string Name { get; }
+ public bool Initialized { get; private set; }
+ public void Initialize()
+ {
+ if (Initialized)
+ return;
+ OnInitialize();
+ Initialized = true;
+ }
+ public void Shutdown() C#RuntimeBootstrap.cs
+ {
+ if (!Initialized)
+ return;
+ OnShutdown();
+ Initialized = false;
+ }
+ protected abstract void OnInitialize();
+ protected abstract void OnShutdown();
+ }
+}
+using System.Collections.Generic;
+using UnityEngine;
+namespace OldGods.Core
+{
+ /// <summary>
+ /// Entry point for the Old Gods runtime.
+ /// </summary>
+ public sealed class RuntimeBootstrap : MonoBehaviour
+ {
+ public static RuntimeBootstrap Instance { get; private set; }
+ private readonly List<IRuntimeService> _services = new();
+ private void Awake()
+ {
+ if (Instance != null)
+ {
+ Destroy(gameObject);
+ return;
+ }
+ Instance = this;
+C#RuntimeState.cs
+ DontDestroyOnLoad(gameObject);
+ RegisterCoreServices();
+ InitializeServices();
+ }
+ private void OnApplicationQuit()
+ {
+ ShutdownServices();
+ }
+ private void RegisterCoreServices()
+ {
+ // Added in B.0.2+
+ }
+ public void Register(IRuntimeService service)
+ {
+ if (!_services.Contains(service))
+ _services.Add(service);
+ }
+ private void InitializeServices()
+ {
+ foreach (var service in _services)
+ service.Initialize();
+ }
+ private void ShutdownServices()
+ {
+ for (int i = _services.Count - 1; i >= 0; i--)
+ _services[i].Shutdown();
+ }
+ }
+}
+namespace OldGods.Core
+{
+C#
+Old Gods for Unity TF TFRuntimeVersion.cs
+Current dependency graph:
+ public enum RuntimeState
+ {
+ Uninitialized,
+ Initializing,
+ Running,
+ Paused,
+ ShuttingDown,
+ Stopped
+ }
+}
+namespace OldGods.Core
+{
+ public static class RuntimeVersion
+ {
+ public const string Name = "Old Gods Runtime";
+ public const int Major = 0;
+ public const int Minor = 1;
+ public const int Patch = 0;
+ public static string Version =>
+ $"{Major}.{Minor}.{Patch}";
+ }
+}
+RuntimeBootstrap
+ │
+ ▼
+Runtime Services
+ │
+ ▼
+C#This completes B.0.1 — Runtime Bootstrap.
+The next sequential milestone is B.0.2 — Service Registry, which will
+introduce a centralized registry responsible for discovery, registration,
+lookup, lifecycle ordering, and dependency management for all runtime
+services. It will replace the temporary List<IRuntimeService> with a
+production-ready service container that the remainder of the B-Series will
+build upon.
+Networking
+Persistence
+Authentication
+Telemetry
+Analytics
+Asset Streaming
+Live Operations
+

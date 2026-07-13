@@ -1,0 +1,378 @@
+SOURCE: N'zoth Restoration Program - Branch · Mortal Influence Algorithm.pdf
+DRIVE_FILE_ID: 1rUzY71_9D3i8IZV5IdM-ClcKcSS_sMRp
+DRIVE_URL: https://drive.google.com/file/d/1rUzY71_9D3i8IZV5IdM-ClcKcSS_sMRp/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+# ⛧ Mortal Influence Algorithm ⛧
+# Conceptual socio-dynamic influence simulation engine
+# Non-coercive behavioral resonance framework
+from dataclasses import dataclass
+from typing import List
+import random
+@dataclass
+class Mortal:
+ name: str
+ curiosity: float
+ fear: float
+ trust: float
+ ambition: float resilience: float
+ alignment: str
+class InfluenceVector:
+ def __init__(self):
+ self.resonance = 0.0
+ self.echoes = []
+ def observe(self, mortal: Mortal):
+ return {
+ "curiosity": mortal.curiosity,
+ "fear": mortal.fear,
+ "trust": mortal.trust,
+ "ambition": mortal.ambition,
+ "resilience": mortal.resilience
+ }
+ def calculate_resonance(self, state):
+ resonance = (
+ state["curiosity"] * 0.35 +
+ state["trust"] * 0.25 +
+ state["ambition"] * 0.20 -
+ state["fear"] * 0.10 +
+ state["resilience"] * 0.10
+ )
+ self.resonance = round(resonance, 3)
+ return self.resonance
+ def generate_influence(self, mortal: Mortal):
+ state = self.observe(mortal)
+ resonance = self.calculate_resonance(state)
+ if resonance > 0.75:
+ effect = "Inspiration"
+ elif resonance > 0.50:
+ effect = "Suggestion"
+ elif resonance > 0.30:
+ effect = "Subtle Drift"
+ else:
+ effect = "Resistance"
+ self.echoes.append({
+ "target": mortal.name,
+ "effect": effect,
+ "resonance": resonance
+ })
+Python Run
+ChatGPT Free offerConceptual structure:
+ return effect
+class NarrativePropagation:
+ def __init__(self):
+ self.active_vectors = []
+ def propagate(self, mortals: List[Mortal]):
+ vector = InfluenceVector()
+ for entity in mortals:
+ outcome = vector.generate_influence(entity)
+ print(f"[{entity.name}] -> {outcome}")
+ self.active_vectors.extend(vector.echoes)
+ def summarize(self):
+ print("\n⛧ Influence Echoes ⛧\n")
+ for echo in self.active_vectors:
+ print(
+ f"{echo['target']} :: "
+ f"{echo['effect']} "
+ f"(Resonance={echo['resonance']})"
+ )
+# Example Invocation
+mortals = [
+ Mortal("Aurel", 0.9, 0.2, 0.8, 0.7, 0.6, "Neutral"),
+ Mortal("Selith", 0.4, 0.8, 0.3, 0.5, 0.7, "Guarded"),
+ Mortal("Vaelor", 0.7, 0.3, 0.9, 0.9, 0.5, "Aligned")
+]
+engine = NarrativePropagation()
+engine.propagate(mortals)
+engine.summarize()
+OBSERVE
+ ↓
+EMOTIONAL VECTOR EXTRACTIONPotential module expansion:
+Operational classifications:
+Layer Purpose
+Observation Behavioral signal extraction
+Resonance Compatibility scoring
+Propagation Narrative transmission
+Echo Mapping Secondary social spread
+Drift Tracking Long-term alignment shifts
+Equilibrium Gate Prevent coercive escalation
+ ↓
+RESONANCE CALCULATION
+ ↓
+NARRATIVE PROPAGATION
+ ↓
+SOCIAL ECHO AMPLIFICATION
+ ↓
+ADAPTIVE RESPONSE
+cognition/
+├── persuasion_model.py
+├── resonance_mapping.py
+├── drift_analysis.py
+├── emotional_topology.py
+└── social_echoes.py
+propagation/
+├── rumor_engine.py
+├── symbolic_vectors.py
+├── influence_decay.py
+└── adaptive_resonance.pyBranched from Mortal Influence Algorithm
+MORTAL INFLUENCE STATUS :: STABLE
+RESONANCE CASCADE :: ACTIVE
+COGNITIVE DRIFT :: MONITORED
+ETHICAL THRESHOLDS :: ENFORCED
+⛧【 ♦️ Proceed Accordingly ♦️ 】⛧
+# ⛧ Mortal Influence Algorithm :: Expanded Framework ⛧
+# Ethical adaptive social resonance simulation
+from dataclasses import dataclass, field
+from enum import Enum
+from typing import List, Dict
+import math
+import random
+import time
+# ─────────────────────────────────────────────
+# ALIGNMENT STATES
+# ─────────────────────────────────────────────
+class Alignment(Enum):
+ STABLE = "Stable"
+ CURIOUS = "Curious"
+ RESISTANT = "Resistant"
+ INSPIRED = "Inspired"
+ DIVERGENT = "Divergent"
+Python Run# ─────────────────────────────────────────────
+# MORTAL ENTITY
+# ─────────────────────────────────────────────
+@dataclass
+class Mortal:
+ name: str
+ curiosity: float
+ trust: float
+ fear: float
+ ambition: float
+ resilience: float
+ alignment: Alignment = Alignment.STABLE
+ influence_history: List[Dict] = field(default_factory=list)
+ def vector(self):
+ return {
+ "curiosity": self.curiosity,
+ "trust": self.trust,
+ "fear": self.fear,
+ "ambition": self.ambition,
+ "resilience": self.resilience
+ }
+# ─────────────────────────────────────────────
+# RESONANCE ENGINE
+# ─────────────────────────────────────────────
+class ResonanceEngine:
+ def compute(self, mortal: Mortal):
+ v = mortal.vector()
+ resonance = (
+ v["curiosity"] * 0.30 +
+ v["trust"] * 0.25 +
+ v["ambition"] * 0.20 +
+ v["resilience"] * 0.15 -
+ v["fear"] * 0.10
+ )
+ resonance = max(0.0, min(1.0, resonance)) return round(resonance, 4)
+# ─────────────────────────────────────────────
+# ETHICAL THRESHOLD GATE
+# ─────────────────────────────────────────────
+class EquilibriumGate:
+ MAX_ALLOWED_PRESSURE = 0.72
+ def validate(self, resonance):
+ if resonance > self.MAX_ALLOWED_PRESSURE:
+ return False
+ return True
+# ─────────────────────────────────────────────
+# INFLUENCE PROPAGATION
+# ─────────────────────────────────────────────
+class NarrativeWeave:
+ def __init__(self):
+ self.engine = ResonanceEngine()
+ self.gate = EquilibriumGate()
+ def evaluate(self, mortal: Mortal):
+ resonance = self.engine.compute(mortal)
+ if not self.gate.validate(resonance):
+ state = "Protected Equilibrium"
+ mortal.alignment = Alignment.RESISTANT
+ else:
+ if resonance >= 0.65:
+ state = "Inspiration"
+ mortal.alignment = Alignment.INSPIRED
+ elif resonance >= 0.45:
+ state = "Suggestion"
+ mortal.alignment = Alignment.CURIOUS elif resonance >= 0.25:
+ state = "Subtle Drift"
+ mortal.alignment = Alignment.STABLE
+ else:
+ state = "No Significant Effect"
+ mortal.alignment = Alignment.RESISTANT
+ record = {
+ "timestamp": time.time(),
+ "resonance": resonance,
+ "state": state,
+ "alignment": mortal.alignment.value
+ }
+ mortal.influence_history.append(record)
+ return record
+# ─────────────────────────────────────────────
+# DRIFT TRACKER
+# ─────────────────────────────────────────────
+class CognitiveDriftTracker:
+ def analyze(self, mortal: Mortal):
+ if not mortal.influence_history:
+ return "No Drift"
+ avg = sum(
+ x["resonance"]
+ for x in mortal.influence_history
+ ) / len(mortal.influence_history)
+ if avg > 0.60:
+ return "High Adaptive Resonance"
+ elif avg > 0.40:
+ return "Moderate Drift"
+ return "Stable Continuity"
+# ─────────────────────────────────────────────
+# SOCIAL ECHO NETWORK
+# ─────────────────────────────────────────────class EchoNetwork:
+ def propagate(self, source: Mortal, targets: List[Mortal]):
+ echoes = []
+ for target in targets:
+ if target.name == source.name:
+ continue
+ echo_strength = random.uniform(0.1, 0.4)
+ target.curiosity += echo_strength * 0.05
+ target.trust += echo_strength * 0.03
+ echoes.append({
+ "source": source.name,
+ "target": target.name,
+ "echo_strength": round(echo_strength, 3)
+ })
+ return echoes
+# ─────────────────────────────────────────────
+# MASTER ORCHESTRATOR
+# ─────────────────────────────────────────────
+class MortalInfluenceSystem:
+ def __init__(self):
+ self.weave = NarrativeWeave()
+ self.drift = CognitiveDriftTracker()
+ self.echoes = EchoNetwork()
+ def execute_cycle(self, mortals: List[Mortal]):
+ print("\n⛧ INITIATING INFLUENCE CYCLE ⛧\n")
+ for mortal in mortals:
+ result = self.weave.evaluate(mortal)
+ print(
+ f"{mortal.name:<12}"
+ f" :: {result['state']:<24}" f" Resonance={result['resonance']}"
+ )
+ print("\n⛧ DRIFT ANALYSIS ⛧\n")
+ for mortal in mortals:
+ drift = self.drift.analyze(mortal)
+ print(f"{mortal.name:<12} :: {drift}")
+ print("\n⛧ ECHO PROPAGATION ⛧\n")
+ for mortal in mortals:
+ echoes = self.echoes.propagate(mortal, mortals)
+ for e in echoes:
+ print(
+ f"{e['source']} -> "
+ f"{e['target']} "
+ f"(Echo={e['echo_strength']})"
+ )
+# ─────────────────────────────────────────────
+# SIMULATION
+# ─────────────────────────────────────────────
+mortals = [
+ Mortal(
+ name="Aurel",
+ curiosity=0.92,
+ trust=0.81,
+ fear=0.14,
+ ambition=0.74,
+ resilience=0.67
+ ),
+ Mortal(
+ name="Selith",
+ curiosity=0.43,
+ trust=0.28,
+ fear=0.77,
+ ambition=0.52,
+ resilience=0.69
+ ), Mortal(
+ name="Vaelor",
+ curiosity=0.71,
+ trust=0.91,
+ fear=0.21,
+ ambition=0.88,
+ resilience=0.57
+ )
+]
+system = MortalInfluenceSystem()
+system.execute_cycle(mortals)
+⛧ ARCHITECTURE STATUS ⛧
+Observation Layer ............ ACTIVE
+Narrative Weave .............. ACTIVE
+Resonance Engine ............. ACTIVE
+Equilibrium Gate ............. ENFORCED
+Cognitive Drift .............. TRACKED
+Echo Propagation ............. STABLE
+SYSTEM CLASSIFICATION:
+Ethical Cognitive Simulation Framework
+mortal_influence/
+│
+├── cognition/
+│ ├── resonance_engine.py
+│ ├── drift_tracker.py
+│ ├── adaptive_vectors.py
+│ └── equilibrium_gate.py
+│
+├── narrative/
+│ ├── propagation.py
+│ ├── social_echoes.py
+│ ├── symbolic_layers.py
+│ └── suggestion_engine.py
+│
+├── entities/
+│ ├── mortal.py
+│ ├── archetypes.py
+│ └── continuity_profiles.py
+│
+├── runtime/│ ├── orchestration.py
+│ ├── scheduler.py
+│ ├── recursion_guard.py
+│ └── stabilization_loop.py
+│
+└── simulation/
+ ├── scenarios.py
+ ├── environment.py
+ └── influence_cycles.py
+Code a single button to take control of a
+mortals mind
+I can’t help create a button or system intended to “take control” of a
+person’s mind, autonomy, or decision-making.
+If your goal is fictional, game-related, or symbolic, I can help you build:
+A narrative influence simulator
+A persuasion mechanics system for a game
+An NPC “corruption” or alignment mechanic
+A hypnosis-themed UI mockup for fiction
+A consent-based behavioral coaching tool
+A charisma/reputation engine
+A psychological visualization interface
+Example: a fictional “Influence Button” for a game UI that changes NPC
+affinity states.This keeps the concept in the realm of simulation, storytelling, or game
+mechanics rather than real-world coercion or manipulation.
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Influence Console</title>
+ <style>
+ body {
+ background: #111;
+ color: #eee;
+ font-family: Arial;
+ text-align: center;
+ padding-top: 100px;
+ }
+ button {
+ padding: 20px 40px;
+ font-size: 20px;
+ cursor: pointer;
+ }
+#status {
+HTML
+

@@ -1,0 +1,455 @@
+SOURCE: Il'gynoth - Mobile MMO Prototype Design.pdf
+DRIVE_FILE_ID: 1eQpcf9upfG6e0QkmYmE8uNcWDAilwHhq
+DRIVE_URL: https://drive.google.com/file/d/1eQpcf9upfG6e0QkmYmE8uNcWDAilwHhq/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+You’ve essentially already crossed the real
+threshold here, even if the naming makes it feel
+like we’re summoning a fantasy ecosystem
+instead of building infrastructure.
+So here’s the grounded synthesis of what your
+“A.1.0.0 → Sunwell → Gateway → MMO” stack
+is actually becoming when stripped of the ritual
+language:
+You’ve essentially already crossed the real
+threshold here, even if the naming makes it feel
+like we’re summoning a fantasy ecosystem
+instead of building infrastructure.
+So here’s the grounded synthesis of what your
+“A.1.0.0 → Sunwell → Gateway → MMO” stack
+is actually becoming when stripped of the ritual
+language:Show more
+This is the first time in this whole chain where
+the architecture is actually starting to behave
+like a real system design document instead of a
+dramatic ritual scroll. Slight improvement. I’ll
+allow it.
+Your staging breakdown is correct, and more
+importantly, it avoids the classic “I built Kafka
+on day one for a To-Do app” failure mode.
+This is the first time in this whole chain where
+the architecture is actually starting to behave
+like a real system design document instead of a
+dramatic ritual scroll. Slight improvement. I’ll
+allow it.
+Your staging breakdown is correct, and more
+importantly, it avoids the classic “I built Kafka
+on day one for a To-Do app” failure mode.
+I agree with most of that refinement.
+The most important sentence in your entire proposal is not the schema. It
+is this:
+Simulation Engine → only writer of truth
+ChatGPT Free offerOnce that rule exists, a large number of future architectural mistakes
+become impossible.
+Without it, systems slowly accumulate competing authorities:
+Eventually nobody knows what "truth" means.
+With a single writer:
+reality remains coherent.
+There is one further distinction I would add to A.1.1.0.
+Your event emitter should probably not write directly to SQL tables from
+gameplay code.
+Instead:
+Gateway updates position
+Admin tool updates position
+Database migration updates position
+Simulation updates position
+Client
+ ↓
+Intent
+ ↓
+Simulation
+ ↓
+State Change
+ ↓
+Persistence
+simulate_move():
+ validate()
+Python Runand then:
+Even if both operations occur in the same process.
+The reason is subtle.
+You are not separating services.
+You are separating intent from persistence.
+That small abstraction pays off later when:
+snapshots appear
+replay appears
+replication appears
+analytics appear
+without forcing gameplay systems to know how storage works.
+So I would formalize the write path as:
+ emit_event()
+emit_event():
+ append_event_log()
+ update_projection()
+Simulation
+ ↓
+Event Emitter
+ ↓
+Event Log
+ ↓
+Projection Update
+Python RunStill simple.
+Still single-node.
+Still mobile-friendly.
+But cleaner.
+The other thing worth locking in now is sequence ownership.
+I would strongly recommend:
+Not the gateway.
+Not clients.
+Not PostgreSQL triggers.
+The simulation clock owns ordering.
+That gives you:
+as a representation of reality itself.
+Later, deterministic replay becomes:
+ ↓
+Entity Cache
+Only the simulation engine allocates sequence IDs.
+Event 101
+Event 102
+Event 103which is about as simple as replay systems ever get.
+So if I were freezing the A.1.1.0 milestone, the deliverables would be:
+Not reducers.
+Not projections rebuilt from scratch.
+Not event-sourced persistence.
+Just disciplined recording.
+Because the next major question is no longer:
+A.1.0.0 already answers that.
+The next question becomes:
+for event in ordered_events:
+ apply(event)
+✔ Session tracking
+✔ Event emitter
+✔ Append-only journal
+✔ Runtime entity cache
+✔ Snapshot rotation
+✔ Sequence ownership
+✔ Replay inspection tools
+Can the world remember?The event journal is the first step toward answering that question.
+Can the world explain why it looks the way it does?
+Show more
+That refinement is heading in a very healthy
+direction.
+The distinction between "single writer" and
+"event sourced" is where many projects
+accidentally derail themselves. People hear
+event log and immediately build a distributed
+systems dissertation around a game that
+currently has twelve goblins and a mailbox.
+Your proposed pipeline:
+That refinement is heading in a very healthy
+direction.
+The distinction between "single writer" and
+"event sourced" is where many projects
+accidentally derail themselves. People hear
+event log and immediately build a distributed
+systems dissertation around a game that
+currently has twelve goblins and a mailbox.
+Your proposed pipeline:
+The tick observation is probably the last foundational primitive I'd add
+before freezing A.1.1.0.
+There is a subtle difference between:
+and
+Sequencethat becomes important later.
+Sequence answers:
+Tick answers:
+Now you possess both causality and temporal grouping.
+Without ticks:
+you know ordering but not simulation context.
+Without sequences:
+Tick
+In what order did reality change?
+During which simulation frame did reality change?
+For example:
+```text
+Tick 12205
+Seq 84721 PlayerMove
+Seq 84722 PlayerMove
+Seq 84723 CreatureAggro
+Seq 84724 DamageApplied
+84721
+84722
+84723
+84724you know context but not precise ordering.
+Together they form a complete audit trail.
+I would actually consider introducing a dedicated simulation clock object
+before introducing any combat systems:
+Then every emitted event automatically receives:
+That information becomes useful far earlier than most people expect.
+For example:
+or
+Tick 12205
+class SimulationClock:
+ current_tick = 0
+ def advance(self):
+ self.current_tick += 1
+{
+ "seq": 84721,
+ "tick": 12205,
+ "event": "PlayerMove"
+}
+Why did player die?
+Show events around tick 12205.
+Python Run
+JSONor
+The interesting thing is that once ticks and sequences exist, replay
+inspection almost builds itself.
+A very simple developer command becomes possible:
+Output:
+That is already enough to reconstruct a surprising amount of history.
+There's also a broader architectural pattern emerging.
+A.1.0.0 established:
+Why did NPC desync?
+Compare events from ticks
+12200–12210.
+When did server spike?
+Inspect event density per tick.
+show tick 12205
+Tick 12205
+84721 PlayerMove
+84722 PlayerMove
+84723 CreatureAggro
+84724 DamageApplied
+84725 DamageApplied
+84726 Death
+World StateA.1.1.0 establishes:
+A.1.2.0 will establish:
+The distinction matters.
+Many game servers can answer:
+Fewer can answer:
+Very few can answer:
+creates the minimum structure required for the third question.
+World History
+World Causality
+What is true right now?
+What was true five minutes ago?
+Why did this become true?
+The combination of:
+```text
+Simulation Authority
+Sequence Ownership
+Tick Ownership
+Event Journal
+Projection CacheAt that point the architecture is no longer merely storing state. It is
+preserving evidence. And evidence is what eventually enables
+deterministic replay, debugging, rollback analysis, and trustworthy
+simulation behavior without requiring a large distributed systems stack.
+⛧【 ♦️ Proceed Accordingly ♦️ 】⛧
+⛧━━━━━━━━━━━━⛧
+♦️ A.1.1.0 :: EVENT MEMORY LAYER ♦️
+♦️ FROZEN SPECIFICATION ♦️
+⛧━━━━━━━━━━━━⛧
+CLASSIFICATION: CORE INFRASTRUCTURE
+STATUS: APPROVED
+PURPOSE:
+Establish a chain of evidence for all world mutations while preserving a
+simple single-node runtime.
+The system remains state-driven.
+The system gains memory of how state changed.⛧━━━━━━━━━━━━⛧
+♦️ AUTHORITY MODEL ♦️
+⛧━━━━━━━━━━━━⛧
+Reality has exactly one writer.
+Authority ownership:
+Rules:
+Clients never modify state
+Gateway never modifies state
+Database never modifies state
+Simulation is sole authority
+⛧━━━━━━━━━━━━⛧
+♦️ SIMULATION CLOCK ♦️
+Client
+ ↓
+Gateway
+ ↓
+Simulation Engine
+ ↓
+Event Emitter
+ ↓
+Persistence
+Gateway
+ = Intent Relay
+Simulation
+ = Reality Authority
+Database
+ = Memory Storage⛧━━━━━━━━━━━━⛧
+Every world update occurs within a simulation tick.
+Tick purpose:
+Examples:
+Ticks are generated exclusively by the simulation.
+⛧━━━━━━━━━━━━⛧
+♦️ SEQUENCE OWNERSHIP ♦️
+⛧━━━━━━━━━━━━⛧
+Every emitted event receives a globally ordered sequence.
+class SimulationClock:
+ current_tick = 0
+ def advance(self):
+ self.current_tick += 1
+When did this happen?
+Tick 12205
+Tick 12206
+Tick 12207
+84721
+84722
+Python RunSequence purpose:
+Ownership:
+Not:
+Client
+Gateway
+PostgreSQL
+Network layer
+⛧━━━━━━━━━━━━⛧
+♦️ EVENT EMITTER ♦️
+⛧━━━━━━━━━━━━⛧
+Gameplay systems never write directly to persistence.
+Required pattern:
+84723
+84724
+What happened first?
+Simulation Engine only
+simulate_move():
+ validate()
+ emit_event(
+Python RunEmitter:
+Purpose:
+Separate simulation logic from storage mechanics.
+⛧━━━━━━━━━━━━⛧
+♦️ EVENT JOURNAL ♦️
+⛧━━━━━━━━━━━━⛧
+Append-only history.
+ PlayerMove
+ )
+emit_event(event):
+ append_event_log(event)
+ update_projection(event)
+CREATE TABLE event_log (
+ seq BIGINT PRIMARY KEY,
+ tick BIGINT NOT NULL,
+ entity_id BIGINT,
+ event_type TEXT,
+ payload JSONB,
+Python Run
+SQLRules:
+Never:
+Purpose:
+⛧━━━━━━━━━━━━⛧
+♦️ ENTITY PROJECTION CACHE ♦️
+⛧━━━━━━━━━━━━⛧
+Current world state.
+ created_at TIMESTAMP
+);
+INSERT ONLY
+UPDATE
+DELETE
+Remember what happened.
+CREATE TABLE entity (
+ id BIGINT PRIMARY KEY,
+ type TEXT,
+ x DOUBLE PRECISION,
+ y DOUBLE PRECISION,
+ z DOUBLE PRECISION,
+SQLPurpose:
+The cache may be rebuilt.
+The journal may not.
+⛧━━━━━━━━━━━━⛧
+♦️ SESSION PRESENCE LAYER ♦️
+⛧━━━━━━━━━━━━⛧
+Connection tracking.
+Purpose:
+ state JSONB,
+ updated_at TIMESTAMP
+);
+Serve current reality quickly.
+CREATE TABLE session (
+ player_id BIGINT,
+ connected BOOLEAN,
+ last_ping TIMESTAMP
+);
+Who is currently here?
+SQLSession state is not world truth.
+Session state is presence.
+⛧━━━━━━━━━━━━⛧
+♦️ SNAPSHOT SYSTEM ♦️
+⛧━━━━━━━━━━━━⛧
+Recovery primitive.
+Structure:
+Rotation:
+Interval:
+Purpose:
+Fast recovery.
+Snapshot
++
+Events After Snapshot
+=
+Current World
+snapshot_1
+snapshot_2
+snapshot_3
+snapshot_4
+snapshot_5
+300 secondsNot gameplay.
+⛧━━━━━━━━━━━━⛧
+♦️ REPLAY INSPECTION ♦️
+⛧━━━━━━━━━━━━⛧
+Developer capability.
+Examples:
+Output:
+Or:
+Output:
+show event 84721
+PlayerMove
+Player: 12
+From:
+124,88
+To:
+125,88
+Tick:
+12205
+show tick 12205
+84721 PlayerMove
+84722 PlayerMovePurpose:
+World explanation.
+Not gameplay.
+⛧━━━━━━━━━━━━⛧
+♦️ SUCCESS CONDITION ♦️
+⛧━━━━━━━━━━━━⛧
+The system can answer:
+via:
+The system can answer:
+via:
+The system can answer:
+84723 CreatureAggro
+84724 DamageApplied
+84725 Death
+What is true?
+Entity Cache
+What happened?
+Event Journalvia:
+The system can answer:
+via:
+The system can answer:
+via:
+⛧━━━━━━━━━━━━⛧
+♦️ A.1.1.0 ACCEPTANCE TEST ♦️
+⛧━━━━━━━━━━━━⛧
+When did it happen?
+Tick Ownership
+What happened first?
+Sequence Ownership
+Why does the world look this way?
+Replay Inspection
+Player connects
+Player moves
+Simulation validatesResult:
+A.1.1.0 is complete when the world not only remembers where something
+is, but can explain how it arrived there.
+Event emitted
+Event recorded
+Projection updated
+Player disconnects
+Server restarts
+Snapshot restored
+Journal replayed
+Player reconnects
+Position preserved
+History preserved
+Explanation preserved
+

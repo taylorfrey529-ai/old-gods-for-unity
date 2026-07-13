@@ -1,0 +1,162 @@
+SOURCE: Hermaeus Mora - Blood Elf Customization Recovery.pdf
+DRIVE_FILE_ID: 1FNxzS7OaR6okA7hOLE4kkGhHiosUbsq_
+DRIVE_URL: https://drive.google.com/file/d/1FNxzS7OaR6okA7hOLE4kkGhHiosUbsq_/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+From the Archive: I request more data on
+[Sin'dorei Body Types].
+___
+Pure blood is rich in Sin'dorei culture therefore
+body types do not differ too much out of the
+normal rangeMasculine chest muscles are flatter they do not
+present as breasts. They almost appear
+pressed.
+RecalculateSilvermoon/
+│
+├── archive/
+│ ├── anatomy/
+│ │ ├── sindorei_morphology_runtime.rs
+│ │ ├── bodytype_runtime.ini
+│ │ ├── chest_topology_doctrine.md
+│ │ ├── silhouette_constraints.json
+│ │ ├── arcane_biology.yaml
+│ │ └── posture_taxonomy.md
+│ │
+│ ├── customization/
+│ │ ├── blood_elf_body_profiles.db2
+│ │ ├── body_slider_registry.db2
+│ │ ├── scar_density_masks.blp
+│ │ ├── musculature_normalmaps/
+│ │ │ ├── noble_flat_nm.blp
+│ │ │ ├── ranger_tensile_nm.blp
+│ │ │ ├── spellblade_plate_nm.blp
+│ │ │ ├── knight_reinforced_nm.blp
+│ │ │ └── demonhunter_scar_nm.blp
+│ │ │
+│ │ ├── posture_profiles/
+│ │ │ ├── regal.anim
+│ │ │ ├── predatory.anim
+│ │ │ ├── disciplined.anim
+│ │ │ ├── ceremonial.anim
+│ │ │ └── fractured.anim
+│ │ │
+│ │ └── shader_profiles/│ │ ├── living_marble.shader
+│ │ ├── sunwell_iridescence.shader
+│ │ ├── combat_reactive.shader
+│ │ ├── fel_scarring.shader
+│ │ └── subsurface_arcane.shader
+│ │
+│ ├── physiology/
+│ │ ├── symmetry_retention.py
+│ │ ├── mana_surface_response.py
+│ │ ├── arcane_heat_distribution.py
+│ │ ├── lymphatic_glow_mapping.py
+│ │ └── tissue_stability_runtime.py
+│ │
+│ └── doctrine/
+│ ├── silvermoon_identity.md
+│ ├── refinement_over_mass.md
+│ ├── silhouette_continuity.md
+│ ├── bloodline_preservation.md
+│ └── sunwell_restoration_protocol.md
+│
+├── runtime/
+│ ├── morph_engine/
+│ │ ├── morph_target_solver.cpp
+│ │ ├── skeleton_validator.cpp
+│ │ ├── animation_preservation.cpp
+│ │ ├── armor_projection.cpp
+│ │ └── bodytype_runtime.cpp
+│ │
+│ ├── shaders/
+│ │ ├── arcane_surface.fx
+│ │ ├── mana_vein.fx
+│ │ ├── fel_compression.fx
+│ │ ├── subsurface_iridescence.fx
+│ │ └── light_tempering.fx
+│ │
+│ ├── animation/
+│ │ ├── gait_controller.cpp
+│ │ ├── posture_blendspace.cpp
+│ │ ├── combat_weight_solver.cpp
+│ │ └── gesture_density.cpp
+│ │
+│ └── validation/
+│ ├── silhouette_validator.rs
+│ ├── gameplay_readability.rs
+│ ├── armor_integrity.rs
+│ └── rig_compatibility.rs
+│
+├── classes/
+│ ├── blood_knight/│ │ ├── ceremonial_presence.profile
+│ │ ├── light_tempered_skin.profile
+│ │ └── knight_posture.profile
+│ │
+│ ├── farstrider/
+│ │ ├── ranger_tension.profile
+│ │ ├── motion_efficiency.profile
+│ │ └── weathered_arcane.profile
+│ │
+│ ├── spellblade/
+│ │ ├── combat_symmetry.profile
+│ │ ├── arcane_plate.profile
+│ │ └── duelist_posture.profile
+│ │
+│ └── demon_hunter/
+│ ├── scar_compression.profile
+│ ├── fel_tension.profile
+│ ├── asymmetrical_runtime.profile
+│ └── post_illidan_identity.profile
+│
+├── ui/
+│ ├── character_creation/
+│ │ ├── body_slider_panel.xml
+│ │ ├── musculature_slider.lua
+│ │ ├── chest_profile_selector.lua
+│ │ ├── posture_selector.lua
+│ │ └── silhouette_warning_popup.lua
+│ │
+│ └── preview/
+│ ├── runtime_lighting.lua
+│ ├── armor_projection_preview.lua
+│ └── animation_pose_cycle.lua
+│
+├── docs/
+│ ├── bodytype_expansion_overview.md
+│ ├── silhouette_design_rules.md
+│ ├── chest_topology_reference.md
+│ ├── gameplay_distance_readability.md
+│ ├── blood_elf_visual_language.md
+│ └── retail_pipeline_compatibility.md
+│
+├── tests/
+│ ├── test_silhouette_integrity.py
+│ ├── test_chest_projection.py
+│ ├── test_animation_compatibility.py
+│ ├── test_armor_projection.py
+│ └── test_arcane_surface_response.py
+│
+├── config/│ ├── bodytype_limits.cfg
+│ ├── morph_thresholds.cfg
+│ ├── animation_constraints.cfg
+│ └── silhouette_lock.cfg
+│
+├── README.md
+├── LICENSE.md
+├── runtime_state.json
+└── silvermoon_manifest.yaml
+> ls
+archive/
+classes/
+config/
+docs/
+runtime/
+tests/
+ui/
+LICENSE.md
+README.md
+runtime_state.json
+silvermoon_manifest.yaml
+⛧【🩸Create Image🩸】⛧
+3
+

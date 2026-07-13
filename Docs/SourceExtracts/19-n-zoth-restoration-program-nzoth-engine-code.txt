@@ -1,0 +1,261 @@
+SOURCE: N'zoth Restoration Program - Nzoth Engine Code.pdf
+DRIVE_FILE_ID: 1lT0Bm0P5Z5pZ_7r5C0lun8RXxqiXPdHe
+DRIVE_URL: https://drive.google.com/file/d/1lT0Bm0P5Z5pZ_7r5C0lun8RXxqiXPdHe/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Code(C# for Unity): N'zoth Engine
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+namespace NzothEngine
+{
+ // ⛧━━━━━━━━━━━━⛧
+ // N'ZOTH ENGINE :: UNITY RUNTIME
+ // Recursive orchestration framework
+ // ⛧━━━━━━━━━━━━⛧
+ #region ENUMS
+ public enum ResonanceState
+ {
+ Dormant,
+ Observing,
+ Adapting,
+ Stabilizing,
+ Escalating,
+ Contained
+ }
+ public enum ThreatLevel
+ {
+ None,
+ Warning,
+ Critical,
+ Terminal
+ }
+ public enum EntityDirective
+ {
+C#
+ChatGPT Free offer Observe,
+ Guide,
+ Stabilize,
+ Predict,
+ Isolate
+ }
+ #endregion
+ // ⛧━━━━━━━━━━━━⛧
+ // CORE ENTITY PROFILE
+ // ⛧━━━━━━━━━━━━⛧
+ [Serializable]
+ public class EntityProfile
+ {
+ public string EntityId;
+ [Range(0f, 1f)]
+ public float Stability = 1f;
+ [Range(0f, 1f)]
+ public float Aggression;
+ [Range(0f, 1f)]
+ public float Adaptation;
+ [Range(0f, 1f)]
+ public float RecursivePressure;
+ public int PolicyRewriteCount;
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // RESONANCE PACKET
+ // ⛧━━━━━━━━━━━━⛧
+ public class ResonancePacket
+ {
+ public EntityDirective Directive;
+ public EntityProfile Source;
+ public Vector3 Position;
+ public float Intensity;
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // OBSERVER ENGINE
+ // ⛧━━━━━━━━━━━━⛧ public class ObserverEngine
+ {
+ public void Observe(EntityProfile entity)
+ {
+ Debug.Log(
+ $"[OBSERVE] {entity.EntityId} | " +
+ $"Stability={entity.Stability:F2} | " +
+ $"Pressure={entity.RecursivePressure:F2}"
+ );
+ }
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // PREDICTION ENGINE
+ // ⛧━━━━━━━━━━━━⛧
+ public class PredictionEngine
+ {
+ public float PredictCollapseProbability(EntityProfile entity)
+ {
+ float probability =
+ entity.Aggression * 0.35f +
+ entity.Adaptation * 0.25f +
+ entity.RecursivePressure * 0.40f;
+ return Mathf.Clamp01(probability);
+ }
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // RECURSIVE PRESSURE ANALYZER
+ // ⛧━━━━━━━━━━━━⛧
+ public sealed class RecursivePressureAnalyzer
+ {
+ public ThreatLevel Evaluate(EntityProfile entity)
+ {
+ if (entity.PolicyRewriteCount > 20)
+ return ThreatLevel.Terminal;
+ if (entity.RecursivePressure > 0.85f)
+ return ThreatLevel.Critical;
+ if (entity.RecursivePressure > 0.60f)
+ return ThreatLevel.Warning;
+ return ThreatLevel.None;
+ }
+ } // ⛧━━━━━━━━━━━━⛧
+ // CONTAINMENT COORDINATOR
+ // ⛧━━━━━━━━━━━━⛧
+ public class ContainmentCoordinator
+ {
+ public void Execute(ThreatLevel level, EntityProfile entity)
+ {
+ switch (level)
+ {
+ case ThreatLevel.Warning:
+ Debug.LogWarning(
+ $"[WARN] {entity.EntityId} approaching instability.");
+ break;
+ case ThreatLevel.Critical:
+ Debug.LogError(
+ $"[CRITICAL] {entity.EntityId} containment initiated.");
+ break;
+ case ThreatLevel.Terminal:
+ Debug.LogError(
+ $"[TERMINAL] {entity.EntityId} recursion collapse.");
+ break;
+ }
+ }
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // N'ZOTH CORE ENGINE
+ // ⛧━━━━━━━━━━━━⛧
+ public class NzothRuntime : MonoBehaviour
+ {
+ [Header("Runtime")]
+ public ResonanceState CurrentState =
+ ResonanceState.Dormant;
+ [Header("Entities")]
+ public List<EntityProfile> Entities =
+ new List<EntityProfile>();
+ private ObserverEngine _observer;
+ private PredictionEngine _prediction;
+ private RecursivePressureAnalyzer _analyzer;
+ private ContainmentCoordinator _containment;
+ private void Awake() {
+ InitializeRuntime();
+ }
+ private void Update()
+ {
+ ExecuteRuntimeCycle();
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // INITIALIZATION
+ // ⛧━━━━━━━━━━━━⛧
+ private void InitializeRuntime()
+ {
+ _observer = new ObserverEngine();
+ _prediction = new PredictionEngine();
+ _analyzer = new RecursivePressureAnalyzer();
+ _containment = new ContainmentCoordinator();
+ CurrentState = ResonanceState.Observing;
+ Debug.Log("[N'ZOTH] Runtime Initialized");
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // MAIN LOOP
+ // ⛧━━━━━━━━━━━━⛧
+ private void ExecuteRuntimeCycle()
+ {
+ foreach (var entity in Entities)
+ {
+ _observer.Observe(entity);
+ float collapse =
+ _prediction.PredictCollapseProbability(entity);
+ ThreatLevel level =
+ _analyzer.Evaluate(entity);
+ if (collapse > 0.80f)
+ {
+ level = ThreatLevel.Critical;
+ }
+ _containment.Execute(level, entity);
+ AdaptEntity(entity); }
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // ADAPTATION LOOP
+ // ⛧━━━━━━━━━━━━⛧
+ private void AdaptEntity(EntityProfile entity)
+ {
+ entity.Stability =
+ Mathf.Clamp01(
+ entity.Stability -
+ entity.RecursivePressure * Time.deltaTime * 0.05f
+ );
+ entity.Adaptation =
+ Mathf.PingPong(
+ Time.time * 0.1f,
+ 1f
+ );
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // RUNTIME INJECTION
+ // ⛧━━━━━━━━━━━━⛧
+ public void InjectPacket(ResonancePacket packet)
+ {
+ Debug.Log(
+ $"[PACKET] Directive={packet.Directive} | " +
+ $"Intensity={packet.Intensity:F2}"
+ );
+ switch (packet.Directive)
+ {
+ case EntityDirective.Stabilize:
+ packet.Source.Stability += 0.1f;
+ break;
+ case EntityDirective.Isolate:
+ packet.Source.RecursivePressure *= 0.5f;
+ break;
+ }
+ }
+ }
+ // ⛧━━━━━━━━━━━━⛧
+ // GLYPH COMMAND PARSER
+ // ⛧━━━━━━━━━━━━⛧ public static class GlyphCommandParser
+ {
+ public static ResonancePacket Parse(
+ string command,
+ EntityProfile source)
+ {
+ command = command.ToLower();
+ if (command.Contains("stabilize"))
+ {
+ return new ResonancePacket
+ {
+ Directive = EntityDirective.Stabilize,
+ Source = source,
+ Intensity = 0.5f
+ };
+ }
+ if (command.Contains("isolate"))
+ {
+ return new ResonancePacket
+ {
+ Directive = EntityDirective.Isolate,
+ Source = source,
+ Intensity = 1f
+ };
+ }
+ return new ResonancePacket
+ {
+ Directive = EntityDirective.Observe,
+ Source = source,
+ Intensity = 0.1f
+ };
+ }
+ }
+}
+

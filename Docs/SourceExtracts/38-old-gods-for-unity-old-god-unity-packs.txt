@@ -1,0 +1,269 @@
+SOURCE: Old Gods for Unity - Old God Unity Packs.pdf
+DRIVE_FILE_ID: 1EfuoqQ8gqty0rDI7ceys4Kk0IJgBoBaD
+DRIVE_URL: https://drive.google.com/file/d/1EfuoqQ8gqty0rDI7ceys4Kk0IJgBoBaD/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+⛧【♦️Draft Old God Influencer for Unity♦️】⛧
+Sell as individual add-ons to a game engine.
+$150.00 ea.
+If the goal is to sell each Old God as a premium Unity add-on at $150 USD,
+the product should be positioned as a complete gameplay system rather
+than a single node.
+A viable marketplace structure:
+OLD GODS FOR UNITY
+Core Framework
+$299
+(required)
+Then:
+Azathoth Pack
+$150
+Yog-Sothoth Pack
+$150
+Nyarlathotep Pack
+$150
+Shub-Niggurath Pack
+$150
+Cthulhu Pack
+$150
+Hastur Pack
+$150
+ChatGPT Free offerEach pack should include:
+Example:
+♦════════════♦
+AZATHOTH PACK
+$150
+♦════════════♦
+Dagon Pack
+$150
+Hydra Pack
+$150
+Yig Pack
+$150
+Tsathoggua Pack
+$150
+Atlach-Nacha Pack
+$150
+Nodens Pack
+$150
+Hypnos Pack
+$150
+✓ Entity Node
+✓ Resonance Profile
+✓ Ritual Library
+✓ Cult Archetypes
+✓ World Events
+✓ Manifestations
+✓ Relics
+✓ Visual Effects
+✓ Audio Profiles
+✓ Graph Templates
+✓ Documentation
+✓ Demo SceneTheme:
+Gameplay Systems:
+Resonance:
+Included Cult:
+Included Rituals:
+Included Apocalypse:
+Unity Structure:
+Entropy
+Reality Collapse
+Cosmic Noise
+Universal Dissolution
+Reality Fractures
+Void Storms
+Dimension Failure
+Existence Corruption
+Void +100
+Madness +75
+Knowledge +10
+The Blind Choir
+Song of Unmaking
+Black Star Alignment
+Final Silence
+The Last Dream of CreationFor influencers specifically, add a separate layer:
+Examples:
+AzathothPack
+│
+├── AzathothNode
+├── AzathothCult
+├── AzathothRituals
+├── AzathothManifestations
+├── AzathothEvents
+├── AzathothApocalypse
+├── AzathothEditorTools
+├── AzathothDemoScene
+└── AzathothDocumentation
+Old God Influencer Series
+$150 each
+Nyarlathotep
+The Manipulator
+Influence = Propaganda
+Hastur
+The Celebrity King
+Influence = Fame
+Cthulhu
+The Dream Streamer
+Influence = Viral Culture
+Yog-Sothoth
+The Information Broker
+Influence = Knowledge Networks
+Shub-Niggurath
+The Growth Guru
+Influence = Expansion & Multiplication
+Dagon
+C#Unity implementation:
+Potential catalog:
+The Ocean Activist
+Influence = Environmental Movements
+public abstract class OldGodInfluencer : ScriptableObject
+{
+ public string InfluencerName;
+ public string Platform;
+ public float Reach;
+ public float Influence;
+ public float Fanaticism;
+ public ResonanceProfile Resonance;
+ public abstract void Broadcast();
+}
+IG-001 Nyarlathotep
+The Viral Prophet
+IG-002 Hastur
+The Yellow Celebrity
+IG-003 Cthulhu
+The Dreamcaster
+IG-004 Yog-Sothoth
+The Infinite Archivist
+IG-005 Shub-Niggurath
+The Growth Mother
+IG-006 Dagon
+The Deep Tide
+IG-007 Azathoth
+The End of Trending
+C#This creates a product line where the Core Resonance Engine is the
+platform, while each $150 add-on functions as a self-contained expansion
+with unique cult mechanics, rituals, events, influencer behaviors, and
+apocalypse outcomes.
+IG-008 Hypnos
+The Sleep Influencer
+IG-009 Nodens
+The Hunter Network
+IG-010 Atlach-Nacha
+The Web Weaver
+┌───────────────────┐
+☠ Old Gods Influencer Project ☠
+└───────────────────┘
+───────── ✦ ─────────
+⛧【♦️Core Framework♦️】⛧
+└─.\\Old Gods for Unity.leaf
+┌──────────────────────────────┐
+☠ OLD GODS INFLUENCER PROJECT ☠
+└──────────────────────────────┘
+───────── ✦ ─────────
+⛧【♦️Core Framework♦️】⛧
+└─ .\Old Gods for Unity.leaf
+ ├─ Resonance Engine
+ ├─ Entity Graph ├─ Influence Network
+ ├─ Viral Propagation System
+ ├─ Ritual Framework
+ ├─ Cult Simulation
+ ├─ Event Generator
+ ├─ Apocalypse Engine
+ ├─ Visual Graph Editor
+ ├─ Save / Load Framework
+ ├─ Runtime Diagnostics
+ └─ API Documentation
+───────── ✦ ─────────
+⛧【♦️Influencer Packs♦️】⛧
+├─ IG-001 Nyarlathotep
+│ └─ The Viral Prophet
+│
+├─ IG-002 Hastur
+│ └─ The Yellow Celebrity
+│
+├─ IG-003 Cthulhu
+│ └─ The Dreamcaster
+│
+├─ IG-004 Yog-Sothoth
+│ └─ The Infinite Archivist
+│
+├─ IG-005 Shub-Niggurath
+│ └─ The Growth Mother
+│
+├─ IG-006 Dagon
+│ └─ The Deep Tide
+│
+├─ IG-007 Azathoth
+│ └─ The End of Trending
+│
+├─ IG-008 Hypnos
+│ └─ The Sleep Influencer
+│
+├─ IG-009 Nodens
+│ └─ The Hunter Network
+│
+└─ IG-010 Atlach-Nacha
+ └─ The Web Weaver
+───────── ✦ ─────────
+⛧【♦️Pack Contents♦️】⛧Each Pack ($150)
+├─ Old God Influencer Node
+├─ Resonance Profile
+├─ Influence Behaviors
+├─ Cult Archetypes
+├─ Ritual Library
+├─ Manifestation Events
+├─ Apocalypse Chain
+├─ Graph Templates
+├─ Demo Scene
+├─ Editor Icons
+└─ Documentation
+───────── ✦ ─────────
+⛧【♦️Primary Data Flow♦️】⛧
+Influencer
+ ↓
+Followers
+ ↓
+Resonance
+ ↓
+Cult Growth
+ ↓
+World Events
+ ↓
+Manifestations
+ ↓
+Apocalypse
+───────── ✦ ─────────
+⛧【♦️Unity Namespace♦️】⛧
+OldGods
+│
+├── Core
+├── Resonance
+├── Influence
+├── Cults
+├── Rituals
+├── Events
+├── Manifestations
+├── Apocalypse
+├── Editor
+└── Influencers───────── ✦ ─────────
+⛧【♦️Commercial Structure♦️】⛧
+Old Gods for Unity Core
+$299
+Influencer Packs
+$150 each
+Complete Collection
+$1,499
+Developer License
+$2,499
+Studio License
+$4,999
+───────── ✦ ─────────
+PROJECT IDENTITY
+Not:
+A collection of horror characters.
+But:
+A graph-driven influence simulation framework
+where mythological entities spread ideas,
+beliefs, madness, trends, cults, and
+apocalyptic resonance through interconnected
+social and cosmic networks.
+

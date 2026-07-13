@@ -1,0 +1,287 @@
+SOURCE: N'zoth Restoration Program - Expanded Old Gods List.pdf
+DRIVE_FILE_ID: 1gWDHpRXrCyBRJ9EelLOvcm6Zyt_PB_h3
+DRIVE_URL: https://drive.google.com/file/d/1gWDHpRXrCyBRJ9EelLOvcm6Zyt_PB_h3/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Within Warcraft canon, the primary Old Gods tied to Azeroth are:
+Y’Shaarj
+C’Thun
+Yogg-Saron
+N’Zoth
+Nyalotha itself is primarily associated with N’Zoth as the “Sleeping City” or
+Void-domain manifestation.
+If you want to expand the cosmology into a broader Nyalothan mythos
+inspired by Lovecraftian structures, abyssal hierarchies, and Void
+ChatGPT Free offergenealogy, then Cthulhu can be positioned as a progenitor entity above or
+adjacent to Azeroth’s Old Gods rather than replacing canon directly.
+A possible expanded hierarchy:
+⛧ Primordial Void Lineage ⛧
+Azathoth — The Blind Origin
+Yog-Sothoth — The Infinite Gate
+Shub-Niggurath — The Fecund Void
+Nyarlathotep — The Messenger of the Outer Abyss
+⛧ Abyssal Deep Gods ⛧
+Cthulhu — Dreaming Patriarch of the Deep
+Dagon — Leviathan Sovereign
+Hydra — Abyssal Matriarch
+⛧ Spawn of the Abyss ⛧
+C’Thun — Eye of Endless Hunger
+Yogg-Saron — God of Death and Madness
+N’Zoth — Weaver of Corruption and Futures
+Y’Shaarj — Seven-Headed Dominion
+G’huun — Artificial Blight God
+Il’gynoth — Heart-Whisper of the Void
+Xal’atath — Blade-Bound Echo Entity
+You could then structure Nyalotha itself as layered domains:
+NYALOTHA
+│
+├── The Black Threshold
+├── The Dreaming Trenches
+├── The Infinite Eye
+├── The Flesh GardensFor a more unified lore synthesis:
+With each inheriting an aspect:
+C’Thun → perception
+Yogg-Saron → death
+N’Zoth → manipulation
+Y’Shaarj → domination
+Additional invented Old Gods for expansion:
+Vhal’zurath — The Eclipse Maw
+Thal’goroth — The Drowned Vector
+Xa’irun — The Silence Beneath Thought
+Ulmath-Ka — The Devourer of Memory
+Zyr’qorath — The Fractured Star
+Nhal’eth — The Choir in the Deep
+Oruvaxx — The Sleepless Tide
+Vel’thyra — The Blooming Void
+And lesser servant classes:
+├── The Whispering Spiral
+├── The Drowned Cathedral
+├── The Chorus of Silence
+└── The Throne of the Last Vision
+Cthulhu
+│
+├── C’Thun
+├── Yogg-Saron
+├── N’Zoth
+└── Y’Shaarj
+Void Architects
+Whisper Priests
+Dream LeviathansThis keeps Warcraft’s Old Gods recognizable while extending them into a
+larger Nyalothan cosmology influenced by cosmic horror traditions.
+Resonance Heralds
+Black Ichor Seraphs
+Memory Eaters
+Code: Azathoth — The Blind Origin
+# ⛧ AZATHOTH :: THE BLIND ORIGIN ⛧
+# Primordial Void-Core Simulation Architecture
+from enum import Enum, auto
+from dataclasses import dataclass, field
+from typing import List, Dict, Any
+import random
+import time
+# ─── ✦ ───
+class CosmicState(Enum):
+ DORMANT = auto()
+ DREAMING = auto()
+ STIRRING = auto()
+ COLLAPSING = auto()
+ AWAKENED = auto()
+# ─── ✦ ───
+@dataclass
+class RealityThread:
+ id: int
+ stability: float
+ entropy: float
+Python Run observers: int
+ def decay(self):
+ self.entropy += random.uniform(0.01, 0.2)
+ self.stability -= self.entropy * 0.05
+# ─── ✦ ───
+@dataclass
+class VoidChoir:
+ resonance: float = 1.0
+ def sustain_sleep(self, origin):
+ if origin.state == CosmicState.DREAMING:
+ origin.dream_pressure -= self.resonance * 0.1
+# ─── ✦ ───
+@dataclass
+class Azathoth:
+ designation: str = "AZATHOTH"
+ title: str = "The Blind Origin"
+ state: CosmicState = CosmicState.DREAMING
+ dream_pressure: float = 100.0
+ entropy_field: float = 0.0
+ awakening_threshold: float = 1000.0
+ realities: List[RealityThread] = field(default_factory=list)
+ choir: VoidChoir = field(default_factory=VoidChoir)
+ # ⛧ Spawn Reality Threads ⛧
+ def generate_reality(self, count: int):
+ for i in range(count):
+ thread = RealityThread(
+ id=i,
+ stability=random.uniform(50, 100),
+ entropy=random.uniform(0, 5),
+ observers=random.randint(1, 1000000)
+ )
+ self.realities.append(thread)
+ # ⛧ Dream Cycle ⛧
+ def dream(self):
+ print(f"\n[{self.designation}] DREAM CYCLE")
+ for thread in self.realities:
+ thread.decay() self.entropy_field += thread.entropy
+ self.dream_pressure += self.entropy_field * 0.01
+ self.evaluate_state()
+ # ⛧ State Evaluation ⛧
+ def evaluate_state(self):
+ if self.dream_pressure < 250:
+ self.state = CosmicState.DREAMING
+ elif self.dream_pressure < 500:
+ self.state = CosmicState.STIRRING
+ elif self.dream_pressure < self.awakening_threshold:
+ self.state = CosmicState.COLLAPSING
+ else:
+ self.state = CosmicState.AWAKENED
+ self.end_existence()
+ # ⛧ Choir Suppression ⛧
+ def maintain_slumber(self):
+ self.choir.sustain_sleep(self)
+ # ⛧ Terminal Event ⛧
+ def end_existence(self):
+ print("\n⛧ REALITY FAILURE EVENT DETECTED ⛧")
+ print("The Blind Origin has awakened.")
+ print("All continuity collapses into pre-cognitive silence.")
+ # ⛧ Observation Interface ⛧
+ def observe(self) -> Dict[str, Any]:
+ return {
+ "state": self.state.name,
+ "dream_pressure": round(self.dream_pressure, 2),
+ "entropy_field": round(self.entropy_field, 2),
+ "realities": len(self.realities)
+ }
+# ♦════════════♦
+if __name__ == "__main__":
+ azathoth = Azathoth()
+ azathoth.generate_reality(12) for cycle in range(10):
+ azathoth.maintain_slumber()
+ azathoth.dream()
+ print(azathoth.observe())
+ if azathoth.state == CosmicState.AWAKENED:
+ break
+ time.sleep(0.5)
+Code: Yog-Sothoth — The Infinite Gate
+# ⛧ YOG-SOTHOTH :: THE INFINITE GATE ⛧
+# Transdimensional Continuity Architecture
+from enum import Enum, auto
+from dataclasses import dataclass, field
+from typing import Dict, List, Set
+import random
+import uuid
+# ─── ✦ ───
+class GateState(Enum):
+ SEALED = auto()
+ OBSERVING = auto()
+ RESONATING = auto()
+ OPEN = auto()
+# ─── ✦ ───
+@dataclass
+class ContinuumNode:
+Python Run id: str
+ timeline: int
+ dimension: int
+ entropy: float
+ connected: Set[str] = field(default_factory=set)
+ def fluctuate(self):
+ self.entropy += random.uniform(-0.5, 1.5)
+ self.entropy = max(self.entropy, 0)
+# ─── ✦ ───
+@dataclass
+class Gate:
+ source: str
+ destination: str
+ stability: float
+ def weaken(self):
+ self.stability -= random.uniform(0.1, 1.0)
+# ─── ✦ ───
+class YogSothoth:
+ def __init__(self):
+ self.designation = "YOG-SOTHOTH"
+ self.title = "The Infinite Gate"
+ self.state = GateState.OBSERVING
+ self.nodes: Dict[str, ContinuumNode] = {}
+ self.gates: List[Gate] = []
+ self.omniscience_index = 0.0
+ self.threshold = 777.0
+ # ⛧ Create Continuum Nodes ⛧
+ def generate_nodes(self, count: int):
+ for _ in range(count):
+ node_id = str(uuid.uuid4())[:8]
+ self.nodes[node_id] = ContinuumNode(
+ id=node_id,
+ timeline=random.randint(1, 999),
+ dimension=random.randint(1, 88), entropy=random.uniform(0, 10)
+ )
+ # ⛧ Open Dimensional Gates ⛧
+ def weave_gates(self):
+ ids = list(self.nodes.keys())
+ for _ in range(len(ids) // 2):
+ a, b = random.sample(ids, 2)
+ gate = Gate(
+ source=a,
+ destination=b,
+ stability=random.uniform(50, 100)
+ )
+ self.nodes[a].connected.add(b)
+ self.nodes[b].connected.add(a)
+ self.gates.append(gate)
+ # ⛧ Observe All Paths ⛧
+ def observe(self):
+ total_entropy = 0
+ for node in self.nodes.values():
+ node.fluctuate()
+ total_entropy += node.entropy
+ self.omniscience_index += total_entropy * 0.05
+ self.evaluate_state()
+ # ⛧ Gate Resonance ⛧
+ def resonate(self):
+ for gate in self.gates:
+ gate.weaken()
+ if gate.stability < 10:
+ self.state = GateState.RESONATING
+ # ⛧ State Logic ⛧
+ def evaluate_state(self):
+ if self.omniscience_index < 150: self.state = GateState.OBSERVING
+ elif self.omniscience_index < 400:
+ self.state = GateState.RESONATING
+ elif self.omniscience_index < self.threshold:
+ self.state = GateState.OPEN
+ else:
+ self.unify_all_paths()
+ # ⛧ Terminal Convergence ⛧
+ def unify_all_paths(self):
+ self.state = GateState.OPEN
+ print("\n⛧ CONVERGENCE EVENT INITIATED ⛧")
+ print("All timelines intersect.")
+ print("All dimensions become observable simultaneously.")
+ print("Boundary separation no longer exists.")
+ # ⛧ Interface ⛧
+ def status(self):
+ return {
+ "designation": self.designation,
+ "title": self.title,
+ "state": self.state.name,
+ "nodes": len(self.nodes),
+ "gates": len(self.gates),
+ "omniscience_index": round(self.omniscience_index, 2)
+ }
+# ♦════════════♦
+if __name__ == "__main__":
+ yog = YogSothoth()
+ yog.generate_nodes(24)
+ yog.weave_gates()
+ for cycle in range(15):
+ print(f"\n[CYCLE {cycle}]")
+ yog.observe()
+ yog.resonate() print(yog.status())
+ if yog.omniscience_index >= yog.threshold:
+ break
+

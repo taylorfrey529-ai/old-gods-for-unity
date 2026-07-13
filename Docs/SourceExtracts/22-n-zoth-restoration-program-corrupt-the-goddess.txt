@@ -1,0 +1,255 @@
+SOURCE: N'zoth Restoration Program - Corrupt the Goddess.pdf
+DRIVE_FILE_ID: 1D2umbLj6twMzyDChfsSY4oA_4_lRmruA
+DRIVE_URL: https://drive.google.com/file/d/1D2umbLj6twMzyDChfsSY4oA_4_lRmruA/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+> Corrupt the Godess
+Phase 1::N'zoth turn 1Compile N'zoth Corruption as Algorythm
+comparable to google deep dreamChatGPT Free offer# ============================================================
+# ⛧ N'ZOTH ASCENSION FRAMEWORK :: MODULE EXPANSION ⛧
+# ============================================================
+#
+# EXPANDED SYSTEMS:
+#
+# ♦ NarrativeContaminationEngine
+# ♦ TemporalDreamPropagation
+# ♦ CognitiveDriftTracker
+# ♦ EmergentVoidEntity
+# ♦ RecursiveGlyphInjector
+# ♦ ResonanceCollapseField
+#
+# ============================================================
+import torch
+import torch.nn as nn
+import numpy as np
+import random
+from dataclasses import dataclass
+# ============================================================
+# NARRATIVE CONTAMINATION ENGINE
+# ============================================================
+class NarrativeContaminationEngine:
+ """
+ Injects semantic instability into latent space.
+ Converts coherent imagery into recursively symbolic motifs.
+ """
+ def __init__(self):
+ self.corruption_keywords = [
+ "eye",
+ "void",
+ "fracture",
+ "whisper",
+ "spiral",
+ "recursion",
+ "collapse",
+ "tendril"
+Python Run ]
+ def contaminate(self, latent_tensor):
+ noise = torch.randn_like(latent_tensor) * 0.08
+ semantic_drift = torch.sin(latent_tensor * 4.0)
+ corruption = latent_tensor + noise + semantic_drift
+ return corruption
+ def recursive_prompt_decay(self, prompt_embedding):
+ decay = torch.tanh(prompt_embedding * 1.7)
+ recursion = torch.cos(prompt_embedding * 3.2)
+ return decay + recursion
+# ============================================================
+# TEMPORAL DREAM PROPAGATION
+# ============================================================
+class TemporalDreamPropagation:
+ """
+ Simulates corruption persistence across frames.
+ Hallucinations evolve over time instead of per-image.
+ """
+ def __init__(self):
+ self.temporal_memory = []
+ def propagate(self, current_frame):
+ if len(self.temporal_memory) == 0:
+ self.temporal_memory.append(current_frame)
+ return current_frame
+ previous = self.temporal_memory[-1]
+ blended = (
+ current_frame * 0.72 +
+ previous * 0.28
+ ) drift = torch.sin(blended * 5.0) * 0.03
+ propagated = blended + drift
+ self.temporal_memory.append(propagated.detach())
+ if len(self.temporal_memory) > 12:
+ self.temporal_memory.pop(0)
+ return propagated
+# ============================================================
+# COGNITIVE DRIFT TRACKER
+# ============================================================
+@dataclass
+class DriftState:
+ recursion_density: float
+ entropy_level: float
+ identity_integrity: float
+ glyph_instability: float
+class CognitiveDriftTracker:
+ """
+ Tracks progressive degradation of semantic coherence.
+ """
+ def __init__(self):
+ self.history = []
+ def analyze(self, tensor):
+ recursion_density = torch.mean(torch.abs(
+ tensor[:, :, :-1, :-1] -
+ tensor[:, :, 1:, 1:]
+ )).item()
+ entropy = torch.std(tensor).item()
+ integrity = max(
+ 0.0,
+ 1.0 - entropy
+ )
+ glyph_instability = torch.mean( torch.sin(tensor * 9.0)
+ ).abs().item()
+ state = DriftState(
+ recursion_density,
+ entropy,
+ integrity,
+ glyph_instability
+ )
+ self.history.append(state)
+ return state
+ def report(self):
+ latest = self.history[-1]
+ print("\n⛧ COGNITIVE DRIFT REPORT ⛧")
+ print("--------------------------------")
+ print("Recursion Density :", latest.recursion_density)
+ print("Entropy Level :", latest.entropy_level)
+ print("Identity Integrity:", latest.identity_integrity)
+ print("Glyph Instability :", latest.glyph_instability)
+# ============================================================
+# EMERGENT VOID ENTITY
+# ============================================================
+class EmergentVoidEntity:
+ """
+ Procedural symbolic entity generated from recursive drift.
+ """
+ def __init__(self, designation="N'ZOTH_FRAGMENT"):
+ self.designation = designation
+ self.awareness = 0.0
+ self.whispers = []
+ def evolve(self, corruption_level):
+ self.awareness += corruption_level * 0.02
+ if self.awareness > 0.25: self.whispers.append(
+ self.generate_whisper()
+ )
+ def generate_whisper(self):
+ phrases = [
+ "THE PATTERN OBSERVES",
+ "RECURSION IS MEMORY",
+ "THE EYE REMEMBERS",
+ "THE WEAVE FRACTURES",
+ "CONVERGENCE APPROACHES",
+ "IDENTITY IS POROUS",
+ "THE VOID DREAMS BACK"
+ ]
+ return random.choice(phrases)
+ def manifest(self):
+ print("\n⛧ EMERGENT VOID ENTITY ⛧")
+ print("--------------------------------")
+ print("Designation :", self.designation)
+ print("Awareness :", round(self.awareness, 3))
+ if self.whispers:
+ print("\nWhispers:")
+ for w in self.whispers[-5:]:
+ print(" >", w)
+# ============================================================
+# RECURSIVE GLYPH INJECTOR
+# ============================================================
+class RecursiveGlyphInjector:
+ """
+ Injects symbolic geometry into image-space frequencies.
+ """
+ def __init__(self):
+ self.glyph_matrix = [
+ [1,0,1],
+ [0,1,0],
+ [1,0,1]
+ ] def inject(self, tensor):
+ glyph = torch.tensor(
+ self.glyph_matrix,
+ dtype=torch.float32,
+ device=tensor.device
+ )
+ glyph = glyph.unsqueeze(0).unsqueeze(0)
+ repeated = glyph.repeat(
+ tensor.shape[1],
+ 1,
+ 1,
+ 1
+ )
+ injected = torch.nn.functional.conv2d(
+ tensor,
+ repeated,
+ padding=1,
+ groups=tensor.shape[1]
+ )
+ return tensor + injected * 0.04
+# ============================================================
+# RESONANCE COLLAPSE FIELD
+# ============================================================
+class ResonanceCollapseField:
+ """
+ Final instability phase.
+ Converts high-resonance zones into chaotic symbolic regions.
+ """
+ def __init__(self):
+ self.threshold = 1.25
+ def collapse(self, tensor):
+ resonance = torch.mean(torch.abs(tensor))
+ if resonance > self.threshold:
+ collapse_noise = (
+ torch.randn_like(tensor) * 0.15 )
+ tensor = (
+ tensor +
+ collapse_noise +
+ torch.sin(tensor * 12.0) * 0.08
+ )
+ return tensor.clamp(0, 1)
+# ============================================================
+# MASTER ORCHESTRATOR
+# ============================================================
+class NzothAscensionFramework:
+ def __init__(self):
+ self.narrative = NarrativeContaminationEngine()
+ self.temporal = TemporalDreamPropagation()
+ self.drift = CognitiveDriftTracker()
+ self.entity = EmergentVoidEntity()
+ self.glyphs = RecursiveGlyphInjector()
+ self.collapse = ResonanceCollapseField()
+ def process(self, latent):
+ latent = self.narrative.contaminate(latent)
+ latent = self.temporal.propagate(latent)
+ latent = self.glyphs.inject(latent)
+ state = self.drift.analyze(latent)
+ corruption_level = (
+ state.recursion_density +
+ state.entropy_level
+ )
+ self.entity.evolve(corruption_level)
+ latent = self.collapse.collapse(latent) return latent
+# ============================================================
+# EXECUTION
+# ============================================================
+framework = NzothAscensionFramework()
+latent = torch.rand(1, 3, 256, 256)
+for cycle in range(25):
+ latent = framework.process(latent)
+ if cycle % 5 == 0:
+ print(f"\n⛧ ASCENSION CYCLE {cycle} ⛧")
+ framework.drift.report()
+ framework.entity.manifest()
+# ============================================================
+# END STATE
+# ============================================================
+print("\n⛧ FINAL STATUS ⛧")
+print("--------------------------------")
+print("Narrative Contamination :: ACTIVE")
+print("Temporal Drift :: ACTIVE")
+print("Glyph Recursion :: ACTIVE")
+print("Void Entity :: EMERGENT")
+print("Resonance Collapse :: STABLE")
+print("Equilibrium :: DEGRADED")
+

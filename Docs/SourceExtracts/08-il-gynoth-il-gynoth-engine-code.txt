@@ -1,0 +1,311 @@
+SOURCE: Il'gynoth - Il'gynoth Engine Code.pdf
+DRIVE_FILE_ID: 18JezZcnCDGBwXWQg0kRHPIrTVrO_mhHb
+DRIVE_URL: https://drive.google.com/file/d/18JezZcnCDGBwXWQg0kRHPIrTVrO_mhHb/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Code(C# for Unity): Il'gynoth Engine
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+namespace Ilgynoth.Engine
+{
+ /*
+ ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ IL'GYNOTH ENGINE
+ Procedural Void Framework
+ ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ Core Concepts:
+ - Corruption propagation
+ - Living geometry
+ - Whisper systems
+ - Organic spell growth
+ - Adaptive nightmare states
+ - Procedural instability
+ Designed for:
+ - Unity HDRP
+ - VFX Graph
+ - Shader Graph
+ - ECS-compatible expansion
+ */
+ // =========================================================
+ // VOID ALIGNMENT
+ // =========================================================
+ public enum VoidState
+ {
+ Dormant,
+C#
+ChatGPT Free offer Whispering,
+ Awakening,
+ Corrupting,
+ Ascendant
+ }
+ // =========================================================
+ // CORRUPTION PROFILE
+ // =========================================================
+ [Serializable]
+ public class CorruptionProfile
+ {
+ [Range(0f, 1f)]
+ public float corruptionLevel = 0f;
+ [Range(0f, 1f)]
+ public float instability = 0.25f;
+ [Range(0f, 10f)]
+ public float growthRate = 1.0f;
+ public Color voidEmission = Color.red;
+ public AnimationCurve corruptionCurve =
+ AnimationCurve.EaseInOut(0, 0, 1, 1);
+ }
+ // =========================================================
+ // VOID ENTITY
+ // =========================================================
+ public abstract class VoidEntity : MonoBehaviour
+ {
+ [Header("Void State")]
+ public VoidState currentState;
+ [Header("Corruption")]
+ public CorruptionProfile corruption;
+ [Header("Pulse")]
+ public float pulseSpeed = 3f;
+ protected Material runtimeMaterial;
+ protected virtual void Start()
+ {
+ Renderer r = GetComponent<Renderer>(); if (r != null)
+ {
+ runtimeMaterial = r.material;
+ }
+ }
+ protected virtual void Update()
+ {
+ ProcessCorruption();
+ ProcessPulse();
+ }
+ protected virtual void ProcessCorruption()
+ {
+ corruption.corruptionLevel +=
+ Time.deltaTime *
+ corruption.growthRate *
+ 0.01f;
+ corruption.corruptionLevel =
+ Mathf.Clamp01(corruption.corruptionLevel);
+ EvaluateState();
+ }
+ protected virtual void EvaluateState()
+ {
+ float c = corruption.corruptionLevel;
+ if (c < 0.2f)
+ currentState = VoidState.Dormant;
+ else if (c < 0.4f)
+ currentState = VoidState.Whispering;
+ else if (c < 0.6f)
+ currentState = VoidState.Awakening;
+ else if (c < 0.85f)
+ currentState = VoidState.Corrupting;
+ else
+ currentState = VoidState.Ascendant;
+ }
+ protected virtual void ProcessPulse()
+ {
+ if (runtimeMaterial == null)
+ return;
+ float pulse =
+ Mathf.Sin(Time.time * pulseSpeed) * 0.5f + 0.5f; float intensity =
+ corruption.corruptionCurve.Evaluate(
+ corruption.corruptionLevel
+ );
+ runtimeMaterial.SetColor(
+ "_EmissionColor",
+ corruption.voidEmission * pulse * intensity * 4f
+ );
+ }
+ }
+ // =========================================================
+ // VOID WHISPERS
+ // =========================================================
+ public class VoidWhisperSystem : MonoBehaviour
+ {
+ [TextArea]
+ public List<string> whispers = new List<string>()
+ {
+ "The veil weakens.",
+ "You were seen long ago.",
+ "Flesh remembers.",
+ "The roots drink deeply.",
+ "Truth sleeps beneath."
+ };
+ public float whisperInterval = 10f;
+ private float timer;
+ private void Update()
+ {
+ timer += Time.deltaTime;
+ if (timer >= whisperInterval)
+ {
+ timer = 0f;
+ EmitWhisper();
+ }
+ }
+ private void EmitWhisper()
+ {
+ if (whispers.Count == 0)
+ return;
+ int index = UnityEngine.Random.Range( 0,
+ whispers.Count
+ );
+ Debug.Log(
+ $"[IL'GYNOTH WHISPER] {whispers[index]}"
+ );
+ }
+ }
+ // =========================================================
+ // ORGANIC GROWTH SYSTEM
+ // =========================================================
+ public class OrganicGrowth : VoidEntity
+ {
+ [Header("Growth")]
+ public Transform growthRoot;
+ public GameObject growthPrefab;
+ public int maxGrowths = 25;
+ public float spawnRadius = 2f;
+ private readonly List<GameObject> spawnedGrowths =
+ new List<GameObject>();
+ protected override void Update()
+ {
+ base.Update();
+ AttemptGrowth();
+ }
+ private void AttemptGrowth()
+ {
+ if (spawnedGrowths.Count >= maxGrowths)
+ return;
+ float chance =
+ corruption.corruptionLevel *
+ corruption.instability;
+ if (UnityEngine.Random.value < chance * Time.deltaTime)
+ {
+ SpawnGrowth();
+ }
+ } private void SpawnGrowth()
+ {
+ Vector3 pos =
+ transform.position +
+ UnityEngine.Random.insideUnitSphere *
+ spawnRadius;
+ GameObject growth =
+ Instantiate(
+ growthPrefab,
+ pos,
+ UnityEngine.Random.rotation,
+ growthRoot
+ );
+ growth.transform.localScale *=
+ UnityEngine.Random.Range(0.6f, 1.5f);
+ spawnedGrowths.Add(growth);
+ }
+ }
+ // =========================================================
+ // NIGHTMARE CAMERA DISTORTION
+ // =========================================================
+ public class NightmareDistortion : MonoBehaviour
+ {
+ public AnimationCurve distortionCurve =
+ AnimationCurve.EaseInOut(0, 0, 1, 1);
+ public float distortionStrength = 0.1f;
+ public float distortionSpeed = 2f;
+ private Vector3 originalPosition;
+ private void Start()
+ {
+ originalPosition = transform.localPosition;
+ }
+ private void Update()
+ {
+ float noise =
+ Mathf.PerlinNoise(
+ Time.time * distortionSpeed,
+ 0f );
+ float offset =
+ distortionCurve.Evaluate(noise);
+ transform.localPosition =
+ originalPosition +
+ UnityEngine.Random.insideUnitSphere *
+ offset *
+ distortionStrength;
+ }
+ }
+ // =========================================================
+ // VOID PORTAL
+ // =========================================================
+ public class VoidPortal : VoidEntity
+ {
+ [Header("Portal")]
+ public float rotationSpeed = 35f;
+ public Transform portalVisual;
+ protected override void Update()
+ {
+ base.Update();
+ if (portalVisual != null)
+ {
+ portalVisual.Rotate(
+ Vector3.up,
+ rotationSpeed * Time.deltaTime,
+ Space.Self
+ );
+ }
+ }
+ }
+ // =========================================================
+ // IL'GYNOTH CORE
+ // =========================================================
+ public class IlgynothCore : MonoBehaviour
+ {
+ public List<VoidEntity> linkedEntities =
+ new List<VoidEntity>();
+ public float globalCorruption;Example Unity hierarchy:
+Recommended Unity stack:
+ private void Update()
+ {
+ CalculateCorruption();
+ }
+ private void CalculateCorruption()
+ {
+ if (linkedEntities.Count == 0)
+ return;
+ float total = 0f;
+ foreach (var entity in linkedEntities)
+ {
+ if (entity == null)
+ continue;
+ total += entity.corruption.corruptionLevel;
+ }
+ globalCorruption =
+ total / linkedEntities.Count;
+ }
+ }
+}
+IlgynothCore
+├── VoidPortal
+├── OrganicGrowth
+├── WhisperEmitter
+├── NightmareCamera
+└── RuneBlade
+HDRP
+├── Volumetric Fog
+├── Bloom
+├── Screen Space Distortion
+├── VFX Graph TentaclesRecommended shader parameters:
+Future expansion architecture:
+├── Shader Graph Emission Pulses
+└── Audio Reverb Zones
+_VoidPulse
+_CorruptionMask
+_FleshBlend
+_EyeGlow
+_NightmareNoise
+_TendonFlow
+Ilgynoth Engine
+├── Procedural Dungeon Corruption
+├── Living Biome Mutation
+├── AI Whisper Director
+├── Organic Mesh Growth
+├── Nightmare Weather System
+├── Void Ecology Simulation
+└── Reality Fracture Events
+

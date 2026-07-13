@@ -1,0 +1,340 @@
+SOURCE: Il'gynoth - Il'gynoth Spell Book.pdf
+DRIVE_FILE_ID: 13-R5375wRvYFkB2kvrMbdVgNVlK0NKGi
+DRIVE_URL: https://drive.google.com/file/d/13-R5375wRvYFkB2kvrMbdVgNVlK0NKGi/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+[Il'gynoth Spell Book (Rank 1)]
+Following:
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+// Because eventually every fantasy universe
+[Il'gynoth Spell Book (Rank 1)]
+Following:
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+// Because eventually every fantasy universe
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+ // ⛧━━━━━━━━━━━━⛧
+ // IL'GYNOTH SPELL BOOK :: RANK I
+ // “Truth is excavated.”
+ // ⛧━━━━━━━━━━━━⛧
+ // =========================================================
+ // SPELL NATURES
+ // =========================================================
+ public enum SpellNature
+ {
+ChatGPT Free offer Fire,
+ Frost,
+ Arcane,
+ Holy,
+ Void,
+ Nature,
+ Blood,
+ Storm,
+ Shadow,
+ Celestial,
+ Temporal,
+ Necrotic
+ }
+ // =========================================================
+ // TARGET TYPES
+ // =========================================================
+ public enum TargetType
+ {
+ Self,
+ Ally,
+ Enemy,
+ Area,
+ Global,
+ CosmicEntity
+ }
+ // =========================================================
+ // SPELL RANKS
+ // =========================================================
+ public enum SpellRank
+ {
+ Common,
+ Rare,
+ Epic,
+ Legendary,
+ Divine,
+ Forbidden
+ }
+ // =========================================================
+ // BASE SPELL TEMPLATE
+ // =========================================================
+ public abstract class Spell
+ {
+ public string Name { get; protected set; }
+C# public SpellNature Nature { get; protected set; }
+ public SpellRank Rank { get; protected set; }
+ public TargetType Target { get; protected set; }
+ public int ManaCost { get; protected set; }
+ public float Cooldown { get; protected set; }
+ public string Description { get; protected set; }
+ // Universal Cast Interface
+ public virtual void Cast(string caster, string target)
+ {
+ Console.WriteLine($"[{Name}] cast by {caster} on {target}");
+ }
+ // Shared spell diagnostics
+ public virtual void DisplayInfo()
+ {
+ Console.WriteLine("==================================");
+ Console.WriteLine($"Spell: {Name}");
+ Console.WriteLine($"Nature: {Nature}");
+ Console.WriteLine($"Rank: {Rank}");
+ Console.WriteLine($"Target Type: {Target}");
+ Console.WriteLine($"Mana Cost: {ManaCost}");
+ Console.WriteLine($"Cooldown: {Cooldown}s");
+ Console.WriteLine($"Description: {Description}");
+ }
+ }
+ // =========================================================
+ // VOID SPELL TEMPLATE
+ // =========================================================
+ public class AbyssalCollapse : Spell
+ {
+ public AbyssalCollapse()
+ {
+ Name = "Abyssal Collapse";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Forbidden;
+ Target = TargetType.Global;
+ ManaCost = 300;
+ Cooldown = 120f;
+ Description = "Collapses unstable dimensions into singularity silence.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} tears reality open above {target}."
+ );
+ Console.WriteLine(
+ "Observer-stars vanish into the abyss."
+ );
+ }
+ }
+ // =========================================================
+ // SHADOW SPELL TEMPLATE
+ // =========================================================
+ public class VeilOfNyalotha : Spell
+ {
+ public VeilOfNyalotha()
+ {
+ Name = "Veil of Nyalotha";
+ Nature = SpellNature.Shadow;
+ Rank = SpellRank.Legendary;
+ Target = TargetType.Area;
+ ManaCost = 180;
+ Cooldown = 30f;
+ Description =
+ "Submerges the battlefield beneath hallucinated memory-space.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} unfolds the Veil above {target}."
+ );
+ Console.WriteLine(
+ "Shapes begin moving beneath impossible geometry."
+ );
+ }
+ }
+ // =========================================================
+ // NECROTIC SPELL TEMPLATE
+ // ========================================================= public class GraveBloom : Spell
+ {
+ public GraveBloom()
+ {
+ Name = "Grave Bloom";
+ Nature = SpellNature.Necrotic;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Area;
+ ManaCost = 95;
+ Cooldown = 14f;
+ Description =
+ "Necrotic flora erupts from fallen life essence.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} infects the earth beneath {target}."
+ );
+ Console.WriteLine(
+ "Black roots fracture the battlefield."
+ );
+ }
+ }
+ // =========================================================
+ // TEMPORAL SPELL TEMPLATE
+ // =========================================================
+ public class FracturedHour : Spell
+ {
+ public FracturedHour()
+ {
+ Name = "Fractured Hour";
+ Nature = SpellNature.Temporal;
+ Rank = SpellRank.Divine;
+ Target = TargetType.Global;
+ ManaCost = 260;
+ Cooldown = 90f;
+ Description =
+ "Interrupts causality and desynchronizes local chronology.";
+ }
+ public override void Cast(string caster, string target)
+ { Console.WriteLine(
+ $"{caster} fractures time surrounding {target}."
+ );
+ Console.WriteLine(
+ "Echoes of unfinished futures begin repeating."
+ );
+ }
+ }
+ // =========================================================
+ // BLOOD SPELL TEMPLATE
+ // =========================================================
+ public class CrimsonLitany : Spell
+ {
+ public CrimsonLitany()
+ {
+ Name = "Crimson Litany";
+ Nature = SpellNature.Blood;
+ Rank = SpellRank.Rare;
+ Target = TargetType.Ally;
+ ManaCost = 70;
+ Cooldown = 10f;
+ Description =
+ "Transforms pain into ritual amplification.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} recites forbidden hymns over {target}."
+ );
+ Console.WriteLine(
+ "Veins ignite with crimson radiance."
+ );
+ }
+ }
+ // =========================================================
+ // CELESTIAL SPELL TEMPLATE
+ // =========================================================
+ public class StellarGenesis : Spell
+ {
+ public StellarGenesis()
+ { Name = "Stellar Genesis";
+ Nature = SpellNature.Celestial;
+ Rank = SpellRank.Divine;
+ Target = TargetType.CosmicEntity;
+ ManaCost = 500;
+ Cooldown = 300f;
+ Description =
+ "Ignites a newborn star from collapsed cosmic matter.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} creates stellar ignition within {target}."
+ );
+ Console.WriteLine(
+ "A newborn galaxy begins to rotate."
+ );
+ }
+ }
+ // =========================================================
+ // IL'GYNOTH SPELL TEMPLATE
+ // =========================================================
+ public class TruthExcavation : Spell
+ {
+ public TruthExcavation()
+ {
+ Name = "Truth Excavation";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Forbidden;
+ Target = TargetType.Enemy;
+ ManaCost = 222;
+ Cooldown = 66f;
+ Description =
+ "Excavates suppressed memory beneath layers of denial.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine(
+ $"{caster} gazes into the hidden fractures of {target}."
+ );
+ Console.WriteLine( "The Void reflects what already existed beneath the surface."
+ );
+ Console.WriteLine(
+ "Recognition arrives too late."
+ );
+ }
+ }
+ // =========================================================
+ // SPELLBOOK SYSTEM
+ // =========================================================
+ public class Spellbook
+ {
+ private readonly List<Spell> _spells = new();
+ public void AddSpell(Spell spell)
+ {
+ _spells.Add(spell);
+ Console.WriteLine(
+ $"Spell Added: {spell.Name}"
+ );
+ }
+ public void DisplaySpellbook()
+ {
+ foreach (var spell in _spells)
+ {
+ spell.DisplayInfo();
+ }
+ }
+ public void CastAll(string caster, string target)
+ {
+ foreach (var spell in _spells)
+ {
+ spell.Cast(caster, target);
+ Console.WriteLine(
+ "----------------------------------"
+ );
+ }
+ }
+ }
+ // =========================================================
+ // DEMO // =========================================================
+ class Program
+ {
+ static void Main()
+ {
+ Spellbook spellbook = new();
+ spellbook.AddSpell(new AbyssalCollapse());
+ spellbook.AddSpell(new VeilOfNyalotha());
+ spellbook.AddSpell(new GraveBloom());
+ spellbook.AddSpell(new FracturedHour());
+ spellbook.AddSpell(new CrimsonLitany());
+ spellbook.AddSpell(new StellarGenesis());
+ spellbook.AddSpell(new TruthExcavation());
+ spellbook.DisplaySpellbook();
+ Console.WriteLine(
+ "\n⛧ SPELL EXECUTION BEGIN ⛧\n"
+ );
+ spellbook.CastAll(
+ caster: "Il'gynoth",
+ target: "Nissal Corruption Core"
+ );
+ }
+ }
+}
+2
+

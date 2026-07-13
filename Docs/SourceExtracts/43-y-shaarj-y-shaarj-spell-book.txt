@@ -1,0 +1,256 @@
+SOURCE: Y'shaarj - Y'Shaarj Spell Book.pdf
+DRIVE_FILE_ID: 10aUTkIVPkWmRtJV_2HD12cb97UanNGwD
+DRIVE_URL: https://drive.google.com/file/d/10aUTkIVPkWmRtJV_2HD12cb97UanNGwD/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+[Y'Shaarj Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+[Y'Shaarj Spell Book (Rank 1)]
+Following the Template Below:
+___
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+// UNIVERSAL SPELL TEMPLATE SYSTEM
+using System;
+using System.Collections.Generic;
+namespace Lights.SpellFramework
+{
+ // ⛧━━━━━━━━━━━━⛧
+ // Y'SHAARJ SPELLBOOK :: RANK I
+ // Echoes of Fear, Dominion, and Living Corruption
+ // ⛧━━━━━━━━━━━━⛧
+ // =========================================================
+ // SPELL NATURES
+ // =========================================================
+ public enum SpellNature
+ { Fire,
+ Frost,
+ Arcane,
+ Holy,
+ Void,
+ Nature,
+ Blood,
+ Storm,
+ Shadow,
+ Celestial,
+ Temporal,
+ Necrotic
+ }
+ // =========================================================
+ // TARGET TYPES
+ // =========================================================
+ public enum TargetType
+ {
+ Self,
+ Ally,
+ Enemy,
+ Area,
+ Global,
+ CosmicEntity
+ }
+ // =========================================================
+ // SPELL RANKS
+ // =========================================================
+ public enum SpellRank
+ {
+ Common,
+ Rare,
+ Epic,
+ Legendary,
+ Divine,
+ Forbidden
+ }
+ // =========================================================
+ // BASE SPELL TEMPLATE
+ // =========================================================
+ public abstract class Spell
+ {
+ public string Name { get; protected set; } public SpellNature Nature { get; protected set; }
+ public SpellRank Rank { get; protected set; }
+ public TargetType Target { get; protected set; }
+ public int ManaCost { get; protected set; }
+ public float Cooldown { get; protected set; }
+ public string Description { get; protected set; }
+ public virtual void Cast(string caster, string target)
+ {
+ Console.WriteLine($"[{Name}] cast by {caster} upon {target}");
+ }
+ public virtual void DisplayInfo()
+ {
+ Console.WriteLine("==================================");
+ Console.WriteLine($"Spell: {Name}");
+ Console.WriteLine($"Nature: {Nature}");
+ Console.WriteLine($"Rank: {Rank}");
+ Console.WriteLine($"Target Type: {Target}");
+ Console.WriteLine($"Mana Cost: {ManaCost}");
+ Console.WriteLine($"Cooldown: {Cooldown}s");
+ Console.WriteLine($"Description: {Description}");
+ }
+ }
+ // =========================================================
+ // SPELL I :: WHISPERS OF PANIC
+ // =========================================================
+ public class WhispersOfPanic : Spell
+ {
+ public WhispersOfPanic()
+ {
+ Name = "Whispers of Panic";
+ Nature = SpellNature.Shadow;
+ Rank = SpellRank.Rare;
+ Target = TargetType.Area;
+ ManaCost = 35;
+ Cooldown = 5f;
+ Description =
+ "Invades the minds of nearby enemies with escalating paranoia.";
+ } public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} releases fractured whispers toward {target}.");
+ Console.WriteLine("The sound of distant breathing fills the battlefield.");
+ }
+ }
+ // =========================================================
+ // SPELL II :: HEART OF FEAR
+ // =========================================================
+ public class HeartOfFear : Spell
+ {
+ public HeartOfFear()
+ {
+ Name = "Heart of Fear";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Enemy;
+ ManaCost = 80;
+ Cooldown = 12f;
+ Description =
+ "Manifested fear begins consuming the target from within.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} brands {target} with living terror.");
+ Console.WriteLine("Dark veins pulse beneath fractured reality.");
+ }
+ }
+ // =========================================================
+ // SPELL III :: CRIMSON SEEPAGE
+ // =========================================================
+ public class CrimsonSeepage : Spell
+ {
+ public CrimsonSeepage()
+ {
+ Name = "Crimson Seepage";
+ Nature = SpellNature.Blood;
+ Rank = SpellRank.Epic;
+ Target = TargetType.Area;
+ ManaCost = 90;
+ Cooldown = 14f;
+ Description =
+ "Corruptive ichor spreads across terrain and weakens resistance.";
+ } public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} ruptures the ground beneath {target}.");
+ Console.WriteLine("Black-red corruption begins to spread outward.");
+ }
+ }
+ // =========================================================
+ // SPELL IV :: EYE OF Y'SHAARJ
+ // =========================================================
+ public class EyeOfYShaarj : Spell
+ {
+ public EyeOfYShaarj()
+ {
+ Name = "Eye of Y'Shaarj";
+ Nature = SpellNature.Void;
+ Rank = SpellRank.Legendary;
+ Target = TargetType.Global;
+ ManaCost = 180;
+ Cooldown = 45f;
+ Description =
+ "An immense unseen gaze suppresses morale across the battlefield.";
+ }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} opens the Eye above {target}.");
+ Console.WriteLine("Shadows bend downward as if reality itself is kneeling.");
+ }
+ }
+ // =========================================================
+ // SPELL V :: BLACK EMPIRE RESONANCE
+ // =========================================================
+ public class BlackEmpireResonance : Spell
+ {
+ public BlackEmpireResonance()
+ {
+ Name = "Black Empire Resonance";
+ Nature = SpellNature.Necrotic;
+ Rank = SpellRank.Forbidden;
+ Target = TargetType.CosmicEntity;
+ ManaCost = 400;
+ Cooldown = 180f;
+ Description =
+ "Ancient corruption resonates through reality and destabilizes dimensional o }
+ public override void Cast(string caster, string target)
+ {
+ Console.WriteLine($"{caster} awakens dormant echoes within {target}.");
+ Console.WriteLine("Ancient monoliths answer from impossible distances.");
+ }
+ }
+ // =========================================================
+ // SPELLBOOK SYSTEM
+ // =========================================================
+ public class Spellbook
+ {
+ private readonly List<Spell> _spells = new();
+ public void AddSpell(Spell spell)
+ {
+ _spells.Add(spell);
+ Console.WriteLine($"Spell Added: {spell.Name}");
+ }
+ public void DisplaySpellbook()
+ {
+ foreach (var spell in _spells)
+ {
+ spell.DisplayInfo();
+ }
+ }
+ public void CastAll(string caster, string target)
+ {
+ foreach (var spell in _spells)
+ {
+ spell.Cast(caster, target);
+ Console.WriteLine("----------------------------------");
+ }
+ }
+ }
+ // =========================================================
+ // DEMO
+ // =========================================================
+ class Program
+ {“Forbidden tomes” are typically dependency injection containers with
+better typography.
+ static void Main()
+ {
+ Spellbook spellbook = new();
+ spellbook.AddSpell(new WhispersOfPanic());
+ spellbook.AddSpell(new HeartOfFear());
+ spellbook.AddSpell(new CrimsonSeepage());
+ spellbook.AddSpell(new EyeOfYShaarj());
+ spellbook.AddSpell(new BlackEmpireResonance());
+ spellbook.DisplaySpellbook();
+ Console.WriteLine("\n⛧ SPELL EXECUTION BEGIN ⛧\n");
+ spellbook.CastAll(
+ caster: "Y'Shaarj",
+ target: "Titan Observation Bastion"
+ );
+ }
+ }
+}
+

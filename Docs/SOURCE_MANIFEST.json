@@ -1,0 +1,940 @@
+{
+  "sourceFolder": {
+    "title": "👁️‍🗨️Old Gods for Unity💲",
+    "driveFolderId": "1FJLcV3chiiEW1kthzLjkBrOUE5j4XdbI",
+    "driveUrl": "https://drive.google.com/drive/folders/1FJLcV3chiiEW1kthzLjkBrOUE5j4XdbI"
+  },
+  "extractedAt": "2026-07-13",
+  "documentCount": 58,
+  "entries": [
+    {
+      "index": 1,
+      "title": "Il'gynoth - Branch · Culling of Teldrassil.pdf",
+      "driveFileId": "1_fY0UIxkUkf7DZdWt5NWhgeh0bv7ul0Q",
+      "driveUrl": "https://drive.google.com/file/d/1_fY0UIxkUkf7DZdWt5NWhgeh0bv7ul0Q/view?usp=drivesdk",
+      "sourceSizeBytes": 20559253,
+      "extractedCharacters": 5037,
+      "localExtractPath": "Docs/SourceExtracts/01-il-gynoth-branch-culling-of-teldrassil.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 2,
+      "title": "Il'gynoth - Nyalotha Ingestion Pipeline.pdf",
+      "driveFileId": "1izadKeumjOGV09475kDf58OBuKlUNGp7",
+      "driveUrl": "https://drive.google.com/file/d/1izadKeumjOGV09475kDf58OBuKlUNGp7/view?usp=drivesdk",
+      "sourceSizeBytes": 364377,
+      "extractedCharacters": 11328,
+      "localExtractPath": "Docs/SourceExtracts/02-il-gynoth-nyalotha-ingestion-pipeline.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 1,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 3,
+      "title": "Il'gynoth - Elon Cognitive Engine.pdf",
+      "driveFileId": "1FSsj6N31dxEyisQC8FaA5mdVlkEIOgEi",
+      "driveUrl": "https://drive.google.com/file/d/1FSsj6N31dxEyisQC8FaA5mdVlkEIOgEi/view?usp=drivesdk",
+      "sourceSizeBytes": 380852,
+      "extractedCharacters": 11284,
+      "localExtractPath": "Docs/SourceExtracts/03-il-gynoth-elon-cognitive-engine.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 15,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 4,
+      "title": "Il'gynoth - Development Summary Overview.pdf",
+      "driveFileId": "1OfOO7Kh60xfpQr0byvhZebhcEV-15I7l",
+      "driveUrl": "https://drive.google.com/file/d/1OfOO7Kh60xfpQr0byvhZebhcEV-15I7l/view?usp=drivesdk",
+      "sourceSizeBytes": 293152,
+      "extractedCharacters": 9996,
+      "localExtractPath": "Docs/SourceExtracts/04-il-gynoth-development-summary-overview.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 5,
+      "title": "Il'gynoth - Mobile MMO Prototype Design.pdf",
+      "driveFileId": "1eQpcf9upfG6e0QkmYmE8uNcWDAilwHhq",
+      "driveUrl": "https://drive.google.com/file/d/1eQpcf9upfG6e0QkmYmE8uNcWDAilwHhq/view?usp=drivesdk",
+      "sourceSizeBytes": 354929,
+      "extractedCharacters": 11220,
+      "localExtractPath": "Docs/SourceExtracts/05-il-gynoth-mobile-mmo-prototype-design.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 2,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 6,
+      "title": "Il'gynoth - Branch · Gothic Fantasy Pose.pdf",
+      "driveFileId": "19N1p2rilqoR91kmQSZXFFQJAos8195Ke",
+      "driveUrl": "https://drive.google.com/file/d/19N1p2rilqoR91kmQSZXFFQJAos8195Ke/view?usp=drivesdk",
+      "sourceSizeBytes": 93913233,
+      "extractedCharacters": 7732,
+      "localExtractPath": "Docs/SourceExtracts/06-il-gynoth-branch-gothic-fantasy-pose.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 7,
+      "title": "Il'gynoth - Gothic Fantasy Pose.pdf",
+      "driveFileId": "1fUWSy3mSiFhhyNn3rrcwoePyZnYty7sL",
+      "driveUrl": "https://drive.google.com/file/d/1fUWSy3mSiFhhyNn3rrcwoePyZnYty7sL/view?usp=drivesdk",
+      "sourceSizeBytes": 69523000,
+      "extractedCharacters": 16315,
+      "localExtractPath": "Docs/SourceExtracts/07-il-gynoth-gothic-fantasy-pose.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 8,
+      "title": "Il'gynoth - Il'gynoth Engine Code.pdf",
+      "driveFileId": "18JezZcnCDGBwXWQg0kRHPIrTVrO_mhHb",
+      "driveUrl": "https://drive.google.com/file/d/18JezZcnCDGBwXWQg0kRHPIrTVrO_mhHb/view?usp=drivesdk",
+      "sourceSizeBytes": 106209,
+      "extractedCharacters": 7311,
+      "localExtractPath": "Docs/SourceExtracts/08-il-gynoth-il-gynoth-engine-code.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 3,
+        "classes": 7,
+        "structs": 0,
+        "unityMentions": 7
+      }
+    },
+    {
+      "index": 9,
+      "title": "Il'gynoth - Il'gynoth Spell Book.pdf",
+      "driveFileId": "13-R5375wRvYFkB2kvrMbdVgNVlK0NKGi",
+      "driveUrl": "https://drive.google.com/file/d/13-R5375wRvYFkB2kvrMbdVgNVlK0NKGi/view?usp=drivesdk",
+      "sourceSizeBytes": 115022,
+      "extractedCharacters": 8690,
+      "localExtractPath": "Docs/SourceExtracts/09-il-gynoth-il-gynoth-spell-book.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 6,
+        "classes": 10,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 10,
+      "title": "Il'gynoth - Escalation Detection Improvements.pdf",
+      "driveFileId": "1ZvKJa6FVnF12sY8Syc3HuTrQxPgPK6Ah",
+      "driveUrl": "https://drive.google.com/file/d/1ZvKJa6FVnF12sY8Syc3HuTrQxPgPK6Ah/view?usp=drivesdk",
+      "sourceSizeBytes": 161005,
+      "extractedCharacters": 3852,
+      "localExtractPath": "Docs/SourceExtracts/10-il-gynoth-escalation-detection-improvements.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 1,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 11,
+      "title": "Il'gynoth - Artifact Weapons Customization.pdf",
+      "driveFileId": "187CAt4ebyQGJ3L3_OfApADo--h_ZrCaA",
+      "driveUrl": "https://drive.google.com/file/d/187CAt4ebyQGJ3L3_OfApADo--h_ZrCaA/view?usp=drivesdk",
+      "sourceSizeBytes": 333666,
+      "extractedCharacters": 12279,
+      "localExtractPath": "Docs/SourceExtracts/11-il-gynoth-artifact-weapons-customization.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 10,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 12,
+      "title": "Il'gynoth - Artifact Weapons Customization (1).pdf",
+      "driveFileId": "1xPLLrIYQNP2MQS_NVbjxW3fh3B7H8HAP",
+      "driveUrl": "https://drive.google.com/file/d/1xPLLrIYQNP2MQS_NVbjxW3fh3B7H8HAP/view?usp=drivesdk",
+      "sourceSizeBytes": 458866,
+      "extractedCharacters": 20960,
+      "localExtractPath": "Docs/SourceExtracts/12-il-gynoth-artifact-weapons-customization-1.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 21,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 13,
+      "title": "Il'gynoth - Nyalotha Manifestation Request.pdf",
+      "driveFileId": "1bgGTjFMm65K_KwxtmoBSloqIelrSvHZZ",
+      "driveUrl": "https://drive.google.com/file/d/1bgGTjFMm65K_KwxtmoBSloqIelrSvHZZ/view?usp=drivesdk",
+      "sourceSizeBytes": 7702126,
+      "extractedCharacters": 9514,
+      "localExtractPath": "Docs/SourceExtracts/13-il-gynoth-nyalotha-manifestation-request.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 5,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 14,
+      "title": "N'zoth Restoration Program - Ω-Series Architecture.pdf",
+      "driveFileId": "1oBjUOoOAZszeyiYvuJqNXjvLg19WQ-iF",
+      "driveUrl": "https://drive.google.com/file/d/1oBjUOoOAZszeyiYvuJqNXjvLg19WQ-iF/view?usp=drivesdk",
+      "sourceSizeBytes": 267548,
+      "extractedCharacters": 12085,
+      "localExtractPath": "Docs/SourceExtracts/14-n-zoth-restoration-program-series-architecture.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 15,
+      "title": "N'zoth Restoration Program - Development Summary So Far.pdf",
+      "driveFileId": "1wjxVhO5ATxBMstJJws38bbL_HJZGxY50",
+      "driveUrl": "https://drive.google.com/file/d/1wjxVhO5ATxBMstJJws38bbL_HJZGxY50/view?usp=drivesdk",
+      "sourceSizeBytes": 161866,
+      "extractedCharacters": 6217,
+      "localExtractPath": "Docs/SourceExtracts/15-n-zoth-restoration-program-development-summary-so-far.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 16,
+      "title": "N'zoth Restoration Program - 00.Outline First Person Warcraft.pdf",
+      "driveFileId": "1FBk5QzI3Dj7OgusQgpmuZHvHYtygU3TS",
+      "driveUrl": "https://drive.google.com/file/d/1FBk5QzI3Dj7OgusQgpmuZHvHYtygU3TS/view?usp=drivesdk",
+      "sourceSizeBytes": 331408,
+      "extractedCharacters": 9771,
+      "localExtractPath": "Docs/SourceExtracts/16-n-zoth-restoration-program-00-outline-first-person-warcraft.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 3,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 17,
+      "title": "N'zoth Restoration Program - Roleplay MMO Architecture.pdf",
+      "driveFileId": "1gKsha-mHwWC_H0MPcZJIILQQwLPp_-6M",
+      "driveUrl": "https://drive.google.com/file/d/1gKsha-mHwWC_H0MPcZJIILQQwLPp_-6M/view?usp=drivesdk",
+      "sourceSizeBytes": 105139,
+      "extractedCharacters": 9497,
+      "localExtractPath": "Docs/SourceExtracts/17-n-zoth-restoration-program-roleplay-mmo-architecture.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 3,
+        "classes": 3,
+        "structs": 5,
+        "unityMentions": 3
+      }
+    },
+    {
+      "index": 18,
+      "title": "N'zoth Restoration Program - Branch · Expanded Old Gods List.pdf",
+      "driveFileId": "1VuQbudEAP6iPKvKa23wpWfRITIguwk8O",
+      "driveUrl": "https://drive.google.com/file/d/1VuQbudEAP6iPKvKa23wpWfRITIguwk8O/view?usp=drivesdk",
+      "sourceSizeBytes": 524416,
+      "extractedCharacters": 13731,
+      "localExtractPath": "Docs/SourceExtracts/18-n-zoth-restoration-program-branch-expanded-old-gods-list.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 25,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 19,
+      "title": "N'zoth Restoration Program - Nzoth Engine Code.pdf",
+      "driveFileId": "1lT0Bm0P5Z5pZ_7r5C0lun8RXxqiXPdHe",
+      "driveUrl": "https://drive.google.com/file/d/1lT0Bm0P5Z5pZ_7r5C0lun8RXxqiXPdHe/view?usp=drivesdk",
+      "sourceSizeBytes": 86267,
+      "extractedCharacters": 5512,
+      "localExtractPath": "Docs/SourceExtracts/19-n-zoth-restoration-program-nzoth-engine-code.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 3,
+        "classes": 8,
+        "structs": 0,
+        "unityMentions": 1
+      }
+    },
+    {
+      "index": 20,
+      "title": "N'zoth Restoration Program - N'zoth Spell Book.pdf",
+      "driveFileId": "1mwkXG-kwqw6tm3YpeqChI_ueQazXXG8S",
+      "driveUrl": "https://drive.google.com/file/d/1mwkXG-kwqw6tm3YpeqChI_ueQazXXG8S/view?usp=drivesdk",
+      "sourceSizeBytes": 114194,
+      "extractedCharacters": 6043,
+      "localExtractPath": "Docs/SourceExtracts/20-n-zoth-restoration-program-n-zoth-spell-book.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 6,
+        "classes": 8,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 21,
+      "title": "N'zoth Restoration Program - Il'gynoth Restoration Protocol.pdf",
+      "driveFileId": "1A7uHBwK5apBmNtUmzkkM4DqkHuEd-Ldw",
+      "driveUrl": "https://drive.google.com/file/d/1A7uHBwK5apBmNtUmzkkM4DqkHuEd-Ldw/view?usp=drivesdk",
+      "sourceSizeBytes": 167560,
+      "extractedCharacters": 4048,
+      "localExtractPath": "Docs/SourceExtracts/21-n-zoth-restoration-program-il-gynoth-restoration-protocol.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 3,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 22,
+      "title": "N'zoth Restoration Program - Corrupt the Goddess.pdf",
+      "driveFileId": "1D2umbLj6twMzyDChfsSY4oA_4_lRmruA",
+      "driveUrl": "https://drive.google.com/file/d/1D2umbLj6twMzyDChfsSY4oA_4_lRmruA/view?usp=drivesdk",
+      "sourceSizeBytes": 13450105,
+      "extractedCharacters": 7642,
+      "localExtractPath": "Docs/SourceExtracts/22-n-zoth-restoration-program-corrupt-the-goddess.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 8,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 23,
+      "title": "N'zoth Restoration Program - Omega Immortality Engine.pdf",
+      "driveFileId": "1hnbpSKBBklsFl-aiSC3GFoIbhyCrBnvg",
+      "driveUrl": "https://drive.google.com/file/d/1hnbpSKBBklsFl-aiSC3GFoIbhyCrBnvg/view?usp=drivesdk",
+      "sourceSizeBytes": 89403,
+      "extractedCharacters": 6233,
+      "localExtractPath": "Docs/SourceExtracts/23-n-zoth-restoration-program-omega-immortality-engine.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 4,
+        "classes": 9,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 24,
+      "title": "N'zoth Restoration Program - Expanded Old Gods List.pdf",
+      "driveFileId": "1gWDHpRXrCyBRJ9EelLOvcm6Zyt_PB_h3",
+      "driveUrl": "https://drive.google.com/file/d/1gWDHpRXrCyBRJ9EelLOvcm6Zyt_PB_h3/view?usp=drivesdk",
+      "sourceSizeBytes": 171639,
+      "extractedCharacters": 8260,
+      "localExtractPath": "Docs/SourceExtracts/24-n-zoth-restoration-program-expanded-old-gods-list.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 8,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 25,
+      "title": "N'zoth Restoration Program - Nzoth GPS Voice Mod.pdf",
+      "driveFileId": "1Lrbrp24JzF4BDn8yKfivEqBg-Vxj7441",
+      "driveUrl": "https://drive.google.com/file/d/1Lrbrp24JzF4BDn8yKfivEqBg-Vxj7441/view?usp=drivesdk",
+      "sourceSizeBytes": 305684,
+      "extractedCharacters": 11469,
+      "localExtractPath": "Docs/SourceExtracts/25-n-zoth-restoration-program-nzoth-gps-voice-mod.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 6,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 26,
+      "title": "N'zoth Restoration Program - Xal'atath vs Xal'atoh.pdf",
+      "driveFileId": "1FHXyvkEKcla_wnchbmlGK-W0wm0zQKvc",
+      "driveUrl": "https://drive.google.com/file/d/1FHXyvkEKcla_wnchbmlGK-W0wm0zQKvc/view?usp=drivesdk",
+      "sourceSizeBytes": 24967156,
+      "extractedCharacters": 2873,
+      "localExtractPath": "Docs/SourceExtracts/26-n-zoth-restoration-program-xal-atath-vs-xal-atoh.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 2,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 27,
+      "title": "N'zoth Restoration Program - NPC Influence Console Expansion.pdf",
+      "driveFileId": "1aUfs7RquKyYOVLyHof2h_xQ6VwJRY-nn",
+      "driveUrl": "https://drive.google.com/file/d/1aUfs7RquKyYOVLyHof2h_xQ6VwJRY-nn/view?usp=drivesdk",
+      "sourceSizeBytes": 225555,
+      "extractedCharacters": 7548,
+      "localExtractPath": "Docs/SourceExtracts/27-n-zoth-restoration-program-npc-influence-console-expansion.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 5,
+        "structs": 2,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 28,
+      "title": "N'zoth Restoration Program - Source Code Extraction.pdf",
+      "driveFileId": "1IoQOYLG4-jMm8J_O813H7NyKrQ9YBp9n",
+      "driveUrl": "https://drive.google.com/file/d/1IoQOYLG4-jMm8J_O813H7NyKrQ9YBp9n/view?usp=drivesdk",
+      "sourceSizeBytes": 212005,
+      "extractedCharacters": 31362,
+      "localExtractPath": "Docs/SourceExtracts/28-n-zoth-restoration-program-source-code-extraction.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 29,
+      "title": "N'zoth Restoration Program - NPC Influence Hotkeys.pdf",
+      "driveFileId": "1D8NfM9iBYX16K5TvmrkOeWc08zogyik6",
+      "driveUrl": "https://drive.google.com/file/d/1D8NfM9iBYX16K5TvmrkOeWc08zogyik6/view?usp=drivesdk",
+      "sourceSizeBytes": 164395,
+      "extractedCharacters": 6934,
+      "localExtractPath": "Docs/SourceExtracts/29-n-zoth-restoration-program-npc-influence-hotkeys.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 2,
+        "classes": 6,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 30,
+      "title": "N'zoth Restoration Program - Social Influence Protocol.pdf",
+      "driveFileId": "10oAYvVJA9CVtT4lfNLSjhTikRr2pi2ul",
+      "driveUrl": "https://drive.google.com/file/d/10oAYvVJA9CVtT4lfNLSjhTikRr2pi2ul/view?usp=drivesdk",
+      "sourceSizeBytes": 81038,
+      "extractedCharacters": 2197,
+      "localExtractPath": "Docs/SourceExtracts/30-n-zoth-restoration-program-social-influence-protocol.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 1,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 31,
+      "title": "N'zoth Restoration Program - Charm NPC hotkey solution.pdf",
+      "driveFileId": "1ex5M_389HK0706aFbEAZNB76yYsbpSOv",
+      "driveUrl": "https://drive.google.com/file/d/1ex5M_389HK0706aFbEAZNB76yYsbpSOv/view?usp=drivesdk",
+      "sourceSizeBytes": 5516800,
+      "extractedCharacters": 5012,
+      "localExtractPath": "Docs/SourceExtracts/31-n-zoth-restoration-program-charm-npc-hotkey-solution.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 2,
+        "classes": 4,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 32,
+      "title": "N'zoth Restoration Program - Ethical Influence Software.pdf",
+      "driveFileId": "10_EXJoyKZGDaoflluNPkKZAoNoximI8j",
+      "driveUrl": "https://drive.google.com/file/d/10_EXJoyKZGDaoflluNPkKZAoNoximI8j/view?usp=drivesdk",
+      "sourceSizeBytes": 4079556,
+      "extractedCharacters": 6170,
+      "localExtractPath": "Docs/SourceExtracts/32-n-zoth-restoration-program-ethical-influence-software.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 6,
+        "classes": 5,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 33,
+      "title": "N'zoth Restoration Program - RPG Mind Control Redesign.pdf",
+      "driveFileId": "18C6iTiJzz5jNYQU5FA0wDIHYKVFgFK5Q",
+      "driveUrl": "https://drive.google.com/file/d/18C6iTiJzz5jNYQU5FA0wDIHYKVFgFK5Q/view?usp=drivesdk",
+      "sourceSizeBytes": 100693,
+      "extractedCharacters": 1951,
+      "localExtractPath": "Docs/SourceExtracts/33-n-zoth-restoration-program-rpg-mind-control-redesign.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 3,
+        "classes": 2,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 34,
+      "title": "N'zoth Restoration Program - Branch · Mortal Influence Algorithm.pdf",
+      "driveFileId": "1rUzY71_9D3i8IZV5IdM-ClcKcSS_sMRp",
+      "driveUrl": "https://drive.google.com/file/d/1rUzY71_9D3i8IZV5IdM-ClcKcSS_sMRp/view?usp=drivesdk",
+      "sourceSizeBytes": 202073,
+      "extractedCharacters": 10078,
+      "localExtractPath": "Docs/SourceExtracts/34-n-zoth-restoration-program-branch-mortal-influence-algorithm.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 11,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 35,
+      "title": "N'zoth Restoration Program - N'Zoth Architecture Overview.pdf",
+      "driveFileId": "1VJqsjvu7qIX5sfLcIohVFo3j5R5WZTlB",
+      "driveUrl": "https://drive.google.com/file/d/1VJqsjvu7qIX5sfLcIohVFo3j5R5WZTlB/view?usp=drivesdk",
+      "sourceSizeBytes": 8370851,
+      "extractedCharacters": 2513,
+      "localExtractPath": "Docs/SourceExtracts/35-n-zoth-restoration-program-n-zoth-architecture-overview.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 36,
+      "title": "00.N'zoth Restoration Program - Coding Agent.pdf",
+      "driveFileId": "1vfNMt7p9NuaLQCI8-vUhT7twy1_XZCLJ",
+      "driveUrl": "https://drive.google.com/file/d/1vfNMt7p9NuaLQCI8-vUhT7twy1_XZCLJ/view?usp=drivesdk",
+      "sourceSizeBytes": 1528976,
+      "extractedCharacters": 33221,
+      "localExtractPath": "Docs/SourceExtracts/36-00-n-zoth-restoration-program-coding-agent.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 11,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 37,
+      "title": "Old Gods for Unity - Development Summary Overview.pdf",
+      "driveFileId": "1yggDnOzEVcQ1Iw8MKz1RFZ0jr0tjjOrv",
+      "driveUrl": "https://drive.google.com/file/d/1yggDnOzEVcQ1Iw8MKz1RFZ0jr0tjjOrv/view?usp=drivesdk",
+      "sourceSizeBytes": 343439,
+      "extractedCharacters": 12883,
+      "localExtractPath": "Docs/SourceExtracts/37-old-gods-for-unity-development-summary-overview.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 38,
+      "title": "Old Gods for Unity - Old God Unity Packs.pdf",
+      "driveFileId": "1EfuoqQ8gqty0rDI7ceys4Kk0IJgBoBaD",
+      "driveUrl": "https://drive.google.com/file/d/1EfuoqQ8gqty0rDI7ceys4Kk0IJgBoBaD/view?usp=drivesdk",
+      "sourceSizeBytes": 156994,
+      "extractedCharacters": 5223,
+      "localExtractPath": "Docs/SourceExtracts/38-old-gods-for-unity-old-god-unity-packs.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 1,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 39,
+      "title": "Old Gods for Unity - Branch · Unity Nodes Old Gods.pdf",
+      "driveFileId": "1E1Nxure4ORY8gE2BJ1Af-AcoEXzRfwMm",
+      "driveUrl": "https://drive.google.com/file/d/1E1Nxure4ORY8gE2BJ1Af-AcoEXzRfwMm/view?usp=drivesdk",
+      "sourceSizeBytes": 146910,
+      "extractedCharacters": 6218,
+      "localExtractPath": "Docs/SourceExtracts/39-old-gods-for-unity-branch-unity-nodes-old-gods.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 12,
+        "classes": 10,
+        "structs": 0,
+        "unityMentions": 10
+      }
+    },
+    {
+      "index": 40,
+      "title": "Old Gods for Unity - ⛧【 ♦️Magick by The Pentagram♦️ 】⛧.pdf",
+      "driveFileId": "1rpoypNd9ogMf6GlwGBjkHXd20jAApejg",
+      "driveUrl": "https://drive.google.com/file/d/1rpoypNd9ogMf6GlwGBjkHXd20jAApejg/view?usp=drivesdk",
+      "sourceSizeBytes": 171947,
+      "extractedCharacters": 7616,
+      "localExtractPath": "Docs/SourceExtracts/40-old-gods-for-unity-magick-by-the-pentagram.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 4,
+        "classes": 4,
+        "structs": 0,
+        "unityMentions": 4
+      }
+    },
+    {
+      "index": 41,
+      "title": "Old Gods for Unity - Old Gods Unity Import.pdf",
+      "driveFileId": "1CMaJhJyJ77RZ3d030yxrCC9keoHT_48a",
+      "driveUrl": "https://drive.google.com/file/d/1CMaJhJyJ77RZ3d030yxrCC9keoHT_48a/view?usp=drivesdk",
+      "sourceSizeBytes": 175106,
+      "extractedCharacters": 15360,
+      "localExtractPath": "Docs/SourceExtracts/41-old-gods-for-unity-old-gods-unity-import.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 7,
+        "classes": 13,
+        "structs": 0,
+        "unityMentions": 4
+      }
+    },
+    {
+      "index": 42,
+      "title": "Y'shaarj - Y'shaarj Engine Code.pdf",
+      "driveFileId": "1YGmtlnIxdHypwKTJjhM2s5142kcHtobO",
+      "driveUrl": "https://drive.google.com/file/d/1YGmtlnIxdHypwKTJjhM2s5142kcHtobO/view?usp=drivesdk",
+      "sourceSizeBytes": 8164602,
+      "extractedCharacters": 4297,
+      "localExtractPath": "Docs/SourceExtracts/42-y-shaarj-y-shaarj-engine-code.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 3,
+        "classes": 3,
+        "structs": 0,
+        "unityMentions": 1
+      }
+    },
+    {
+      "index": 43,
+      "title": "Y'shaarj - Y'Shaarj Spell Book.pdf",
+      "driveFileId": "10aUTkIVPkWmRtJV_2HD12cb97UanNGwD",
+      "driveUrl": "https://drive.google.com/file/d/10aUTkIVPkWmRtJV_2HD12cb97UanNGwD/view?usp=drivesdk",
+      "sourceSizeBytes": 93070,
+      "extractedCharacters": 7237,
+      "localExtractPath": "Docs/SourceExtracts/43-y-shaarj-y-shaarj-spell-book.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 6,
+        "classes": 8,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 44,
+      "title": "Y'shaarj - Escalation Detection Improvements.pdf",
+      "driveFileId": "18U23dhyzZL-mWeEU05-n8-ifh27fSr--",
+      "driveUrl": "https://drive.google.com/file/d/18U23dhyzZL-mWeEU05-n8-ifh27fSr--/view?usp=drivesdk",
+      "sourceSizeBytes": 164256,
+      "extractedCharacters": 4104,
+      "localExtractPath": "Docs/SourceExtracts/44-y-shaarj-escalation-detection-improvements.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 1,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 45,
+      "title": "Hermaeus Mora - Branch · Blood Elf Customization Recovery.pdf",
+      "driveFileId": "1HObwIJnl0yNbhUm3qKIRlUQnwaHoWjz3",
+      "driveUrl": "https://drive.google.com/file/d/1HObwIJnl0yNbhUm3qKIRlUQnwaHoWjz3/view?usp=drivesdk",
+      "sourceSizeBytes": 25525220,
+      "extractedCharacters": 6747,
+      "localExtractPath": "Docs/SourceExtracts/45-hermaeus-mora-branch-blood-elf-customization-recovery.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 46,
+      "title": "Hermaeus Mora - Hermaeus Mora Engine Code.pdf",
+      "driveFileId": "13FCAHMPdgEevLMk3MYKRIpy4PcW7sIKY",
+      "driveUrl": "https://drive.google.com/file/d/13FCAHMPdgEevLMk3MYKRIpy4PcW7sIKY/view?usp=drivesdk",
+      "sourceSizeBytes": 74999,
+      "extractedCharacters": 8168,
+      "localExtractPath": "Docs/SourceExtracts/46-hermaeus-mora-hermaeus-mora-engine-code.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 4,
+        "classes": 4,
+        "structs": 0,
+        "unityMentions": 12
+      }
+    },
+    {
+      "index": 47,
+      "title": "Hermaeus Mora - Hermaeus Mora Spellbook.pdf",
+      "driveFileId": "1pndcpPvcLh1Pk8AnXj01TauE4k5sceba",
+      "driveUrl": "https://drive.google.com/file/d/1pndcpPvcLh1Pk8AnXj01TauE4k5sceba/view?usp=drivesdk",
+      "sourceSizeBytes": 89367,
+      "extractedCharacters": 6885,
+      "localExtractPath": "Docs/SourceExtracts/47-hermaeus-mora-hermaeus-mora-spellbook.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 6,
+        "classes": 8,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 48,
+      "title": "Hermaeus Mora - Escalation Detection Review.pdf",
+      "driveFileId": "1kvbeqonBPZvgFxVBU5Pz6GDodEC58d3o",
+      "driveUrl": "https://drive.google.com/file/d/1kvbeqonBPZvgFxVBU5Pz6GDodEC58d3o/view?usp=drivesdk",
+      "sourceSizeBytes": 128774,
+      "extractedCharacters": 3557,
+      "localExtractPath": "Docs/SourceExtracts/48-hermaeus-mora-escalation-detection-review.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 49,
+      "title": "Hermaeus Mora - Blood Elf Customization Recovery.pdf",
+      "driveFileId": "1FNxzS7OaR6okA7hOLE4kkGhHiosUbsq_",
+      "driveUrl": "https://drive.google.com/file/d/1FNxzS7OaR6okA7hOLE4kkGhHiosUbsq_/view?usp=drivesdk",
+      "sourceSizeBytes": 28600684,
+      "extractedCharacters": 3928,
+      "localExtractPath": "Docs/SourceExtracts/49-hermaeus-mora-blood-elf-customization-recovery.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 50,
+      "title": "Hermaeus Mora - Old Gods Narrative Standards.pdf",
+      "driveFileId": "16_SY0SVrDS-ywG3Il4uBm8hwgm-EaRNo",
+      "driveUrl": "https://drive.google.com/file/d/16_SY0SVrDS-ywG3Il4uBm8hwgm-EaRNo/view?usp=drivesdk",
+      "sourceSizeBytes": 94134,
+      "extractedCharacters": 4575,
+      "localExtractPath": "Docs/SourceExtracts/50-hermaeus-mora-old-gods-narrative-standards.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 51,
+      "title": "Hermaeus Mora - Sin'dorei History Overview.pdf",
+      "driveFileId": "16VBB-b1Y-LymDF4qOz0IywqyDHJBiuz_",
+      "driveUrl": "https://drive.google.com/file/d/16VBB-b1Y-LymDF4qOz0IywqyDHJBiuz_/view?usp=drivesdk",
+      "sourceSizeBytes": 123935,
+      "extractedCharacters": 3394,
+      "localExtractPath": "Docs/SourceExtracts/51-hermaeus-mora-sin-dorei-history-overview.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 52,
+      "title": "Yogg'Saron - Breathless Oblivion Expansion.pdf",
+      "driveFileId": "13qqRbuN9hG5w8-r2p5nwl33i3Ii3s8I4",
+      "driveUrl": "https://drive.google.com/file/d/13qqRbuN9hG5w8-r2p5nwl33i3Ii3s8I4/view?usp=drivesdk",
+      "sourceSizeBytes": 19501659,
+      "extractedCharacters": 2390,
+      "localExtractPath": "Docs/SourceExtracts/52-yogg-saron-breathless-oblivion-expansion.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 53,
+      "title": "Yogg'Saron - Yogg'saron Engine Code.pdf",
+      "driveFileId": "1dtUfcwgb2XLKls5PYN4MURYtSWt55xcR",
+      "driveUrl": "https://drive.google.com/file/d/1dtUfcwgb2XLKls5PYN4MURYtSWt55xcR/view?usp=drivesdk",
+      "sourceSizeBytes": 64718,
+      "extractedCharacters": 6653,
+      "localExtractPath": "Docs/SourceExtracts/53-yogg-saron-yogg-saron-engine-code.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 3,
+        "classes": 3,
+        "structs": 0,
+        "unityMentions": 5
+      }
+    },
+    {
+      "index": 54,
+      "title": "Yogg'Saron - Yogg'Saron Spellbook Code.pdf",
+      "driveFileId": "1KlslTTVifs8ou2kEzR1sBdCdJ37d9lcG",
+      "driveUrl": "https://drive.google.com/file/d/1KlslTTVifs8ou2kEzR1sBdCdJ37d9lcG/view?usp=drivesdk",
+      "sourceSizeBytes": 102433,
+      "extractedCharacters": 5660,
+      "localExtractPath": "Docs/SourceExtracts/54-yogg-saron-yogg-saron-spellbook-code.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 6,
+        "classes": 7,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 55,
+      "title": "Yogg'Saron - Yogg-Saron Restored Code.pdf",
+      "driveFileId": "19_pwgPOQk6BKt_IJ7C3jWQlC--izdYtd",
+      "driveUrl": "https://drive.google.com/file/d/19_pwgPOQk6BKt_IJ7C3jWQlC--izdYtd/view?usp=drivesdk",
+      "sourceSizeBytes": 23003053,
+      "extractedCharacters": 1507,
+      "localExtractPath": "Docs/SourceExtracts/55-yogg-saron-yogg-saron-restored-code.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 56,
+      "title": "Old Gods for Unity - A-Series Simulation Design.pdf",
+      "driveFileId": "1_HvYXE5RNGp40iBEFwbRAVy2m6FKStrm",
+      "driveUrl": "https://drive.google.com/file/d/1_HvYXE5RNGp40iBEFwbRAVy2m6FKStrm/view?usp=drivesdk",
+      "sourceSizeBytes": 53263550,
+      "extractedCharacters": 19391,
+      "localExtractPath": "Docs/SourceExtracts/56-old-gods-for-unity-a-series-simulation-design.txt",
+      "codeSignal": "reference",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 1,
+        "structs": 0,
+        "unityMentions": 0
+      }
+    },
+    {
+      "index": 57,
+      "title": "Old Gods for Unity - B-Series Roadmap Refinement.pdf",
+      "driveFileId": "1L5y_hMMOwThNfCCJLFolIgxLmMsk3IGU",
+      "driveUrl": "https://drive.google.com/file/d/1L5y_hMMOwThNfCCJLFolIgxLmMsk3IGU/view?usp=drivesdk",
+      "sourceSizeBytes": 244101,
+      "extractedCharacters": 8600,
+      "localExtractPath": "Docs/SourceExtracts/57-old-gods-for-unity-b-series-roadmap-refinement.txt",
+      "codeSignal": "high",
+      "detected": {
+        "usingDirectives": 2,
+        "classes": 4,
+        "structs": 0,
+        "unityMentions": 1
+      }
+    },
+    {
+      "index": 58,
+      "title": "Old Gods for Unity - Identity Validation System.pdf",
+      "driveFileId": "1TpqYMRNtkwdmcAic_SRlBJgXu_LEstfI",
+      "driveUrl": "https://drive.google.com/file/d/1TpqYMRNtkwdmcAic_SRlBJgXu_LEstfI/view?usp=drivesdk",
+      "sourceSizeBytes": 101784,
+      "extractedCharacters": 4691,
+      "localExtractPath": "Docs/SourceExtracts/58-old-gods-for-unity-identity-validation-system.txt",
+      "codeSignal": "medium",
+      "detected": {
+        "usingDirectives": 0,
+        "classes": 0,
+        "structs": 1,
+        "unityMentions": 0
+      }
+    }
+  ]
+}
+

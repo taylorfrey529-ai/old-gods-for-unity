@@ -1,0 +1,19 @@
+{
+  "name": "com.oldgods.core",
+  "version": "1.0.0",
+  "displayName": "Old Gods Core",
+  "description": "Deterministic graph-driven cosmic simulation framework for Unity.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Taylor James Frey"
+  },
+  "keywords": ["simulation", "narrative", "graph", "procedural", "cosmic"],
+  "samples": [
+    {
+      "displayName": "Basic Resonance Simulation",
+      "description": "Minimal runtime bootstrap and graph simulation example.",
+      "path": "Samples~/BasicResonanceSimulation"
+    }
+  ]
+}
+

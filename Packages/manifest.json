@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "com.oldgods.core": "file:com.oldgods.core",
+    "com.oldgods.anthology": "file:com.oldgods.anthology",
+    "com.unity.test-framework": "1.1.33",
+    "com.unity.modules.jsonserialize": "1.0.0"
+  }
+}
+

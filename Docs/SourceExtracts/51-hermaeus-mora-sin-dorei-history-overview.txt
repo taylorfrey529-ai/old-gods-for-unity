@@ -1,0 +1,100 @@
+SOURCE: Hermaeus Mora - Sin'dorei History Overview.pdf
+DRIVE_FILE_ID: 16VBB-b1Y-LymDF4qOz0IywqyDHJBiuz_
+DRIVE_URL: https://drive.google.com/file/d/16VBB-b1Y-LymDF4qOz0IywqyDHJBiuz_/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Download the MLA-formatted Sin’dorei history report
+Is the a format for book writing with margins
+and page length predefined for consistency?Yes. Professional book writing typically follows standardized manuscript
+or print layout conventions to maintain consistency across chapters,
+pagination, printing, and binding. There are two major categories:
+1. Manuscript Format (for drafting/submission)
+2. Trim/Layout Format (for publication)
+For manuscripts, the most widely accepted standard is:
+12 pt Times New Roman
+Double-spaced
+1-inch margins on all sides
+First-line paragraph indent: 0.5 inches
+Left-aligned text
+Header with author/title/page number
+Standard U.S. Letter size (8.5 × 11 inches)
+This format is designed for readability and editing rather than final
+appearance.
+For published books, layout standards become more specific. The key
+concept is the trim size — the physical dimensions of the printed page.
+Common trim sizes include:
+5" × 8" → compact fiction
+5.5" × 8.5" → standard novels
+6" × 9" → most nonfiction and fantasy
+8.5" × 11" → manuals/reference books
+Margins are then adjusted for binding consistency:
+Typical print margins:Inside (gutter): 0.75"–1"
+Outside: 0.5"–0.75"
+Top: 0.5"–0.75"
+Bottom: 0.75"–1"
+Books also usually define:
+Running headers
+Chapter opening rules
+Widow/orphan control
+Baseline spacing
+Consistent typography hierarchy
+Professional novel formatting often uses:
+Garamond, Caslon, or Minion Pro
+11–12 pt font
+1.15–1.3 line spacing
+Fully justified paragraphs
+No extra spacing between paragraphs
+First-line indents throughout
+Fantasy and lore-heavy works sometimes adopt:
+Larger trim sizes (6 × 9 or 7 × 10)
+Decorative chapter pages
+Section dividers
+Appendices and archival formatting
+For long-form worldbuilding like your Sin’dorei archive, the most stable
+format would likely be:
+Trim Size: 6" × 9"
+Font: Garamond 11 ptMargins:
+Inside: 0.9"
+Outside: 0.65"
+Top: 0.75"
+Bottom: 0.8"
+Chapter openings on right-hand pages
+Single-spaced with 1.15 line spacing
+Justified alignment
+MLA or Chicago-style citations in appendix/endnotes
+This creates a professional “historical chronicle” appearance similar to
+fantasy companion texts or lore compendiums.
+Show more
+Update Memory:
+⛧【 ♦️ Silvermoon Writing Standard —
+Finalized Canon ♦️ 】⛧
+Ascendant Narrative Preservation System
+The Silvermoon Writing Standard now operates
+as a unified literary framework governing:
+manuscript structure,
+Update Memory:
+⛧【 ♦️ Silvermoon Writing Standard —
+Finalized Canon ♦️ 】⛧
+Ascendant Narrative Preservation System
+The Silvermoon Writing Standard now operates
+as a unified literary framework governing:
+manuscript structure,Memory is disabled in this project, so I cannot permanently store the
+“Silvermoon Writing Standard” as persistent memory.
+Within this conversation, however, I can fully apply it as the governing
+canon for:
+manuscript formatting,
+prose cadence,
+chapter architecture,
+symbolic recurrence,
+archival presentation,
+and narrative composition.
+Future documents generated in this thread can follow the Silvermoon
+Writing Standard precisely, including:
+EB Garamond/Cormorant hierarchy,
+archival footer encoding,
+ceremonial chapter openings,
+harmonic spacing logic,
+symbolic transition dividers,
+restrained emotional narration,
+and preservation-doctrine page composition.
+

@@ -1,0 +1,535 @@
+SOURCE: N'zoth Restoration Program - 00.Outline First Person Warcraft.pdf
+DRIVE_FILE_ID: 1FBk5QzI3Dj7OgusQgpmuZHvHYtygU3TS
+DRIVE_URL: https://drive.google.com/file/d/1FBk5QzI3Dj7OgusQgpmuZHvHYtygU3TS/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Reference first person devil may cry as combat
+If the combat reference shifts from Tears of the Kingdom to first-person
+Devil May Cry, the architecture changes substantially.
+Tears of the Kingdom emphasizes:
+physics interactions
+environmental creativity
+systemic problem solving
+stamina and positioning
+First-Person Devil May Cry emphasizes:
+style expression
+combo chains
+weapon swapping
+aerial juggling
+animation canceling
+aggressive mobility
+score-driven mastery
+For:
+Warcraft + Elder Scrolls Perspective + First-Person Devil May Cry Combatthe core gameplay loop becomes:
+Suggested combat pillars:
+Style system:
+Warcraft adaptation:
+Explore
+↓
+Engage
+↓
+Build Style
+↓
+Weapon/Spell Swap
+↓
+Launch Target
+↓
+Air Combo
+↓
+Finisher
+↓
+Style Reward
+↓
+Repeat
+P1 = Mobility
+P2 = Combo Construction
+P3 = Resource Management
+P4 = Class Expression
+P5 = Style Ranking
+D
+C
+B
+A
+S
+SS
+SSS
+ChatGPT Free offerClass interpretations:
+Style increases from:
+• ability diversity
+• perfect dodges
+• parries
+• weapon swaps
+• spell chains
+• environmental kills
+• crowd control variety
+Style decreases from:
+• repetitive ability spam
+• taking damage
+• excessive blocking
+• idle time
+M = Druid
+ shapeshift combo chains
+ aerial flight attacks
+ predator finishers
+N = Priest
+ holy beam juggling
+ light-lance executions
+ shadow combo branches
+O = Rogue
+ closest to DMC
+ blink cancels
+ air juggling
+ stealth launchers
+P = Paladin
+ guard counters
+ shield parries
+ holy judgment finishers
+Q = Mage
+ spell-combo engine
+ element weaving
+ teleport cancels
+R = WarlockRegistry integration example:
+ curse stacking
+ demon assists
+ soul detonation combos
+S = Shaman
+ weapon imbues
+ elemental stance swaps
+ lightning launchers
+T = Evoker
+ aerial dominance
+ dragon-rush attacks
+ glide combat
+U = Monk
+ highest combo density
+ style-focused class
+ martial chains
+V = Warrior
+ weapon mastery
+ launchers
+ execution chains
+W = Hunter
+ bow-gun hybrid combat
+ trick shots
+ pet combo extensions
+X = Death Knight
+ corpse manipulation
+ pull combos
+ frost juggle control
+Y = Demon Hunter
+ aerial combat specialist
+ style multiplier bonuses
+V00 = Basic Warrior Launcher
+V01 = Shield Counter
+V02 = Aerial Cleave
+V03 = Ground Bounce
+V04 = Execute Finisher
+Q00 = Arcane BoltThe result is much closer to:
+That combination would likely require a dedicated first-person animation
+system built around:
+visible arms/weapons
+animation cancel windows
+directional dodges
+air-state combat
+enemy launch states
+style-rank evaluation
+class-specific combo trees indexed through the M00–Y99 registry.
+Q01 = Blink Cancel
+Q02 = Frost Launcher
+Q03 = Fire Detonation
+Q04 = Temporal Reset
+World Exploration:
+70% Elder Scrolls
+World:
+100% Warcraft
+Combat:
+70% Devil May Cry
+20% Sekiro
+10% Doom Eternal
+Perspective:
+100% First Person
+⛧【♦️Create Roadmap in ScaffoldingFormat♦️】⛧
+⛧【♦️WARCRAFT FPS :: PROJECT ROADMAP
+v1.3♦️】⛧
+Vision
+Reference registry: M–Y class allocation with 00–99 indices per class.
+PHASE 0
+FOUNDATION SCAFFOLD
+World:
+Warcraft
+Perspective:
+First Person
+Exploration:
+Elder Scrolls
+Combat:
+Devil May Cry
+Progression:
+Class Registry v1.3
+Engine:
+Unity
+Target:
+Single World Seamless RPG
+Version 13 Class RegistryDeliverables
+Success Criteria
+PHASE 1
+FIRST PERSON COMBAT CORE
+P0
+├── Vision Lock
+├── Technical Validation
+├── Combat Prototype
+├── Camera Prototype
+└── Registry Freeze
+✓ Core Design Document
+✓ Technical Architecture
+✓ Combat Pillars
+✓ Registry v1.3 Frozen
+✓ Movement Baseline
+Player can:
+Move
+Jump
+Sprint
+Slide
+Attack
+Lock-On
+Target Swap
+P1
+├── Weapon Framework
+├── Ability Framework
+├── Style FrameworkCombat loop derived from DMC-inspired design.
+Systems
+Style Ranking
+Deliverables
+├── Enemy Framework
+└── Hit-Reaction Framework
+First person Warcraft DMC combat
+Weapon State Machine
+Attack
+Heavy
+Launcher
+Aerial
+Finisher
+Ability State Machine
+Cast
+Channel
+Instant
+Movement
+Ultimate
+D
+C
+B
+A
+S
+SS
+SSS
+✓ Style Meter
+✓ Hit Stop
+✓ Air Juggle
+✓ Launch State
+✓ Ground BouncePHASE 2
+MOVEMENT EXPANSION
+Features
+Goal
+PHASE 3
+✓ Dodge
+✓ Perfect Dodge
+✓ Parry
+P2
+├── Traversal
+├── Verticality
+├── Momentum
+└── Environmental Navigation
+Wall Run
+Vault
+Mantle
+Grapple
+Glide
+Swimming
+Mounts
+Dragon Riding
+Movement itself becomes combat.CLASS FRAMEWORK
+Class Template
+Example:
+Derived from registry allocation.
+P3
+├── M Druid
+├── N Priest
+├── O Rogue
+├── P Paladin
+├── Q Mage
+├── R Warlock
+├── S Shaman
+├── T Evoker
+├── U Monk
+├── V Warrior
+├── W Hunter
+├── X Death Knight
+└── Y Demon Hunter
+00-19 Core Skills
+20-39 Utility Skills
+40-59 Mobility Skills
+60-79 Advanced Combos
+80-94 Ultimate Skills
+95-99 Signature Mastery
+V00 Launcher
+V01 Counter
+V02 Aerial Cleave
+V03 Ground Bounce
+V04 Execute
+Version 13 Class Registry First person Warcraft DMC combatPHASE 4
+ENEMY COMBAT ARCHITECTURE
+Combat Behaviors
+Goal
+PHASE 5
+WORLD FOUNDATION
+P4
+├── Creature AI
+├── Humanoid AI
+├── Elite AI
+├── Boss AI
+└── World Event AI
+Pressure
+Retreat
+Parry
+Evade
+Interrupt
+Launch Resist
+Phase Shift
+Enemies participate
+in combo systems.
+P5
+├── KingdomsFirst Region
+World Structure
+PHASE 6
+AUDIO ARCHITECTURE
+Based on Adaptive Acoustic Runtime concepts.
+├── Cities
+├── Wilderness
+├── Dungeons
+└── World Events
+Elwynn Forest
+Goldshire
+Stormwind
+Westfall
+Redridge
+Duskwood
+No Loading Screens
+Continuous Streaming
+World Cells
+LOD Layers
+Dynamic Population
+Unity audio training program
+P6
+├── Emotional Audio
+├── Zone Audio
+├── Combat Audio
+├── Narrative Audio
+└── Social AudioSystems
+PHASE 7
+RPG SYSTEMS
+Design Goal
+K0 Audio Identity
+K1 Ambience Layers
+K2 Acoustic Zones
+K3 Emotional Intensity
+K4 Dynamic Music
+K5 Narrative Persistence
+K6 Crowd Acoustics
+K7 First Person Presence
+K8 Combat Readability
+K9 Optimization
+P7
+├── Inventory
+├── Equipment
+├── Talents
+├── Crafting
+├── Reputation
+└── Questing
+Exploration rewards build diversity.PHASE 8
+MULTIPLAYER FOUNDATION
+Architecture
+PHASE 9
+ENDGAME
+Combat rewards mastery.
+P8
+├── Party System
+├── Guild System
+├── Trading
+├── World Events
+└── Shared Dungeons
+Client Prediction
+Server Authority
+Combat Reconciliation
+Style Synchronization
+P9
+├── Mythic Dungeons
+├── World Bosses
+├── RaidsHigh-Level Goal
+PHASE 10
+PRODUCTION RELEASE
+Launch Scope
+├── PvP
+└── Seasonal Events
+Endgame should test:
+Movement
+Execution
+Awareness
+Build Design
+Team Coordination
+P10
+├── Optimization
+├── Accessibility
+├── QA
+├── Localization
+└── Launch Infrastructure
+4 Continents
+13 Classes
+1300 Registry Entries
+100+ Dungeons
+30+ Raids
+Seamless Open WorldMVP BUILD ORDER
+This sequence minimizes risk by validating the hardest component first: a
+first-person Warcraft combat system that can support Devil May Cry-style
+combo expression while remaining readable and controllable in an Elder
+Scrolls-style world.
+First-Person Action Combat
+Month 1
+Movement Prototype
+Month 2
+Combat Prototype
+Month 3
+Style System
+Month 4
+Warrior (V00-V19)
+Month 5
+Mage (Q00-Q19)
+Month 6
+Enemy Framework
+Month 7
+Dungeon Vertical Slice
+Month 8
+Open World Slice
+Month 9
+Multiplayer Prototype
+Month 10-12
+AlphaSources
+The model for skeleton should be modeled as
+life size.
+For a first-person Warcraft action RPG, using a life-size skeletal reference
+should be treated as a foundational technical constraint from the
+beginning of Phase 0 rather than an art pass later in production.
+Canonical Human Skeleton
+Skeleton proportions become the source of truth for:
+P0
+├── Vision Lock
+├── Technical Validation
+├── Combat Prototype
+├── Camera Prototype
+├── Registry Freeze
+└── Anatomical Scale Validation
+Height:
+1.75m – 1.85m
+Reference Target:
+1.80m
+Unity Scale:
+1 Unit = 1 Meter
+Camera Height
+Weapon Reach
+Door HeightsFirst-Person Camera Anchor
+Recommended:
+Avoid the common FPS mistake of placing the camera at:
+which causes:
+Ceiling Heights
+Enemy Scale
+Mount Scale
+Animation Length
+Combat Distances
+Ground
+│
+├── Feet
+├── Knees
+├── Pelvis
+├── Spine
+├── Chest
+├── Neck
+└── Eyes
+Skeleton Height:
+1.80m
+Eye Height:
+1.68m–1.72m
+Camera Height:
+1.70m
+1.90m+
+Tiny furniture
+Tiny NPCsCombat Distance Calibration
+Because combat is inspired by Devil May Cry, attack ranges should derive
+from real skeletal reach.
+Warrior baseline:
+Warcraft Race Scaling Layer
+Use Human as the canonical skeleton.
+Short doors
+Scale distortion
+Human Arm Reach:
+~0.75m
+Sword Reach:
+~1.10m
+Total Effective Reach:
+~1.8m
+V00 Basic Strike:
+2.0m
+V01 Counter:
+2.2m
+V02 Launcher:
+2.5m
+V03 Ground Bounce:
+3.0mThen scale races relative to that.
+All combat metrics inherit from the same anatomical framework.
+Animation Scaffold
+Human
+1.80m
+Gnome
+0.90m
+Goblin
+1.10m
+Dwarf
+1.40m
+Human
+1.80m
+Night Elf
+2.10m
+Blood Elf
+1.90m
+Orc
+2.10m
+Draenei
+2.30m
+Tauren
+2.80m
+Master Skeleton
+│
+├── Root
+├── PelvisEvery class in the registry (M–Y) should animate against the same master
+rig structure before class-specific overlays are added.
+Production Rule
+The life-size skeleton is effectively the "meter stick" of the entire project. If
+the skeleton is correct at 1.80m and all systems inherit from it, the world,
+combat, camera, mounts, creatures, and first-person interactions remain
+proportionally consistent throughout development.
+├── Spine
+├── Chest
+├── Neck
+├── Head
+├── Arms
+├── Hands
+├── Legs
+└── Feet
+Version 13 Class Registry
+Environment Scale
+ derives from Skeleton
+Combat Scale
+ derives from Skeleton
+Animation Scale
+ derives from Skeleton
+Camera Scale
+ derives from Skeleton
+Sources
+

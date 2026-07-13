@@ -1,0 +1,250 @@
+SOURCE: Yogg'Saron - Yogg'saron Engine Code.pdf
+DRIVE_FILE_ID: 1dtUfcwgb2XLKls5PYN4MURYtSWt55xcR
+DRIVE_URL: https://drive.google.com/file/d/1dtUfcwgb2XLKls5PYN4MURYtSWt55xcR/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Code(C# for Unity): Yogg'saron Engine
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+namespace VoidEngine.YoggSaron
+{
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // YOGG'SARON ENGINE
+ // Recursive corruption simulation framework
+ // Designed for atmospheric systems, encounters,
+ // anomaly propagation, and adaptive world-state mutation.
+ // ⛧━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⛧
+ // =========================================================
+ // CORE STATES
+ // =========================================================
+ public enum CorruptionState
+ {
+ Dormant,
+ Whispering,
+ Spreading,
+ Manifesting,
+ Ascendant
+ }
+ public enum WhisperType
+ {
+ Fear,
+ Madness,
+ Truth,
+ Deception,
+ Echo,
+ Prophecy }
+ // =========================================================
+ // ENTITY PROFILE
+ // =========================================================
+ [Serializable]
+ public class MindProfile
+ {
+ public string EntityName;
+ [Range(0f, 100f)]
+ public float Sanity = 100f;
+ [Range(0f, 100f)]
+ public float Corruption = 0f;
+ [Range(0f, 100f)]
+ public float Resistance = 50f;
+ public bool IsBroken => Sanity <= 0f;
+ public bool IsConsumed => Corruption >= 100f;
+ }
+ // =========================================================
+ // WHISPER EVENT
+ // =========================================================
+ [Serializable]
+ public class WhisperEvent
+ {
+ public WhisperType Type;
+ public string Message;
+ [Range(0f, 100f)]
+ public float Intensity;
+ public WhisperEvent(
+ WhisperType type,
+ string message,
+ float intensity)
+ {
+ Type = type;
+ Message = message;
+ Intensity = intensity;
+ }
+ }
+ // ========================================================= // MAIN ENGINE
+ // =========================================================
+ public class YoggSaronEngine : MonoBehaviour
+ {
+ // =====================================================
+ // CONFIGURATION
+ // =====================================================
+ [Header("Core State")]
+ public CorruptionState CurrentState = CorruptionState.Dormant;
+ [Header("Global Corruption")]
+ [Range(0f, 1000f)]
+ public float WorldCorruption = 0f;
+ [Range(0f, 10f)]
+ public float CorruptionGrowthRate = 0.25f;
+ [Header("Registered Minds")]
+ public List<MindProfile> Minds =
+ new List<MindProfile>();
+ [Header("Whisper Database")]
+ [TextArea(2, 4)]
+ public List<string> WhisperLines =
+ new List<string>()
+ {
+ "The walls remember.",
+ "You were seen before you arrived.",
+ "The stars are beneath the ocean.",
+ "Your thoughts are not your own.",
+ "Silence is listening."
+ };
+ // =====================================================
+ // EVENTS
+ // =====================================================
+ public event Action<WhisperEvent> OnWhisper;
+ public event Action<MindProfile> OnMindBroken;
+ public event Action<CorruptionState> OnStateChanged;
+ // =====================================================
+ // UNITY LOOP
+ // =====================================================
+ private void Update()
+ { TickCorruption(Time.deltaTime);
+ EvaluateState();
+ ProcessMinds();
+ }
+ // =====================================================
+ // WORLD CORRUPTION
+ // =====================================================
+ void TickCorruption(float deltaTime)
+ {
+ WorldCorruption +=
+ CorruptionGrowthRate * deltaTime;
+ WorldCorruption =
+ Mathf.Clamp(WorldCorruption, 0f, 1000f);
+ }
+ // =====================================================
+ // STATE MACHINE
+ // =====================================================
+ void EvaluateState()
+ {
+ CorruptionState nextState = CurrentState;
+ if (WorldCorruption >= 800f)
+ nextState = CorruptionState.Ascendant;
+ else if (WorldCorruption >= 500f)
+ nextState = CorruptionState.Manifesting;
+ else if (WorldCorruption >= 250f)
+ nextState = CorruptionState.Spreading;
+ else if (WorldCorruption >= 75f)
+ nextState = CorruptionState.Whispering;
+ else
+ nextState = CorruptionState.Dormant;
+ if (nextState != CurrentState)
+ {
+ CurrentState = nextState;
+ OnStateChanged?.Invoke(CurrentState);
+ Debug.Log(
+ $"[YOGG] State Shift => {CurrentState}");
+ }
+ }
+ // =====================================================
+ // MIND PROCESSING // =====================================================
+ void ProcessMinds()
+ {
+ foreach (MindProfile mind in Minds)
+ {
+ if (mind.IsConsumed)
+ continue;
+ float corruptionPulse =
+ UnityEngine.Random.Range(0.1f, 1.5f);
+ corruptionPulse *=
+ 1f + (WorldCorruption / 500f);
+ corruptionPulse *=
+ Mathf.Clamp01(
+ 1f - (mind.Resistance / 100f));
+ mind.Corruption += corruptionPulse;
+ float sanityLoss =
+ corruptionPulse * 0.5f;
+ mind.Sanity -= sanityLoss;
+ mind.Corruption =
+ Mathf.Clamp(mind.Corruption, 0f, 100f);
+ mind.Sanity =
+ Mathf.Clamp(mind.Sanity, 0f, 100f);
+ TryGenerateWhisper(mind);
+ if (mind.IsBroken)
+ {
+ OnMindBroken?.Invoke(mind);
+ Debug.LogWarning(
+ $"[YOGG] {mind.EntityName} has collapsed.");
+ }
+ }
+ }
+ // =====================================================
+ // WHISPERS
+ // =====================================================
+ void TryGenerateWhisper(MindProfile mind) {
+ float chance =
+ mind.Corruption / 100f;
+ if (UnityEngine.Random.value > chance)
+ continueLogic();
+ string selected =
+ WhisperLines[
+ UnityEngine.Random.Range(
+ 0,
+WhisperLines.Count)];
+ WhisperType type =
+ (WhisperType)UnityEngine.Random.Range(
+ 0,
+ Enum.GetValues(typeof(WhisperType)).Length);
+ WhisperEvent whisper =
+ new WhisperEvent(
+ type,
+ selected,
+ mind.Corruption);
+ OnWhisper?.Invoke(whisper);
+ Debug.Log(
+ $"[WHISPER::{type}] {selected}");
+ }
+ void continueLogic()
+ {
+ // Placeholder branch.
+ // Exists only to preserve void-flow readability.
+ }
+ // =====================================================
+ // PUBLIC API
+ // =====================================================
+ public void RegisterMind(MindProfile profile)
+ {
+ if (!Minds.Contains(profile))
+ {
+ Minds.Add(profile);
+ Debug.Log(
+ $"[YOGG] Mind Registered => {profile.EntityName}");
+ } }
+ public void PurgeMind(MindProfile profile)
+ {
+ if (Minds.Contains(profile))
+ {
+ Minds.Remove(profile);
+ Debug.Log(
+ $"[YOGG] Mind Purged => {profile.EntityName}");
+ }
+ }
+ public void InjectCorruption(float amount)
+ {
+ WorldCorruption += amount;
+ WorldCorruption =
+ Mathf.Clamp(WorldCorruption, 0f, 1000f);
+ Debug.Log(
+ $"[YOGG] Corruption Increased => {amount}");
+ }
+ public void ReduceCorruption(float amount)
+ {
+ WorldCorruption -= amount;
+ WorldCorruption =
+ Mathf.Clamp(WorldCorruption, 0f, 1000f);
+ Debug.Log(
+ $"[YOGG] Corruption Reduced => {amount}");
+ }
+ }
+}
+

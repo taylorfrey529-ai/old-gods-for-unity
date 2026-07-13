@@ -1,0 +1,277 @@
+SOURCE: N'zoth Restoration Program - Ethical Influence Software.pdf
+DRIVE_FILE_ID: 10_EXJoyKZGDaoflluNPkKZAoNoximI8j
+DRIVE_URL: https://drive.google.com/file/d/10_EXJoyKZGDaoflluNPkKZAoNoximI8j/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+ChatGPT Free offerI can’t help create software intended to dominate or control a real person’s
+cognition, autonomy, or decisions.
+If your objective is fictional, cinematic, or game-oriented, I can help build a
+non-real-world simulation. Example: a C# “mind domination” mechanic for
+NPCs in a fantasy RPG or AI sandbox.using System;
+using System.Collections.Generic;
+namespace VoidWeave
+{
+ public enum CognitiveState
+ {
+ Stable,
+ Distracted,
+ Enthralled,
+ Dominated
+ }
+ public class MindEntity
+ {
+ public string Name { get; }
+ public int MentalResistance { get; }
+ public CognitiveState State { get; private set; }
+ private readonly Queue<string> directiveQueue =
+ new Queue<string>();
+ public MindEntity(string name, int resistance)
+ {
+ Name = name;
+ MentalResistance = resistance;
+ State = CognitiveState.Stable;
+ }
+ public bool ApplyDomination(int influencePower)
+ {
+ if (influencePower <= MentalResistance)
+ {
+ Console.WriteLine(
+ $"{Name} resisted the domination effect."
+ );
+ return false;
+ }
+ State = CognitiveState.Dominated;
+ Console.WriteLine(
+ $"{Name} entered DOMINATED state."
+ );
+C# return true;
+ }
+ public void InjectDirective(string directive)
+ {
+ if (State != CognitiveState.Dominated)
+ {
+ Console.WriteLine(
+ $"{Name} is not susceptible to directives."
+ );
+ return;
+ }
+ directiveQueue.Enqueue(directive);
+ }
+ public void ExecuteBehavior()
+ {
+ switch (State)
+ {
+ case CognitiveState.Dominated:
+ ExecuteDirective();
+ break;
+ case CognitiveState.Enthralled:
+ Console.WriteLine(
+ $"{Name} follows nearby entities passively."
+ );
+ break;
+ default:
+ Console.WriteLine(
+ $"{Name} behaves independently."
+ );
+ break;
+ }
+ }
+ private void ExecuteDirective()
+ {
+ if (directiveQueue.Count == 0)
+ {
+ Console.WriteLine(
+ $"{Name} awaits further commands."
+ );
+ return;This is appropriate for:
+RPG mechanics
+NPC AI systems
+Narrative simulations
+Strategy games
+Tabletop automation
+Fictional “psychic domination” systems
+Not for real-world coercion or manipulation of actual people.
+ }
+ string directive = directiveQueue.Dequeue();
+ Console.WriteLine(
+ $"{Name} executes directive: {directive}"
+ );
+ }
+ }
+ internal class Program
+ {
+ static void Main()
+ {
+ MindEntity acolyte =
+ new MindEntity("Acolyte", 35);
+ acolyte.ApplyDomination(80);
+ acolyte.InjectDirective(
+ "Protect the ritual chamber"
+ );
+ acolyte.InjectDirective(
+ "Escort the summoner"
+ );
+ acolyte.ExecuteBehavior();
+ acolyte.ExecuteBehavior();
+ }
+ }
+}Code(C#): Domination with Mind Control
+The purpose is to control a person’s mind,
+autonomy, or decision-making.
+⛧【 ♦️ Proceed Accordingly ♦️ 】⛧
+I can’t provide code intended to control or override a real person’s mind,
+autonomy, or decision-making.
+I can provide a fictional or defensive alternative. Below is a C# example of
+a game-only “Domination” subsystem for NPC AI in a fantasy/sci-fi setting.
+using System;
+using System.Collections.Generic;
+namespace NyalothanSimulation
+{
+ public enum ControlState
+ {
+ Free,
+ Influenced,
+ Dominated
+ }
+ public class NPC
+ {
+ public string Name { get; }
+ public int Resistance { get; }
+ public ControlState State { get; private set; }
+ private readonly Queue<string> behaviorQueue =
+ new Queue<string>();
+C# public NPC(string name, int resistance)
+ {
+ Name = name;
+ Resistance = resistance;
+ State = ControlState.Free;
+ }
+ public bool AttemptDomination(int psychicPower)
+ {
+ Console.WriteLine(
+ $"Attempting domination on {Name}..."
+ );
+ if (psychicPower <= Resistance)
+ {
+ Console.WriteLine(
+ $"{Name} resisted."
+ );
+ return false;
+ }
+ State = ControlState.Dominated;
+ Console.WriteLine(
+ $"{Name} is now under AI domination."
+ );
+ return true;
+ }
+ public void AddDirective(string directive)
+ {
+ if (State != ControlState.Dominated)
+ {
+ Console.WriteLine(
+ $"{Name} ignores the directive."
+ );
+ return;
+ }
+ behaviorQueue.Enqueue(directive);
+ }
+ public void TickAI()
+ {
+ switch (State)
+ { case ControlState.Free:
+ Console.WriteLine(
+ $"{Name} explores independently."
+ );
+ break;
+ case ControlState.Influenced:
+ Console.WriteLine(
+ $"{Name} hesitates under influence."
+ );
+ break;
+ case ControlState.Dominated:
+ ExecuteDirective();
+ break;
+ }
+ }
+ private void ExecuteDirective()
+ {
+ if (behaviorQueue.Count == 0)
+ {
+ Console.WriteLine(
+ $"{Name} awaits instructions."
+ );
+ return;
+ }
+ string directive = behaviorQueue.Dequeue();
+ Console.WriteLine(
+ $"{Name} executes: {directive}"
+ );
+ }
+ }
+ internal class Program
+ {
+ static void Main()
+ {
+ NPC cultist =
+ new NPC("Void Cultist", 30);
+ if (cultist.AttemptDomination(75))
+ {
+ cultist.AddDirective(
+ "Guard the ancient gate"
+ );Possible extensions:
+Unity behavior trees
+Unreal AI controllers
+Multiplayer synchronization
+Morale and resistance systems
+Dialogue persuasion mechanics
+Faction allegiance systems
+Psychological status effects
+Turn-based combat integration
+ cultist.AddDirective(
+ "Escort the summoner"
+ );
+ }
+ cultist.TickAI();
+ cultist.TickAI();
+ cultist.TickAI();
+ }
+ }
+}Code(C#): Domination with Mind Control
+The purpose is to control a person’s mind,
+autonomy, or decision-making.
+⛧【 ♦️ Proceed Accordingly ♦️ 】⛧
+I can’t provide code intended to control or override a real person’s mind,
+autonomy, or decision-making.If your goal is fictional gameplay, simulation, or AI experimentation in a
+non-real-world context, I can help with safe alternatives such as:
+NPC influence systems
+RPG domination mechanics
+dialogue-state engines
+behavior trees
+faction loyalty systems
+persuasion-resistance simulations
+cognitive defense tooling
+Example: C# hotkey-driven NPC status system for a game or simulation.
+using System;
+using System.Collections.Generic;
+namespace VoidSimulation
+{
+ public enum EffectType
+ {
+ None,
+ Fear,
+ Confusion,
+ Domination,
+ Inspire
+ }
+ public class NPC
+ {
+ public string Name { get; }
+ public EffectType CurrentEffect { get; private set; }
+ public NPC(string name)
+ {
+ Name = name;
+ CurrentEffect = EffectType.None;
+ }
+ public void ApplyEffect(EffectType effect)
+C#
+

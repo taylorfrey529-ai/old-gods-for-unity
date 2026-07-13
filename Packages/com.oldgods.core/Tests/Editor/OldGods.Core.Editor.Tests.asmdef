@@ -1,0 +1,16 @@
+{
+  "name": "OldGods.Core.Editor.Tests",
+  "rootNamespace": "OldGods.Core.Tests",
+  "references": ["OldGods.Core"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

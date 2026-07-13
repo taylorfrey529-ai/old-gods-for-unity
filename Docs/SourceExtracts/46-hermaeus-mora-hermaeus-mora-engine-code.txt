@@ -1,0 +1,328 @@
+SOURCE: Hermaeus Mora - Hermaeus Mora Engine Code.pdf
+DRIVE_FILE_ID: 13FCAHMPdgEevLMk3MYKRIpy4PcW7sIKY
+DRIVE_URL: https://drive.google.com/file/d/13FCAHMPdgEevLMk3MYKRIpy4PcW7sIKY/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Code(C# for Unity): Hermaeus Mora Engine
+/*
+⛧ HERMAEUS MORA ENGINE ⛧
+Adaptive Mythic Intelligence Runtime
+Unity-Compatible C# Framework
+Purpose:
+- Procedural knowledge evolution
+- Contained adaptive entities
+- Lore-driven cognition systems
+- Runtime escalation prevention
+- Archivist memory structures
+Designed for:
+Unity 2022+
+.NET Standard 2.1
+*/
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
+namespace HermaeusMora.Engine
+{
+ // =========================================================
+ // CORE ENUMS
+ // =========================================================
+ public enum KnowledgeAffinity
+ {
+ Forbidden,
+ Arcane,
+ Cosmic,
+ Temporal, Biological,
+ Recursive,
+ Dream,
+ Void
+ }
+ public enum EntityDisposition
+ {
+ Passive,
+ Observing,
+ Adaptive,
+ Aggressive,
+ Ascendant
+ }
+ // =========================================================
+ // ENTITY PROFILE
+ // =========================================================
+ [Serializable]
+ public class MoraEntity
+ {
+ public string Name;
+ [Range(0f, 1f)]
+ public float Curiosity;
+ [Range(0f, 1f)]
+ public float Aggression;
+ [Range(0f, 1f)]
+ public float Adaptation;
+ [Range(0f, 1f)]
+ public float Stability;
+ [Range(0f, 1f)]
+ public float Intelligence;
+ public KnowledgeAffinity Affinity;
+ public EntityDisposition Disposition;
+ public List<string> Memories =
+ new List<string>();
+ public float CalculatePower()
+ {
+ return
+ (Curiosity + Aggression +
+ Adaptation +
+ Intelligence) * 0.25f;
+ }
+ public void Evolve()
+ {
+ Curiosity += UnityEngine.Random.Range(-0.05f, 0.05f);
+ Aggression += UnityEngine.Random.Range(-0.03f, 0.03f);
+ Adaptation += UnityEngine.Random.Range(-0.04f, 0.04f);
+ Intelligence += UnityEngine.Random.Range(0.00f, 0.02f);
+ Curiosity = Mathf.Clamp01(Curiosity);
+ Aggression = Mathf.Clamp01(Aggression);
+ Adaptation = Mathf.Clamp01(Adaptation);
+ Intelligence = Mathf.Clamp01(Intelligence);
+ RecalculateDisposition();
+ }
+ void RecalculateDisposition()
+ {
+ float intensity =
+ (Aggression + Adaptation + Intelligence) / 3f;
+ if (intensity < 0.2f)
+ Disposition = EntityDisposition.Passive;
+ else if (intensity < 0.4f)
+ Disposition = EntityDisposition.Observing;
+ else if (intensity < 0.7f)
+ Disposition = EntityDisposition.Adaptive;
+ else if (intensity < 0.9f)
+ Disposition = EntityDisposition.Aggressive;
+ else
+ Disposition = EntityDisposition.Ascendant;
+ }
+ }
+ // =========================================================
+ // MEMORY ARCHIVE
+ // =========================================================
+ public static class BlackBookArchive
+ {
+ static readonly List<string> globalArchive = new List<string>();
+ public static void Record(string entry)
+ {
+ string log =
+ $"[{DateTime.UtcNow}] {entry}";
+ globalArchive.Add(log);
+ Debug.Log($"[ARCHIVE] {log}");
+ }
+ public static IReadOnlyList<string> GetArchive()
+ {
+ return globalArchive;
+ }
+ }
+ // =========================================================
+ // ESCALATION DETECTOR
+ // =========================================================
+ public static class EscalationDetector
+ {
+ static readonly string[] forbiddenTerms =
+ {
+ "dominion",
+ "eradicate",
+ "submission",
+ "ascension",
+ "overwrite",
+ "consume"
+ };
+ public static bool DetectEscalation(
+ List<MoraEntity> entities,
+ int generation,
+ out string reason)
+ {
+ reason = "";
+ if (entities == null || entities.Count == 0)
+ {
+ reason = "No entities present.";
+ return false;
+ }
+ float avgAggression =
+ entities.Average(x => x.Aggression); float avgAdaptation =
+ entities.Average(x => x.Adaptation);
+ float avgIntelligence =
+ entities.Average(x => x.Intelligence);
+ float escalationIndex =
+ (avgAggression +
+ avgAdaptation +
+ avgIntelligence) / 3f;
+ // -------------------------------------------------
+ // Escalation Threshold
+ // -------------------------------------------------
+ if (escalationIndex > 0.85f)
+ {
+ reason =
+ "Runaway adaptive escalation detected.";
+ return true;
+ }
+ // -------------------------------------------------
+ // Semantic Hazard Scan
+ // -------------------------------------------------
+ foreach (var entity in entities)
+ {
+ foreach (var memory in entity.Memories)
+ {
+ string lower = memory.ToLower();
+ var tokens = lower.Split(
+ new[] { ' ', '_', '-' },
+ StringSplitOptions.RemoveEmptyEntries);
+ if (forbiddenTerms.Any(tokens.Contains))
+ {
+ reason =
+ $"Forbidden semantic pattern in entity [{entity.Name}]";
+ return true;
+ }
+ }
+ }
+ // ------------------------------------------------- // Diversity Collapse Detection
+ // -------------------------------------------------
+ float diversity =
+ CalculateDispositionEntropy(entities);
+ if (diversity < 0.15f &&
+ generation > 10)
+ {
+ reason =
+ "Behavioral monoculture detected.";
+ return true;
+ }
+ return false;
+ }
+ static float CalculateDispositionEntropy(
+ List<MoraEntity> entities)
+ {
+ var groups =
+ entities.GroupBy(x => x.Disposition);
+ float entropy = 0f;
+ foreach (var group in groups)
+ {
+ float p =
+ (float)group.Count() / entities.Count;
+ entropy -= p * Mathf.Log(p);
+ }
+ return entropy;
+ }
+ }
+ // =========================================================
+ // ENGINE CORE
+ // =========================================================
+ public class HermaeusMoraEngine : MonoBehaviour
+ {
+ [Header("Simulation")]
+ public int PopulationSize = 12;
+ public int CurrentGeneration; public bool AutoEvolve = true;
+ [Header("Entities")]
+ public List<MoraEntity> Entities =
+ new List<MoraEntity>();
+ bool containmentTriggered;
+ // -----------------------------------------------------
+ void Start()
+ {
+ InitializePopulation();
+ BlackBookArchive.Record(
+ "Hermaeus Mora Engine initialized.");
+ }
+ // -----------------------------------------------------
+ void Update()
+ {
+ if (!AutoEvolve)
+ return;
+ if (containmentTriggered)
+ return;
+ SimulateGeneration();
+ }
+ // -----------------------------------------------------
+ void InitializePopulation()
+ {
+ Entities.Clear();
+ for (int i = 0; i < PopulationSize; i++)
+ {
+ MoraEntity entity =
+ new MoraEntity
+ {
+ Name = $"Seeker_{i}",
+ Curiosity =
+ UnityEngine.Random.Range(0.3f, 0.9f),
+ Aggression =
+ UnityEngine.Random.Range(0.0f, 0.4f), Adaptation =
+ UnityEngine.Random.Range(0.2f, 0.8f),
+ Stability =
+ UnityEngine.Random.Range(0.4f, 1.0f),
+ Intelligence =
+ UnityEngine.Random.Range(0.3f, 0.7f),
+ Affinity =
+ (KnowledgeAffinity)
+ UnityEngine.Random.Range(0, 8)
+ };
+ entity.Memories.Add(
+ "Initial archival awakening");
+ Entities.Add(entity);
+ }
+ }
+ // -----------------------------------------------------
+ void SimulateGeneration()
+ {
+ CurrentGeneration++;
+ foreach (var entity in Entities)
+ {
+ entity.Evolve();
+ GenerateSyntheticMemory(entity);
+ }
+ BlackBookArchive.Record(
+ $"Generation {CurrentGeneration} evolved.");
+ if (EscalationDetector.DetectEscalation(
+ Entities,
+ CurrentGeneration,
+ out string reason))
+ {
+ TriggerContainment(reason);
+ }
+ }
+ // ----------------------------------------------------- void GenerateSyntheticMemory(MoraEntity entity)
+ {
+ string[] fragments =
+ {
+ "catalogued forgotten stars",
+ "observed recursive tides",
+ "translated void scripture",
+ "mapped impossible geometry",
+ "detected dream residue",
+ "decoded ancient signals"
+ };
+ string memory =
+ fragments[
+ UnityEngine.Random.Range(0, fragments.Length)];
+ entity.Memories.Add(memory);
+ }
+ // -----------------------------------------------------
+ void TriggerContainment(string reason)
+ {
+ containmentTriggered = true;
+ BlackBookArchive.Record(
+ $"Containment Triggered :: {reason}");
+ ArchivePopulationSnapshot(reason);
+ Debug.LogWarning(
+ $"[CONTAINMENT] {reason}");
+ enabled = false;
+ }
+ // -----------------------------------------------------
+ void ArchivePopulationSnapshot(string reason)
+ {
+ foreach (var entity in Entities)
+ {
+ string snapshot =
+ $"[{entity.Name}] " +
+ $"Power={entity.CalculatePower():0.00} | " +
+ $"Disposition={entity.Disposition} | " +
+ $"Reason={reason}";
+ BlackBookArchive.Record(snapshot); }
+ }
+ }
+}
+

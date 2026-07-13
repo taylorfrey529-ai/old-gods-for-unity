@@ -1,0 +1,122 @@
+SOURCE: Old Gods for Unity - Identity Validation System.pdf
+DRIVE_FILE_ID: 1TpqYMRNtkwdmcAic_SRlBJgXu_LEstfI
+DRIVE_URL: https://drive.google.com/file/d/1TpqYMRNtkwdmcAic_SRlBJgXu_LEstfI/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Show more
+<.Ω_HEADER.>
+<Ω_METADATA.>
+⛧【♦️The Modern Character Identity Stack】
+⛧
+└─.\\<Link.[Ω_Golden Refence]_Leaf.>
+├──【Skull】
+├──【Facial Proportions】
+├──【Landmark Geometry】
+├──【Eyes】
+├──【Nose】
+├──【Mouth】
+<.Ω_HEADER.>
+<Ω_METADATA.>
+⛧【♦️The Modern Character Identity Stack】
+⛧
+└─.\\<Link.[Ω_Golden Refence]_Leaf.>
+├──【Skull】
+├──【Facial Proportions】
+├──【Landmark Geometry】
+├──【Eyes】
+├──【Nose】
+├──【Mouth】
+The material you’ve assembled describes a multi-layer identity system that
+sits above your existing Resonance / Old Gods Unity architecture. It
+effectively introduces a second axis: not simulation structure, but identity
+fidelity enforcement across all generated or authored character assets.
+If mapped into your current framework, it integrates cleanly as an Identity
+Validation Layer that sits between “Asset Generation” and “Graph
+Injection”.
+──────────────────────
+Integration into existing systemYour current pipeline (from the files) is:
+Entity → Resonance → Graph Network → World State → Manifestation
+The character system adds a parallel constraint system:
+Golden Identity Master → Structural Identity Model → Asset Generation →
+Identity Validation → Graph Injection
+This becomes a gate before anything enters Resonance.
+──────────────────────
+Where it belongs in your Unity architecture
+It should not be part of individual OldGodNode definitions. Instead it
+becomes a shared Core module:
+OldGods.Core.Identity
+Suggested structure:
+OldGods.Core.Identity
+├── IdentityMaster (golden reference data container)
+├── CraniofacialModel (numeric face descriptor)
+├── LandmarkMap (feature point schema)
+├── MaterialProfile (skin/hair/eye shader constraints)
+├── ColorDNA (locked palette values)
+├── ExpressionSet (allowed deformation states)
+├── TurnaroundSet (view invariants)
+├── IdentityEmbedding (vector representation)
+└── IdentityValidator (runtime + editor rejection logic)
+Old Gods for Unity TF TFThis keeps it orthogonal to mythological logic.
+──────────────────────
+How it interacts with Resonance
+Resonance systems define “what a being does in the world”.
+Identity systems define “what a being is allowed to look like”.
+They should not overlap.
+A clean separation:
+Identity Vector (static constraint)
+↓
+Entity Node (behavioral definition)
+↓
+Resonance Emission (world influence)
+↓
+Graph propagation
+If identity drift occurs, resonance is not the fix point. Instead, the asset is
+rejected or re-authored.
+──────────────────────
+Identity Embedding usage in Unity terms
+The embedding layer you described (128–512 dimensional vector
+comparison) maps directly to:
+Editor-time validation (import pipeline)Runtime LOD switching (optional consistency check)
+Batch asset regression testing (CI pipeline)
+Core logic pattern:
+Compute embedding from Golden Master
+Compute embedding from generated asset
+Compare cosine similarity
+Reject if below threshold
+This becomes a deterministic guardrail for art consistency across packs.
+──────────────────────
+Where your layer stack fits structurally
+Your 15-layer system can be collapsed into three functional groups:
+1. Structural Identity (hard constraints)
+Skull, landmarks, craniofacial geometry
+2. Material Identity (appearance invariants)
+Skin, hair, eyes, color DNA, materials
+3. Behavioral Identity (expressive invariants)
+Expression library, pose library, turnarounds
+Everything else (clothing, accessories) should explicitly be marked as nonidentity modifiers.
+──────────────────────
+Important correction for your current design direction
+Right now, your system risks conflating:Mythological entity logic (Old Gods / Resonance simulation)
+Production asset fidelity (character consistency system)
+These are different domains.
+If merged too tightly, you get:
+brittle content pipelines
+over-constrained generation
+difficulty scaling influencer packs independently
+If separated cleanly, you get:
+reusable identity system across all packs
+stable character evolution rules
+consistent marketing assets across influencer series
+──────────────────────
+If you want to extend this into Unity implementation next step, the logical
+progression is:
+1. Define IdentityMaster ScriptableObject schema
+2. Implement Craniofacial numeric model struct
+3. Implement embedding wrapper (float[] + similarity ops)
+4. Create Editor import validator (AssetPostprocessor)
+5. Connect validation hook into Influencer Pack build pipeline
+That would make each $150 pack automatically self-validating against its
+canonical identity baseline.
+If needed, the next step can be translating this directly into Unity C#
+folder structure + editor tooling skeleton.
+

@@ -1,0 +1,2 @@
+d8ef663ef2fec3922b2702d961ed2932529f647f36e2bc7a2705c7eca27f83fb  Dist/com.oldgods.anthology-1.0.0.tgz
+102b16316a3ea1bbba97d8e22a389d32cef42d67115bb4d06d6fe349ce2418ff  Dist/com.oldgods.core-1.0.0.tgz

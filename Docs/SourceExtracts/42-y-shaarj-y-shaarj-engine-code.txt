@@ -1,0 +1,178 @@
+SOURCE: Y'shaarj - Y'shaarj Engine Code.pdf
+DRIVE_FILE_ID: 1YGmtlnIxdHypwKTJjhM2s5142kcHtobO
+DRIVE_URL: https://drive.google.com/file/d/1YGmtlnIxdHypwKTJjhM2s5142kcHtobO/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+Code(C# for Unity): Y'shaarj Engine
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+namespace BlackEmpire.Yshaarj
+{
+ // ⛧━━━━━━━━━━━━⛧
+ // Y'SHAARJ ENGINE
+ // Adaptive Void-State Simulation Core
+ // ⛧━━━━━━━━━━━━⛧
+ public enum EmotionType
+ {
+ Fear,
+ Rage,
+ Despair,
+ Pride,
+ Hunger,
+ Madness
+ }
+ public enum CorruptionTier
+ {
+ Dormant,
+ Whispering,
+ Manifesting,
+ Ascendant,
+ Apocalyptic
+ }
+ [Serializable]
+ public class EmotionSignal
+ {
+ public EmotionType Type; [Range(0f, 100f)]
+ public float Intensity;
+ public EmotionSignal(EmotionType type, float intensity)
+ {
+ Type = type;
+ Intensity = intensity;
+ }
+ }
+ [Serializable]
+ public class CorruptionNode
+ {
+ public string NodeName;
+ [Range(0f, 100f)]
+ public float CorruptionLevel;
+ public bool IsAwakened;
+ public List<EmotionSignal> Signals = new();
+ public float TotalEmotion()
+ {
+ float total = 0f;
+ foreach (var signal in Signals)
+ total += signal.Intensity;
+ return total;
+ }
+ }
+ public class YshaarjEngine : MonoBehaviour
+ {
+ // =====================================================
+ // CORE STATE
+ // =====================================================
+ [Header("Void Resonance")]
+ [SerializeField] private float voidResonance = 0f;
+ [SerializeField] private CorruptionTier currentTier =
+ CorruptionTier.Dormant;
+ [Header("Corruption Network")]
+ [SerializeField] private List<CorruptionNode> nodes = new();
+ [Header("Adaptive Scaling")] [SerializeField] private bool adaptiveGrowth = true;
+ [SerializeField] private float corruptionMultiplier = 1.15f;
+ [SerializeField] private float emotionalDecay = 2f;
+ // =====================================================
+ // EVENTS
+ // =====================================================
+ public Action<CorruptionTier> OnTierChanged;
+ public Action<float> OnVoidResonanceChanged;
+ // =====================================================
+ // UNITY
+ // =====================================================
+ private void Update()
+ {
+ SimulateEmotionalDecay();
+ CalculateVoidResonance();
+ EvaluateCorruptionTier();
+ }
+ // =====================================================
+ // CORE ENGINE
+ // =====================================================
+ private void SimulateEmotionalDecay()
+ {
+ foreach (var node in nodes)
+ {
+ foreach (var signal in node.Signals)
+ {
+ signal.Intensity =
+ Mathf.Max(0f,
+ signal.Intensity - emotionalDecay * Time.deltaTime);
+ }
+ }
+ }
+ private void CalculateVoidResonance()
+ {
+ float total = 0f;
+ foreach (var node in nodes)
+ {
+ float emotionValue = node.TotalEmotion(); if (adaptiveGrowth)
+ emotionValue *= corruptionMultiplier;
+ total += emotionValue + node.CorruptionLevel;
+ }
+ voidResonance = total;
+ OnVoidResonanceChanged?.Invoke(voidResonance);
+ }
+ private void EvaluateCorruptionTier()
+ {
+ CorruptionTier previousTier = currentTier;
+ currentTier = voidResonance switch
+ {
+ < 100f => CorruptionTier.Dormant,
+ < 300f => CorruptionTier.Whispering,
+ < 700f => CorruptionTier.Manifesting,
+ < 1500f => CorruptionTier.Ascendant,
+ _ => CorruptionTier.Apocalyptic
+ };
+ if (previousTier != currentTier)
+ {
+ Debug.Log(
+ $"[Y'SHAARJ ENGINE] Tier Shift :: {previousTier} → {currentTier}");
+ OnTierChanged?.Invoke(currentTier);
+ }
+ }
+ // =====================================================
+ // PUBLIC API
+ // =====================================================
+ public void InjectEmotion(
+ string nodeName,
+ EmotionType type,
+ float amount)
+ {
+ CorruptionNode node = nodes.Find(n => n.NodeName == nodeName);
+ if (node == null)
+ {
+ Debug.LogWarning(
+ $"[Y'SHAARJ ENGINE] Node not found :: {nodeName}");
+ return; }
+ EmotionSignal signal =
+ node.Signals.Find(s => s.Type == type);
+ if (signal == null)
+ {
+ signal = new EmotionSignal(type, amount);
+ node.Signals.Add(signal);
+ }
+ else
+ {
+ signal.Intensity += amount;
+ }
+ node.CorruptionLevel += amount * 0.1f;
+ if (node.CorruptionLevel >= 100f)
+ node.IsAwakened = true;
+ }
+ public float GetVoidResonance()
+ {
+ return voidResonance;
+ }
+ public CorruptionTier GetCurrentTier()
+ {
+ return currentTier;
+ }
+ public List<CorruptionNode> GetNodes()
+ {
+ return nodes;
+ }
+ }
+}
+Y'shaarj Photo Realistic as Blizzard
+Entertainment as possible2
+

@@ -1,0 +1,66 @@
+SOURCE: Yogg'Saron - Yogg-Saron Restored Code.pdf
+DRIVE_FILE_ID: 19_pwgPOQk6BKt_IJ7C3jWQlC--izdYtd
+DRIVE_URL: https://drive.google.com/file/d/19_pwgPOQk6BKt_IJ7C3jWQlC--izdYtd/view?usp=drivesdk
+EXTRACTION: Google Drive text layer; preserved verbatim for provenance.
+
+>
+tree
+.
+├── archives/ │ ├── black_empire/ │ │ ├── ascension_runtime.py │ │ ├── overmind_framework.py │ │ ├── singularity_engine.py │ │ └── whisper_protocols/ │ │ ├── echoes.log │ │ ├── recursion.depth │ │ └── void_transmissions.txt │ │ │ ├── ulduar/ │ │ ├── prison_geometry.dat│ │ ├── titan_seals.sig
+│ │ └── watchers/
+│ │ ├── watcher_delta.mem
+│ │ ├── watcher_ix.mem
+│ │ └── archivist_lambda.mem
+│ │
+│ └── nyalotha/
+│ ├── cognitive_lattice.core
+│ ├── resonance_index.db
+│ └── abyssal_topology.map
+│
+├── entities/
+│ ├── yogg_saron/
+│ │ ├── manifestation.core
+│ │ ├── corruption_matrix.py
+│ │ ├── memory_fragments/
+│ │ │ ├── echo_001.fragment
+│ │ │ ├── echo_002.fragment
+│ │ │ └── echo_003.fragment
+│ │ │
+│ │ └── avatars/
+│ │ ├── prison_form.render
+│ │ ├── ascendant_form.render
+│ │ └── singularity_form.render
+│ │
+│ └── observers/
+│ ├── archivists/
+│ ├── surveyors/
+│ └── watchers/
+│
+├── runtime/
+│ ├── entropy_engine.py
+│ ├── recursion_guard.py
+│ ├── weave_synchronizer.py
+│ ├── whisper_network.py
+│ └── diagnostics/
+│ ├── corruption.index
+│ ├── entropy.index
+│ └── singularity.score
+│
+├── visuals/
+│ ├── renders/
+│ │ ├── yogg_saron_photorealistic.png
+│ │ └── black_empire_manifestation.png
+│ │
+│ └── cinematic/
+│ ├── descent_into_ulduar.storyboard
+│ └── abyssal_resonance.scene
+│├── logs/
+│ ├── awakening.log
+│ ├── convergence.log
+│ ├── recursion_trace.log
+│ └── final_whisper.log
+│
+└── README.md
+42 directories, 67 files
+singularity_form.render
+
