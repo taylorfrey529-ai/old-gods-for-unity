@@ -1,5 +1,7 @@
 # Gumroad paste sheet — Old Gods for Unity
 
+**Not legal advice.** This sheet and `LICENSE.txt` are a draft. They were not written by a lawyer, and no attorney has reviewed them. They are not advice about Ohio law, consumer withdrawals, trademarks, or whether this license will hold up. Have a qualified attorney review both before the first paid sale. Nothing here creates an attorney-client relationship.
+
 Do not ship this file inside the buyer zip. Ship `LICENSE.txt` only.
 
 The listing must not claim Unity compilation, Test Runner results, or Asset Store approval. Those are not done.
