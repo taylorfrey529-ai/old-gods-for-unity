@@ -1,0 +1,106 @@
+DRAFT NOTICE — NOT A TERM OF THE LICENSE
+
+This document is not legal advice. It was not written by a lawyer, and no attorney has reviewed it. It is a draft for Taylor James Frey to use, change, or reject. Do not rely on it as advice about your rights, and have a qualified attorney review it before the first paid sale. Nothing here creates an attorney-client relationship.
+
+The license, if the licensor offers the Software under it, starts below.
+
+---
+
+OLD GODS FOR UNITY
+END USER LICENSE AGREEMENT
+Version 1.0
+Effective 22 November 2026
+
+This End User License Agreement ("EULA") is between Taylor James Frey ("Licensor") and the person or legal entity that purchases or uses the Software ("you").
+
+The "Software" is the Unity package or packages named on your Gumroad receipt for this purchase. That is Old Gods Core (com.oldgods.core) and, only if that receipt includes it, Old Gods Anthology (com.oldgods.anthology), plus the documentation, samples, and later updates Licensor delivers for that same purchase.
+
+Gumroad, Inc. is the merchant of record for the payment. This EULA is the license for the Software. Gumroad's terms govern checkout and payment. If those terms conflict with a consumer right that the law of your country says cannot be waived, that right controls.
+
+1. Acceptance
+
+Purchase, download, or use the Software only if you accept this EULA. If you do not accept it, do not download the Software. You may ask for a refund inside the window in section 8.
+
+If you accept this EULA on behalf of a company or other entity, you represent that you have authority to bind that entity. "You" then includes that entity.
+
+2. License
+
+Licensor grants you a non-exclusive, non-transferable, non-sublicensable, revocable license to do the following while this EULA remains in effect:
+
+(a) Seats. Install and use the Software in the Unity editor for the number of seats on your receipt. One seat is the default. One seat is one natural person. An employee or contractor may occupy a seat only while they are engaged by you to work on your project, and only inside the seat count you paid for. Seats may not be shared across unaffiliated companies.
+
+(b) Your products. Use and modify the Software to develop games and other applications, and distribute those products to end users, in any quantity and on any platform, provided the Software is incorporated into the product in compiled form.
+
+(c) Nothing else is granted. This is a license, not a sale of the copyright. Licensor retains all right, title, and interest in the Software, including all copies and modifications of the Software.
+
+3. Restrictions
+
+You will not, and will not permit anyone else to:
+
+(a) sell, rent, lease, lend, sublicense, or otherwise transfer the Software, a license key, or your receipt;
+
+(b) distribute the Software, or a modified version of it, as a package, template, asset, plugin, framework, or library that another developer can import into their own project. Distributing a compiled game that contains the Software is allowed. Distributing the framework so another developer can reuse it is not;
+
+(c) post the download, the source, or a license key in a public repository, file host, chat, or mirror;
+
+(d) remove or alter any copyright, license, or attribution notice;
+
+(e) use Licensor's name, or the name "Old Gods," to state or imply that Licensor sponsors, endorses, or is affiliated with your product;
+
+(f) register or attempt to register any trademark, service mark, or trade name in the Software's names;
+
+(g) use the Software, its source, or its samples to train a machine-learning model whose purpose or result is to reproduce the Software; or
+
+(h) use the Software in violation of law.
+
+The names shipped in the packages, including Living Heart, Whispering Deep, Endless Hunger, Dreaming Prison, and Black Archive, are used as original identifiers for this Software. This EULA grants no right in any third-party game, book, film, or trademark. Unity and the Unity logo are trademarks of Unity Technologies. The Software is not published by, affiliated with, or endorsed by Unity Technologies.
+
+4. Your products
+
+You retain ownership of the original game or application you create, and of original material you write that is not the Software. Changes you make to the Software itself remain subject to this EULA and may not be sold, shared, or published as a separate package.
+
+5. Delivery and updates
+
+The file delivered at purchase is the Software. Your Gumroad receipt is your proof of purchase. The Software does not require a license server in order to run inside a product you ship, and it does not phone home.
+
+Any update Licensor actually delivers for this purchase is licensed under this EULA. Licensor is not obligated to provide updates, support, a particular release schedule, or compatibility with any Unity editor other than the version stated in the package manifest at the time of purchase.
+
+6. Disclaimer of warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE." TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL COMPILE IN EVERY UNITY PROJECT, MEET YOUR REQUIREMENTS, OR BE FREE OF ERRORS.
+
+7. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR'S TOTAL LIABILITY ARISING OUT OF THIS EULA OR THE SOFTWARE WILL NOT EXCEED THE AMOUNT YOU PAID LICENSOR FOR THE SPECIFIC PURCHASE GIVING RISE TO THE CLAIM. LICENSOR WILL NOT BE LIABLE FOR LOST PROFITS, LOST DATA, BUSINESS INTERRUPTION, OR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, EVEN IF ADVISED THAT SUCH DAMAGES WERE POSSIBLE.
+
+Some jurisdictions do not allow an exclusion or limit of certain damages. In those jurisdictions, the exclusions in this EULA apply only to the extent the law allows. Nothing in this EULA limits liability for fraud, or for death or personal injury caused by negligence, where applicable law does not allow that limit.
+
+8. Refunds and withdrawal
+
+The refund policy posted on the Gumroad product page is part of the sale. Read it before you pay.
+
+If you are a consumer in the European Union and the sale is a website purchase processed by Gumroad, you may withdraw from the purchase within 14 days after the day of purchase, even if you have already downloaded the Software. Send the request through Gumroad. A valid withdrawal will be refunded even if the product page says otherwise.
+
+If you are a consumer in Brazil and the sale is a website purchase processed by Gumroad, you may withdraw within 7 days after delivery, on the same basis.
+
+If a refund or withdrawal is issued for any reason, this license ends when the refund is issued. You must stop using the Software and delete your copies. A product you already distributed to end users, in compiled form, before the refund may remain available. You may not continue to use the editor package.
+
+9. Termination
+
+Licensor may end this license if you materially breach it and fail to cure the breach within 14 days after notice, or immediately if you redistribute the Software in violation of section 3. On termination you must stop using the Software and delete your copies. Sections 3, 4, 6, 7, 10, and 11 survive. A product you already distributed to end users in compiled form may remain available.
+
+10. Governing law
+
+This EULA is governed by the laws of the State of Ohio, United States, without regard to conflict-of-law rules. Subject to any mandatory consumer forum that applies to you, the state and federal courts located in Cuyahoga County, Ohio, have exclusive jurisdiction. Mandatory consumer-protection rights in your country of residence are not waived.
+
+11. General
+
+This EULA is the entire agreement between you and Licensor for the Software and supersedes any prior oral or written statement about that license. A purchase order or other buyer form does not amend it. If a court holds one provision unenforceable, the rest remains in effect. Failure to enforce a provision is not a waiver.
+
+Licensor may publish a newer version of this EULA for future purchases. A purchase already made remains under the version accepted at purchase, unless you accept a later version or a change is required by law.
+
+Notices to you may be sent to the email address on the Gumroad purchase. Notices to Licensor go to the support address published on the Gumroad product page for the Software.
+
+Taylor James Frey
+Old Gods for Unity
+EULA version 1.0 — 22 November 2026
