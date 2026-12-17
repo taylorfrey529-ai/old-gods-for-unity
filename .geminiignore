@@ -2,6 +2,7 @@
 Docs/SourceExtracts/
 Docs/SOURCE_MANIFEST.json
 Docs/SourcePDFs/
+Docs/TRACEABILITY_MATRIX.md
 
 # Keep local credentials out of Gemini CLI context.
 .env
