@@ -1,0 +1,43 @@
+name: Gemini CLI Maintainer Assistant
+
+on:
+  issue_comment:
+    types:
+      - created
+  pull_request_review_comment:
+    types:
+      - created
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: gemini-cli-${{ github.event.issue.number || github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  gemini-cli-maintainer:
+    name: Run Gemini CLI (Owner-Gated)
+    if: >-
+      github.event.comment.author_association == 'OWNER' &&
+      contains(github.event.comment.body, '@gemini-cli')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+
+      - name: Invoke Gemini CLI
+        uses: google-github-actions/run-gemini-cli@f77273f4c914e4bf38440cf36a0369cb64a37489
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        with:
+          prompt: >-
+            Review the repository instructions in GEMINI.md and respond to the
+            repository owner's comment without modifying Docs/SourceExtracts/,
+            Docs/SOURCE_MANIFEST.json, or Docs/TRACEABILITY_MATRIX.md, and
+            without claiming live Unity compilation or Test Runner results.

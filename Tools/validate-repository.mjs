@@ -95,6 +95,8 @@ function validateBalancedCSharp(file) {
 const required = [
   "README.md",
   "AGENTS.md",
+  "GEMINI.md",
+  ".geminiignore",
   ".github/copilot-instructions.md",
   ".github/CODEOWNERS",
   "SECURITY.md",
