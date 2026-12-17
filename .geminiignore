@@ -1,0 +1,10 @@
+# Keep provenance and source archives out of Gemini CLI context.
+Docs/SourceExtracts/
+Docs/SOURCE_MANIFEST.json
+Docs/SourcePDFs/
+
+# Keep local credentials out of Gemini CLI context.
+.env
+.env.*
+**/.env
+**/.env.*

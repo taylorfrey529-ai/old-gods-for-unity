@@ -36,6 +36,18 @@ This static validator checks package metadata, assembly-definition JSON, namespa
 
 GitHub Copilot is configured through `.github/copilot-instructions.md` to respect the Core/Anthology boundary, Unity 2022.3 compatibility, deterministic simulation rules, private provenance archive, and owner approval gates. Start with [Docs/GITHUB_COPILOT_INTRODUCTION.md](Docs/GITHUB_COPILOT_INTRODUCTION.md).
 
+## Gemini CLI
+
+The repository includes [`GEMINI.md`](GEMINI.md) for Gemini CLI project guidance. To use the CLI from your own machine:
+
+```bash
+npm install -g @google/gemini-cli
+cd old-gods-for-unity
+gemini
+```
+
+Sign in when prompted. Gemini CLI runs against the local checkout; it is not installed into the GitHub repository. Gemini CLI account and plan availability can change, so check the [official installation](https://geminicli.com/docs/get-started/installation) and [authentication](https://geminicli.com/docs/get-started/authentication) docs first. The upstream project currently positions Gemini CLI primarily for Gemini Code Assist Enterprise/Standard users; free and Google AI plan users may be directed to [Antigravity CLI](https://antigravity.google/product/antigravity-cli).
+
 ## Release boundary
 
 The repository is implementation-complete as a developer preview, not commercially cleared. Unity editor compilation, Test Runner results, production assets, final licensing, trademark review, pricing, store claims, and release approval remain owner-gated.
