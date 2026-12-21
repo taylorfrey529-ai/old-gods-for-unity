@@ -1,0 +1,6 @@
+{
+  "name": "Old Gods",
+  "description": "Deterministic cosmic resonance simulation, ritual engine, graph validator, and five cosmic archetype controllers ported from Old Gods for Unity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

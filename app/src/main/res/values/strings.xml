@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Old Gods</string>
+    <string name="nav_world">Observatory</string>
+    <string name="nav_archetypes">Archetypes</string>
+    <string name="nav_rituals">Rituals &amp; Graph</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="hero_subtitle">Deterministic Cosmic Resonance Engine</string>
+    <string name="action_play">Run</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_step_one">+1 Tick</string>
+    <string name="action_step_ten">+10 Ticks</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_save_snapshot">Save Snapshot</string>
+    <string name="action_load_snapshot">Restore</string>
+    <string name="action_inspect_json">Inspect JSON</string>
+    <string name="action_found_cult">Found Cult</string>
+    <string name="action_execute_ritual">Execute Ritual</string>
+    <string name="action_validate_graph">Validate Graph</string>
+    <string name="action_step_graph">Step Graph</string>
+    <string name="action_add_node">Add Node</string>
+    <string name="action_feed_hunger">Feed (-20)</string>
+    <string name="action_register_dreamer">Add Dreamer</string>
+    <string name="fictional_npc_disclaimer">Fictional in-game NPC simulation only.</string>
+</resources>
